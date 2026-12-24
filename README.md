@@ -6,6 +6,7 @@ Source code for the article "Structural design of HDPE small craft: evidence, cl
 |---|---|
 | `HDPE_Scantling` | Program with a graphical interface: rule pressures, plate thicknesses and the nonlinear finite-element model of one hull panel |
 | `HDPE_Studies` | Batch program that ran the 240 panel positions, the mesh study and the temperature study of the article |
+| `solver_comparison` | Abaqus and Simcenter Nastran input files, run scripts and results for the comparison of the three programs in the article |
 
 Read `User_Guide.pdf` first. It explains both programs step by step with screenshots. Python 3.12 (64-bit) on Windows is needed.
 

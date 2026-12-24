@@ -1,0 +1,16 @@
+# Solver output is not kept in the repository.
+work/
+ABAQUS_OUTPUT.zip
+ABAQUS_IMAGES/
+ABAQUS_RESULTS.csv
+ABAQUS_FIELDS.csv
+NASTRAN_RESULTS.csv
+NASTRAN_FIELDS.zip
+*.odb
+*.op2
+*.pch
+*.f04
+*.f06
+*.msg
+*.sta
+*.lck
