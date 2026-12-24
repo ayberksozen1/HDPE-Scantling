@@ -1,0 +1,7 @@
+HDPE Scantling v1.0   /   2026
+
+Research use only. Results may contain errors. Do not use for production or construction.
+
+Local panel analysis for 6–24 m sheet-built HDPE monohulls. Rotationally moulded craft, multihulls and whole-hull analysis are excluded.
+These models do not establish class approval or regulatory compliance. Independent physical testing of a uniformly loaded PE100 rectangular sheet panel remains necessary.
+Not affiliated with, endorsed by or approved by Bureau Veritas, RINA, Türk Loydu, Lloyd's Register, IRS or ISO. Rule names identify the source of each formula; the implementation is the author's reading of the cited editions. Always consult the original rule texts.

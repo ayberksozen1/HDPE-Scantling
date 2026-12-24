@@ -1,0 +1,40 @@
+
+ displacements (vx,vy,vz) for set CTR and time  0.2500000E+00
+
+         1  0.000000E+00  0.000000E+00 -1.885359E+00
+      1913  0.000000E+00  0.000000E+00 -1.888057E+00
+      3825  0.000000E+00  0.000000E+00 -1.885908E+00
+
+ total force (fx,fy,fz) for set CLAMP and time  0.2500000E+00
+
+        5.804538E+01  1.067679E+02  2.050534E+02
+
+ displacements (vx,vy,vz) for set CTR and time  0.5000000E+00
+
+         1  0.000000E+00  0.000000E+00 -3.582932E+00
+      1913  0.000000E+00  0.000000E+00 -3.588454E+00
+      3825  0.000000E+00  0.000000E+00 -3.584907E+00
+
+ total force (fx,fy,fz) for set CLAMP and time  0.5000000E+00
+
+        2.156726E+02  3.962265E+02  4.100981E+02
+
+ displacements (vx,vy,vz) for set CTR and time  0.7500000E+00
+
+         1  0.000000E+00  0.000000E+00 -5.033343E+00
+      1913  0.000000E+00  0.000000E+00 -5.041530E+00
+      3825  0.000000E+00  0.000000E+00 -5.037230E+00
+
+ total force (fx,fy,fz) for set CLAMP and time  0.7500000E+00
+
+        4.320270E+02  7.954573E+02  6.151346E+02
+
+ displacements (vx,vy,vz) for set CTR and time  0.1000000E+01
+
+         1  0.000000E+00  0.000000E+00 -6.263442E+00
+      1913  0.000000E+00  0.000000E+00 -6.274051E+00
+      3825  0.000000E+00  0.000000E+00 -6.269451E+00
+
+ total force (fx,fy,fz) for set CLAMP and time  0.1000000E+01
+
+        6.769630E+02  1.250049E+03  8.201636E+02

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "HDPE Studies"
+abstract: "Batch program for the panel matrix of the accompanying article: rule pressures and plate thicknesses for 240 hull panel positions and their nonlinear finite-element solution. Research use only."
+version: "1.0"
+date-released: "2026-12-24"
+license: MIT
+authors:
+  - family-names: "Sözen"
+    given-names: "Ayberk"
+    orcid: "https://orcid.org/0000-0002-9657-5567"
+    affiliation: "University of Coimbra, ISISE, ARISE, Department of Civil Engineering, Coimbra, Portugal"
+keywords:
+  - high-density polyethylene
+  - small craft
+  - scantlings
+  - finite element method
+  - classification rules

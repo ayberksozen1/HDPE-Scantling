@@ -1,0 +1,22 @@
+HDPE Scantling v1.0   /   2026
+
+Research use only. Results may contain errors. Do not use for production or construction.
+
+Extract this archive to its own writable folder. Keep every subfolder.
+Use Python 3.12 x64 for Windows, with the Python launcher and Tcl/Tk.
+Double-click HDPE_SCANTLING.bat. The first run installs packages from the internet.
+Keep the console open until you finish. Each app uses its own local environment.
+
+Choose Panel FEM or Class Rules. The opening view shows a stored example.
+Use Pressure & vessel to choose a load, navigation, service and units.
+TL uses July 2019 p1. LR uses July 2026 non-impact shell pressure.
+Side PSP uses the paired bottom PBP. See LR_PRESSURE.md for assumptions.
+Review the scope and input warnings before interpreting results.
+F1 opens Help. Save keeps a project. Export ZIP keeps the full solved archive.
+Verification (top bar) shows the solver checks and recomputes them on this computer.
+Study cases (beside Save as) loads a case of the accompanying study.
+The user guide with screenshots is in docs/HDPE_Scantling_Manual.pdf.
+Open the separate HDPE Studies package for batch studies.
+
+Local panel analysis for 6–24 m sheet-built HDPE monohulls. Rotationally moulded craft, multihulls and whole-hull analysis are excluded.
+See README.md for the workflow and assumptions.

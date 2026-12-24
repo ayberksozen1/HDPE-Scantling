@@ -1,0 +1,961 @@
+﻿scenario,area,L_m,speed_kn,zone,s_mm,source,pressure_kPa,status,enabled,plate_count
+15-06D400,inshore,6,15,bottom,400,RINA,10.0,moderate sea component,True,3
+15-06D400,inshore,6,15,bottom,400,BV,6.033149999999999,local sea component,True,3
+15-06D400,inshore,6,15,bottom,400,TL,9.333333333333334,p1 only,True,3
+15-06D400,inshore,6,15,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+15-06D500,inshore,6,15,bottom,500,RINA,10.0,moderate sea component,True,3
+15-06D500,inshore,6,15,bottom,500,BV,6.033149999999999,local sea component,True,3
+15-06D500,inshore,6,15,bottom,500,TL,9.333333333333334,p1 only,True,3
+15-06D500,inshore,6,15,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+15-06D600,inshore,6,15,bottom,600,RINA,10.0,moderate sea component,True,3
+15-06D600,inshore,6,15,bottom,600,BV,6.033149999999999,local sea component,True,3
+15-06D600,inshore,6,15,bottom,600,TL,9.333333333333334,p1 only,True,3
+15-06D600,inshore,6,15,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+15-06B400,inshore,6,15,side,400,RINA,10.0,moderate sea component,True,3
+15-06B400,inshore,6,15,side,400,BV,5.88,local sea component,True,3
+15-06B400,inshore,6,15,side,400,TL,6.000000000000001,p1 only,True,3
+15-06B400,inshore,6,15,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+15-06B500,inshore,6,15,side,500,RINA,10.0,moderate sea component,True,3
+15-06B500,inshore,6,15,side,500,BV,5.88,local sea component,True,3
+15-06B500,inshore,6,15,side,500,TL,6.000000000000001,p1 only,True,3
+15-06B500,inshore,6,15,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+15-06B600,inshore,6,15,side,600,RINA,10.0,moderate sea component,True,3
+15-06B600,inshore,6,15,side,600,BV,5.88,local sea component,True,3
+15-06B600,inshore,6,15,side,600,TL,6.000000000000001,p1 only,True,3
+15-06B600,inshore,6,15,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+15-09D400,inshore,9,15,bottom,400,RINA,14.0,moderate sea component,True,3
+15-09D400,inshore,9,15,bottom,400,BV,8.4085982379,local sea component,True,3
+15-09D400,inshore,9,15,bottom,400,TL,11.75,p1 only,True,3
+15-09D400,inshore,9,15,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+15-09D500,inshore,9,15,bottom,500,RINA,14.0,moderate sea component,True,3
+15-09D500,inshore,9,15,bottom,500,BV,8.4085982379,local sea component,True,3
+15-09D500,inshore,9,15,bottom,500,TL,11.75,p1 only,True,3
+15-09D500,inshore,9,15,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+15-09D600,inshore,9,15,bottom,600,RINA,14.0,moderate sea component,True,3
+15-09D600,inshore,9,15,bottom,600,BV,8.4085982379,local sea component,True,3
+15-09D600,inshore,9,15,bottom,600,TL,11.75,p1 only,True,3
+15-09D600,inshore,9,15,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+15-09B400,inshore,9,15,side,400,RINA,12.5,moderate sea component,True,3
+15-09B400,inshore,9,15,side,400,BV,5.88,local sea component,True,3
+15-09B400,inshore,9,15,side,400,TL,6.75,p1 only,True,3
+15-09B400,inshore,9,15,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+15-09B500,inshore,9,15,side,500,RINA,12.5,moderate sea component,True,3
+15-09B500,inshore,9,15,side,500,BV,5.88,local sea component,True,3
+15-09B500,inshore,9,15,side,500,TL,6.75,p1 only,True,3
+15-09B500,inshore,9,15,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+15-09B600,inshore,9,15,side,600,RINA,12.5,moderate sea component,True,3
+15-09B600,inshore,9,15,side,600,BV,5.88,local sea component,True,3
+15-09B600,inshore,9,15,side,600,TL,6.75,p1 only,True,3
+15-09B600,inshore,9,15,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+15-12D400,inshore,12,15,bottom,400,RINA,18.666666666666664,moderate sea component,True,3
+15-12D400,inshore,12,15,bottom,400,BV,10.382284269600001,local sea component,True,3
+15-12D400,inshore,12,15,bottom,400,TL,14.166666666666664,p1 only,True,3
+15-12D400,inshore,12,15,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+15-12D500,inshore,12,15,bottom,500,RINA,18.666666666666664,moderate sea component,True,3
+15-12D500,inshore,12,15,bottom,500,BV,10.382284269600001,local sea component,True,3
+15-12D500,inshore,12,15,bottom,500,TL,14.166666666666664,p1 only,True,3
+15-12D500,inshore,12,15,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+15-12D600,inshore,12,15,bottom,600,RINA,18.666666666666664,moderate sea component,True,3
+15-12D600,inshore,12,15,bottom,600,BV,10.382284269600001,local sea component,True,3
+15-12D600,inshore,12,15,bottom,600,TL,14.166666666666664,p1 only,True,3
+15-12D600,inshore,12,15,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+15-12B400,inshore,12,15,side,400,RINA,16.666666666666664,moderate sea component,True,3
+15-12B400,inshore,12,15,side,400,BV,5.88,local sea component,True,3
+15-12B400,inshore,12,15,side,400,TL,7.499999999999999,p1 only,True,3
+15-12B400,inshore,12,15,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+15-12B500,inshore,12,15,side,500,RINA,16.666666666666664,moderate sea component,True,3
+15-12B500,inshore,12,15,side,500,BV,5.88,local sea component,True,3
+15-12B500,inshore,12,15,side,500,TL,7.499999999999999,p1 only,True,3
+15-12B500,inshore,12,15,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+15-12B600,inshore,12,15,side,600,RINA,16.666666666666664,moderate sea component,True,3
+15-12B600,inshore,12,15,side,600,BV,5.88,local sea component,True,3
+15-12B600,inshore,12,15,side,600,TL,7.499999999999999,p1 only,True,3
+15-12B600,inshore,12,15,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+15-15D400,inshore,15,15,bottom,400,RINA,23.333333333333336,moderate sea component,True,3
+15-15D400,inshore,15,15,bottom,400,BV,12.343590277499997,local sea component,True,3
+15-15D400,inshore,15,15,bottom,400,TL,16.583333333333332,p1 only,True,3
+15-15D400,inshore,15,15,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+15-15D500,inshore,15,15,bottom,500,RINA,23.333333333333336,moderate sea component,True,3
+15-15D500,inshore,15,15,bottom,500,BV,12.343590277499997,local sea component,True,3
+15-15D500,inshore,15,15,bottom,500,TL,16.583333333333332,p1 only,True,3
+15-15D500,inshore,15,15,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+15-15D600,inshore,15,15,bottom,600,RINA,23.333333333333336,moderate sea component,True,3
+15-15D600,inshore,15,15,bottom,600,BV,12.343590277499997,local sea component,True,3
+15-15D600,inshore,15,15,bottom,600,TL,16.583333333333332,p1 only,True,3
+15-15D600,inshore,15,15,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+15-15B400,inshore,15,15,side,400,RINA,20.833333333333336,moderate sea component,True,3
+15-15B400,inshore,15,15,side,400,BV,7.082553793946947,local sea component,True,3
+15-15B400,inshore,15,15,side,400,TL,8.94375,p1 only,True,3
+15-15B400,inshore,15,15,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+15-15B500,inshore,15,15,side,500,RINA,20.833333333333336,moderate sea component,True,3
+15-15B500,inshore,15,15,side,500,BV,7.082553793946947,local sea component,True,3
+15-15B500,inshore,15,15,side,500,TL,8.94375,p1 only,True,3
+15-15B500,inshore,15,15,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+15-15B600,inshore,15,15,side,600,RINA,20.833333333333336,moderate sea component,True,3
+15-15B600,inshore,15,15,side,600,BV,7.082553793946947,local sea component,True,3
+15-15B600,inshore,15,15,side,600,TL,8.94375,p1 only,True,3
+15-15B600,inshore,15,15,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+15-18D400,inshore,18,15,bottom,400,RINA,28.0,moderate sea component,True,3
+15-18D400,inshore,18,15,bottom,400,BV,14.292516261599998,local sea component,True,3
+15-18D400,inshore,18,15,bottom,400,TL,19.0,p1 only,True,3
+15-18D400,inshore,18,15,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+15-18D500,inshore,18,15,bottom,500,RINA,28.0,moderate sea component,True,3
+15-18D500,inshore,18,15,bottom,500,BV,14.292516261599998,local sea component,True,3
+15-18D500,inshore,18,15,bottom,500,TL,19.0,p1 only,True,3
+15-18D500,inshore,18,15,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+15-18D600,inshore,18,15,bottom,600,RINA,28.0,moderate sea component,True,3
+15-18D600,inshore,18,15,bottom,600,BV,14.292516261599998,local sea component,True,3
+15-18D600,inshore,18,15,bottom,600,TL,19.0,p1 only,True,3
+15-18D600,inshore,18,15,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+15-18B400,inshore,18,15,side,400,RINA,25.0,moderate sea component,True,3
+15-18B400,inshore,18,15,side,400,BV,8.499064552736337,local sea component,True,3
+15-18B400,inshore,18,15,side,400,TL,10.732499999999998,p1 only,True,3
+15-18B400,inshore,18,15,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+15-18B500,inshore,18,15,side,500,RINA,25.0,moderate sea component,True,3
+15-18B500,inshore,18,15,side,500,BV,8.499064552736337,local sea component,True,3
+15-18B500,inshore,18,15,side,500,TL,10.732499999999998,p1 only,True,3
+15-18B500,inshore,18,15,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+15-18B600,inshore,18,15,side,600,RINA,25.0,moderate sea component,True,3
+15-18B600,inshore,18,15,side,600,BV,8.499064552736337,local sea component,True,3
+15-18B600,inshore,18,15,side,600,TL,10.732499999999998,p1 only,True,3
+15-18B600,inshore,18,15,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+20-06D400,inshore,6,20,bottom,400,RINA,10.0,moderate sea component,True,3
+20-06D400,inshore,6,20,bottom,400,BV,6.033149999999999,local sea component,True,3
+20-06D400,inshore,6,20,bottom,400,TL,9.333333333333334,p1 only,True,3
+20-06D400,inshore,6,20,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+20-06D500,inshore,6,20,bottom,500,RINA,10.0,moderate sea component,True,3
+20-06D500,inshore,6,20,bottom,500,BV,6.033149999999999,local sea component,True,3
+20-06D500,inshore,6,20,bottom,500,TL,9.333333333333334,p1 only,True,3
+20-06D500,inshore,6,20,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+20-06D600,inshore,6,20,bottom,600,RINA,10.0,moderate sea component,True,3
+20-06D600,inshore,6,20,bottom,600,BV,6.033149999999999,local sea component,True,3
+20-06D600,inshore,6,20,bottom,600,TL,9.333333333333334,p1 only,True,3
+20-06D600,inshore,6,20,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+20-06B400,inshore,6,20,side,400,RINA,10.0,moderate sea component,True,3
+20-06B400,inshore,6,20,side,400,BV,5.88,local sea component,True,3
+20-06B400,inshore,6,20,side,400,TL,6.000000000000001,p1 only,True,3
+20-06B400,inshore,6,20,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+20-06B500,inshore,6,20,side,500,RINA,10.0,moderate sea component,True,3
+20-06B500,inshore,6,20,side,500,BV,5.88,local sea component,True,3
+20-06B500,inshore,6,20,side,500,TL,6.000000000000001,p1 only,True,3
+20-06B500,inshore,6,20,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+20-06B600,inshore,6,20,side,600,RINA,10.0,moderate sea component,True,3
+20-06B600,inshore,6,20,side,600,BV,5.88,local sea component,True,3
+20-06B600,inshore,6,20,side,600,TL,6.000000000000001,p1 only,True,3
+20-06B600,inshore,6,20,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+20-09D400,inshore,9,20,bottom,400,RINA,14.0,moderate sea component,True,3
+20-09D400,inshore,9,20,bottom,400,BV,8.4085982379,local sea component,True,3
+20-09D400,inshore,9,20,bottom,400,TL,11.75,p1 only,True,3
+20-09D400,inshore,9,20,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+20-09D500,inshore,9,20,bottom,500,RINA,14.0,moderate sea component,True,3
+20-09D500,inshore,9,20,bottom,500,BV,8.4085982379,local sea component,True,3
+20-09D500,inshore,9,20,bottom,500,TL,11.75,p1 only,True,3
+20-09D500,inshore,9,20,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+20-09D600,inshore,9,20,bottom,600,RINA,14.0,moderate sea component,True,3
+20-09D600,inshore,9,20,bottom,600,BV,8.4085982379,local sea component,True,3
+20-09D600,inshore,9,20,bottom,600,TL,11.75,p1 only,True,3
+20-09D600,inshore,9,20,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+20-09B400,inshore,9,20,side,400,RINA,12.5,moderate sea component,True,3
+20-09B400,inshore,9,20,side,400,BV,5.88,local sea component,True,3
+20-09B400,inshore,9,20,side,400,TL,6.75,p1 only,True,3
+20-09B400,inshore,9,20,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+20-09B500,inshore,9,20,side,500,RINA,12.5,moderate sea component,True,3
+20-09B500,inshore,9,20,side,500,BV,5.88,local sea component,True,3
+20-09B500,inshore,9,20,side,500,TL,6.75,p1 only,True,3
+20-09B500,inshore,9,20,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+20-09B600,inshore,9,20,side,600,RINA,12.5,moderate sea component,True,3
+20-09B600,inshore,9,20,side,600,BV,5.88,local sea component,True,3
+20-09B600,inshore,9,20,side,600,TL,6.75,p1 only,True,3
+20-09B600,inshore,9,20,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+20-12D400,inshore,12,20,bottom,400,RINA,18.666666666666664,moderate sea component,True,3
+20-12D400,inshore,12,20,bottom,400,BV,10.382284269600001,local sea component,True,3
+20-12D400,inshore,12,20,bottom,400,TL,14.166666666666664,p1 only,True,3
+20-12D400,inshore,12,20,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+20-12D500,inshore,12,20,bottom,500,RINA,18.666666666666664,moderate sea component,True,3
+20-12D500,inshore,12,20,bottom,500,BV,10.382284269600001,local sea component,True,3
+20-12D500,inshore,12,20,bottom,500,TL,14.166666666666664,p1 only,True,3
+20-12D500,inshore,12,20,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+20-12D600,inshore,12,20,bottom,600,RINA,18.666666666666664,moderate sea component,True,3
+20-12D600,inshore,12,20,bottom,600,BV,10.382284269600001,local sea component,True,3
+20-12D600,inshore,12,20,bottom,600,TL,14.166666666666664,p1 only,True,3
+20-12D600,inshore,12,20,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+20-12B400,inshore,12,20,side,400,RINA,16.666666666666664,moderate sea component,True,3
+20-12B400,inshore,12,20,side,400,BV,5.88,local sea component,True,3
+20-12B400,inshore,12,20,side,400,TL,7.499999999999999,p1 only,True,3
+20-12B400,inshore,12,20,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+20-12B500,inshore,12,20,side,500,RINA,16.666666666666664,moderate sea component,True,3
+20-12B500,inshore,12,20,side,500,BV,5.88,local sea component,True,3
+20-12B500,inshore,12,20,side,500,TL,7.499999999999999,p1 only,True,3
+20-12B500,inshore,12,20,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+20-12B600,inshore,12,20,side,600,RINA,16.666666666666664,moderate sea component,True,3
+20-12B600,inshore,12,20,side,600,BV,5.88,local sea component,True,3
+20-12B600,inshore,12,20,side,600,TL,7.499999999999999,p1 only,True,3
+20-12B600,inshore,12,20,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+20-15D400,inshore,15,20,bottom,400,RINA,23.333333333333336,moderate sea component,True,3
+20-15D400,inshore,15,20,bottom,400,BV,12.343590277499997,local sea component,True,3
+20-15D400,inshore,15,20,bottom,400,TL,16.583333333333332,p1 only,True,3
+20-15D400,inshore,15,20,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+20-15D500,inshore,15,20,bottom,500,RINA,23.333333333333336,moderate sea component,True,3
+20-15D500,inshore,15,20,bottom,500,BV,12.343590277499997,local sea component,True,3
+20-15D500,inshore,15,20,bottom,500,TL,16.583333333333332,p1 only,True,3
+20-15D500,inshore,15,20,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+20-15D600,inshore,15,20,bottom,600,RINA,23.333333333333336,moderate sea component,True,3
+20-15D600,inshore,15,20,bottom,600,BV,12.343590277499997,local sea component,True,3
+20-15D600,inshore,15,20,bottom,600,TL,16.583333333333332,p1 only,True,3
+20-15D600,inshore,15,20,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+20-15B400,inshore,15,20,side,400,RINA,20.833333333333336,moderate sea component,True,3
+20-15B400,inshore,15,20,side,400,BV,7.082553793946947,local sea component,True,3
+20-15B400,inshore,15,20,side,400,TL,8.94375,p1 only,True,3
+20-15B400,inshore,15,20,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+20-15B500,inshore,15,20,side,500,RINA,20.833333333333336,moderate sea component,True,3
+20-15B500,inshore,15,20,side,500,BV,7.082553793946947,local sea component,True,3
+20-15B500,inshore,15,20,side,500,TL,8.94375,p1 only,True,3
+20-15B500,inshore,15,20,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+20-15B600,inshore,15,20,side,600,RINA,20.833333333333336,moderate sea component,True,3
+20-15B600,inshore,15,20,side,600,BV,7.082553793946947,local sea component,True,3
+20-15B600,inshore,15,20,side,600,TL,8.94375,p1 only,True,3
+20-15B600,inshore,15,20,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+20-18D400,inshore,18,20,bottom,400,RINA,28.0,moderate sea component,True,3
+20-18D400,inshore,18,20,bottom,400,BV,14.292516261599998,local sea component,True,3
+20-18D400,inshore,18,20,bottom,400,TL,19.0,p1 only,True,3
+20-18D400,inshore,18,20,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+20-18D500,inshore,18,20,bottom,500,RINA,28.0,moderate sea component,True,3
+20-18D500,inshore,18,20,bottom,500,BV,14.292516261599998,local sea component,True,3
+20-18D500,inshore,18,20,bottom,500,TL,19.0,p1 only,True,3
+20-18D500,inshore,18,20,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+20-18D600,inshore,18,20,bottom,600,RINA,28.0,moderate sea component,True,3
+20-18D600,inshore,18,20,bottom,600,BV,14.292516261599998,local sea component,True,3
+20-18D600,inshore,18,20,bottom,600,TL,19.0,p1 only,True,3
+20-18D600,inshore,18,20,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+20-18B400,inshore,18,20,side,400,RINA,25.0,moderate sea component,True,3
+20-18B400,inshore,18,20,side,400,BV,8.499064552736337,local sea component,True,3
+20-18B400,inshore,18,20,side,400,TL,10.732499999999998,p1 only,True,3
+20-18B400,inshore,18,20,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+20-18B500,inshore,18,20,side,500,RINA,25.0,moderate sea component,True,3
+20-18B500,inshore,18,20,side,500,BV,8.499064552736337,local sea component,True,3
+20-18B500,inshore,18,20,side,500,TL,10.732499999999998,p1 only,True,3
+20-18B500,inshore,18,20,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+20-18B600,inshore,18,20,side,600,RINA,25.0,moderate sea component,True,3
+20-18B600,inshore,18,20,side,600,BV,8.499064552736337,local sea component,True,3
+20-18B600,inshore,18,20,side,600,TL,10.732499999999998,p1 only,True,3
+20-18B600,inshore,18,20,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+30-06D400,inshore,6,30,bottom,400,RINA,10.0,moderate sea component,True,3
+30-06D400,inshore,6,30,bottom,400,BV,6.033149999999999,local sea component,True,3
+30-06D400,inshore,6,30,bottom,400,TL,9.333333333333334,p1 only,True,3
+30-06D400,inshore,6,30,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+30-06D500,inshore,6,30,bottom,500,RINA,10.0,moderate sea component,True,3
+30-06D500,inshore,6,30,bottom,500,BV,6.033149999999999,local sea component,True,3
+30-06D500,inshore,6,30,bottom,500,TL,9.333333333333334,p1 only,True,3
+30-06D500,inshore,6,30,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+30-06D600,inshore,6,30,bottom,600,RINA,10.0,moderate sea component,True,3
+30-06D600,inshore,6,30,bottom,600,BV,6.033149999999999,local sea component,True,3
+30-06D600,inshore,6,30,bottom,600,TL,9.333333333333334,p1 only,True,3
+30-06D600,inshore,6,30,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+30-06B400,inshore,6,30,side,400,RINA,10.0,moderate sea component,True,3
+30-06B400,inshore,6,30,side,400,BV,5.88,local sea component,True,3
+30-06B400,inshore,6,30,side,400,TL,6.000000000000001,p1 only,True,3
+30-06B400,inshore,6,30,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+30-06B500,inshore,6,30,side,500,RINA,10.0,moderate sea component,True,3
+30-06B500,inshore,6,30,side,500,BV,5.88,local sea component,True,3
+30-06B500,inshore,6,30,side,500,TL,6.000000000000001,p1 only,True,3
+30-06B500,inshore,6,30,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+30-06B600,inshore,6,30,side,600,RINA,10.0,moderate sea component,True,3
+30-06B600,inshore,6,30,side,600,BV,5.88,local sea component,True,3
+30-06B600,inshore,6,30,side,600,TL,6.000000000000001,p1 only,True,3
+30-06B600,inshore,6,30,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+30-09D400,inshore,9,30,bottom,400,RINA,14.0,moderate sea component,True,3
+30-09D400,inshore,9,30,bottom,400,BV,8.4085982379,local sea component,True,3
+30-09D400,inshore,9,30,bottom,400,TL,11.75,p1 only,True,3
+30-09D400,inshore,9,30,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+30-09D500,inshore,9,30,bottom,500,RINA,14.0,moderate sea component,True,3
+30-09D500,inshore,9,30,bottom,500,BV,8.4085982379,local sea component,True,3
+30-09D500,inshore,9,30,bottom,500,TL,11.75,p1 only,True,3
+30-09D500,inshore,9,30,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+30-09D600,inshore,9,30,bottom,600,RINA,14.0,moderate sea component,True,3
+30-09D600,inshore,9,30,bottom,600,BV,8.4085982379,local sea component,True,3
+30-09D600,inshore,9,30,bottom,600,TL,11.75,p1 only,True,3
+30-09D600,inshore,9,30,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+30-09B400,inshore,9,30,side,400,RINA,12.5,moderate sea component,True,3
+30-09B400,inshore,9,30,side,400,BV,5.88,local sea component,True,3
+30-09B400,inshore,9,30,side,400,TL,6.75,p1 only,True,3
+30-09B400,inshore,9,30,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+30-09B500,inshore,9,30,side,500,RINA,12.5,moderate sea component,True,3
+30-09B500,inshore,9,30,side,500,BV,5.88,local sea component,True,3
+30-09B500,inshore,9,30,side,500,TL,6.75,p1 only,True,3
+30-09B500,inshore,9,30,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+30-09B600,inshore,9,30,side,600,RINA,12.5,moderate sea component,True,3
+30-09B600,inshore,9,30,side,600,BV,5.88,local sea component,True,3
+30-09B600,inshore,9,30,side,600,TL,6.75,p1 only,True,3
+30-09B600,inshore,9,30,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+30-12D400,inshore,12,30,bottom,400,RINA,18.666666666666664,moderate sea component,True,3
+30-12D400,inshore,12,30,bottom,400,BV,10.382284269600001,local sea component,True,3
+30-12D400,inshore,12,30,bottom,400,TL,14.166666666666664,p1 only,True,3
+30-12D400,inshore,12,30,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+30-12D500,inshore,12,30,bottom,500,RINA,18.666666666666664,moderate sea component,True,3
+30-12D500,inshore,12,30,bottom,500,BV,10.382284269600001,local sea component,True,3
+30-12D500,inshore,12,30,bottom,500,TL,14.166666666666664,p1 only,True,3
+30-12D500,inshore,12,30,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+30-12D600,inshore,12,30,bottom,600,RINA,18.666666666666664,moderate sea component,True,3
+30-12D600,inshore,12,30,bottom,600,BV,10.382284269600001,local sea component,True,3
+30-12D600,inshore,12,30,bottom,600,TL,14.166666666666664,p1 only,True,3
+30-12D600,inshore,12,30,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+30-12B400,inshore,12,30,side,400,RINA,16.666666666666664,moderate sea component,True,3
+30-12B400,inshore,12,30,side,400,BV,5.88,local sea component,True,3
+30-12B400,inshore,12,30,side,400,TL,7.499999999999999,p1 only,True,3
+30-12B400,inshore,12,30,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+30-12B500,inshore,12,30,side,500,RINA,16.666666666666664,moderate sea component,True,3
+30-12B500,inshore,12,30,side,500,BV,5.88,local sea component,True,3
+30-12B500,inshore,12,30,side,500,TL,7.499999999999999,p1 only,True,3
+30-12B500,inshore,12,30,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+30-12B600,inshore,12,30,side,600,RINA,16.666666666666664,moderate sea component,True,3
+30-12B600,inshore,12,30,side,600,BV,5.88,local sea component,True,3
+30-12B600,inshore,12,30,side,600,TL,7.499999999999999,p1 only,True,3
+30-12B600,inshore,12,30,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+30-15D400,inshore,15,30,bottom,400,RINA,23.333333333333336,moderate sea component,True,3
+30-15D400,inshore,15,30,bottom,400,BV,12.343590277499997,local sea component,True,3
+30-15D400,inshore,15,30,bottom,400,TL,16.583333333333332,p1 only,True,3
+30-15D400,inshore,15,30,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+30-15D500,inshore,15,30,bottom,500,RINA,23.333333333333336,moderate sea component,True,3
+30-15D500,inshore,15,30,bottom,500,BV,12.343590277499997,local sea component,True,3
+30-15D500,inshore,15,30,bottom,500,TL,16.583333333333332,p1 only,True,3
+30-15D500,inshore,15,30,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+30-15D600,inshore,15,30,bottom,600,RINA,23.333333333333336,moderate sea component,True,3
+30-15D600,inshore,15,30,bottom,600,BV,12.343590277499997,local sea component,True,3
+30-15D600,inshore,15,30,bottom,600,TL,16.583333333333332,p1 only,True,3
+30-15D600,inshore,15,30,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+30-15B400,inshore,15,30,side,400,RINA,20.833333333333336,moderate sea component,True,3
+30-15B400,inshore,15,30,side,400,BV,7.082553793946947,local sea component,True,3
+30-15B400,inshore,15,30,side,400,TL,8.94375,p1 only,True,3
+30-15B400,inshore,15,30,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+30-15B500,inshore,15,30,side,500,RINA,20.833333333333336,moderate sea component,True,3
+30-15B500,inshore,15,30,side,500,BV,7.082553793946947,local sea component,True,3
+30-15B500,inshore,15,30,side,500,TL,8.94375,p1 only,True,3
+30-15B500,inshore,15,30,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+30-15B600,inshore,15,30,side,600,RINA,20.833333333333336,moderate sea component,True,3
+30-15B600,inshore,15,30,side,600,BV,7.082553793946947,local sea component,True,3
+30-15B600,inshore,15,30,side,600,TL,8.94375,p1 only,True,3
+30-15B600,inshore,15,30,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+30-18D400,inshore,18,30,bottom,400,RINA,28.0,moderate sea component,True,3
+30-18D400,inshore,18,30,bottom,400,BV,14.292516261599998,local sea component,True,3
+30-18D400,inshore,18,30,bottom,400,TL,19.0,p1 only,True,3
+30-18D400,inshore,18,30,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+30-18D500,inshore,18,30,bottom,500,RINA,28.0,moderate sea component,True,3
+30-18D500,inshore,18,30,bottom,500,BV,14.292516261599998,local sea component,True,3
+30-18D500,inshore,18,30,bottom,500,TL,19.0,p1 only,True,3
+30-18D500,inshore,18,30,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+30-18D600,inshore,18,30,bottom,600,RINA,28.0,moderate sea component,True,3
+30-18D600,inshore,18,30,bottom,600,BV,14.292516261599998,local sea component,True,3
+30-18D600,inshore,18,30,bottom,600,TL,19.0,p1 only,True,3
+30-18D600,inshore,18,30,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+30-18B400,inshore,18,30,side,400,RINA,25.0,moderate sea component,True,3
+30-18B400,inshore,18,30,side,400,BV,8.499064552736337,local sea component,True,3
+30-18B400,inshore,18,30,side,400,TL,10.732499999999998,p1 only,True,3
+30-18B400,inshore,18,30,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+30-18B500,inshore,18,30,side,500,RINA,25.0,moderate sea component,True,3
+30-18B500,inshore,18,30,side,500,BV,8.499064552736337,local sea component,True,3
+30-18B500,inshore,18,30,side,500,TL,10.732499999999998,p1 only,True,3
+30-18B500,inshore,18,30,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+30-18B600,inshore,18,30,side,600,RINA,25.0,moderate sea component,True,3
+30-18B600,inshore,18,30,side,600,BV,8.499064552736337,local sea component,True,3
+30-18B600,inshore,18,30,side,600,TL,10.732499999999998,p1 only,True,3
+30-18B600,inshore,18,30,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+40-06D400,inshore,6,40,bottom,400,RINA,10.0,moderate sea component,True,3
+40-06D400,inshore,6,40,bottom,400,BV,6.033149999999999,local sea component,True,3
+40-06D400,inshore,6,40,bottom,400,TL,9.333333333333334,p1 only,True,3
+40-06D400,inshore,6,40,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+40-06D500,inshore,6,40,bottom,500,RINA,10.0,moderate sea component,True,3
+40-06D500,inshore,6,40,bottom,500,BV,6.033149999999999,local sea component,True,3
+40-06D500,inshore,6,40,bottom,500,TL,9.333333333333334,p1 only,True,3
+40-06D500,inshore,6,40,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+40-06D600,inshore,6,40,bottom,600,RINA,10.0,moderate sea component,True,3
+40-06D600,inshore,6,40,bottom,600,BV,6.033149999999999,local sea component,True,3
+40-06D600,inshore,6,40,bottom,600,TL,9.333333333333334,p1 only,True,3
+40-06D600,inshore,6,40,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,3
+40-06B400,inshore,6,40,side,400,RINA,10.0,moderate sea component,True,3
+40-06B400,inshore,6,40,side,400,BV,5.88,local sea component,True,3
+40-06B400,inshore,6,40,side,400,TL,6.000000000000001,p1 only,True,3
+40-06B400,inshore,6,40,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+40-06B500,inshore,6,40,side,500,RINA,10.0,moderate sea component,True,3
+40-06B500,inshore,6,40,side,500,BV,5.88,local sea component,True,3
+40-06B500,inshore,6,40,side,500,TL,6.000000000000001,p1 only,True,3
+40-06B500,inshore,6,40,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+40-06B600,inshore,6,40,side,600,RINA,10.0,moderate sea component,True,3
+40-06B600,inshore,6,40,side,600,BV,5.88,local sea component,True,3
+40-06B600,inshore,6,40,side,600,TL,6.000000000000001,p1 only,True,3
+40-06B600,inshore,6,40,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,3
+40-09D400,inshore,9,40,bottom,400,RINA,14.0,moderate sea component,True,3
+40-09D400,inshore,9,40,bottom,400,BV,8.4085982379,local sea component,True,3
+40-09D400,inshore,9,40,bottom,400,TL,11.75,p1 only,True,3
+40-09D400,inshore,9,40,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+40-09D500,inshore,9,40,bottom,500,RINA,14.0,moderate sea component,True,3
+40-09D500,inshore,9,40,bottom,500,BV,8.4085982379,local sea component,True,3
+40-09D500,inshore,9,40,bottom,500,TL,11.75,p1 only,True,3
+40-09D500,inshore,9,40,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+40-09D600,inshore,9,40,bottom,600,RINA,14.0,moderate sea component,True,3
+40-09D600,inshore,9,40,bottom,600,BV,8.4085982379,local sea component,True,3
+40-09D600,inshore,9,40,bottom,600,TL,11.75,p1 only,True,3
+40-09D600,inshore,9,40,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,3
+40-09B400,inshore,9,40,side,400,RINA,12.5,moderate sea component,True,3
+40-09B400,inshore,9,40,side,400,BV,5.88,local sea component,True,3
+40-09B400,inshore,9,40,side,400,TL,6.75,p1 only,True,3
+40-09B400,inshore,9,40,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+40-09B500,inshore,9,40,side,500,RINA,12.5,moderate sea component,True,3
+40-09B500,inshore,9,40,side,500,BV,5.88,local sea component,True,3
+40-09B500,inshore,9,40,side,500,TL,6.75,p1 only,True,3
+40-09B500,inshore,9,40,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+40-09B600,inshore,9,40,side,600,RINA,12.5,moderate sea component,True,3
+40-09B600,inshore,9,40,side,600,BV,5.88,local sea component,True,3
+40-09B600,inshore,9,40,side,600,TL,6.75,p1 only,True,3
+40-09B600,inshore,9,40,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,3
+40-12D400,inshore,12,40,bottom,400,RINA,18.666666666666664,moderate sea component,True,3
+40-12D400,inshore,12,40,bottom,400,BV,10.382284269600001,local sea component,True,3
+40-12D400,inshore,12,40,bottom,400,TL,14.166666666666664,p1 only,True,3
+40-12D400,inshore,12,40,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+40-12D500,inshore,12,40,bottom,500,RINA,18.666666666666664,moderate sea component,True,3
+40-12D500,inshore,12,40,bottom,500,BV,10.382284269600001,local sea component,True,3
+40-12D500,inshore,12,40,bottom,500,TL,14.166666666666664,p1 only,True,3
+40-12D500,inshore,12,40,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+40-12D600,inshore,12,40,bottom,600,RINA,18.666666666666664,moderate sea component,True,3
+40-12D600,inshore,12,40,bottom,600,BV,10.382284269600001,local sea component,True,3
+40-12D600,inshore,12,40,bottom,600,TL,14.166666666666664,p1 only,True,3
+40-12D600,inshore,12,40,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,3
+40-12B400,inshore,12,40,side,400,RINA,16.666666666666664,moderate sea component,True,3
+40-12B400,inshore,12,40,side,400,BV,5.88,local sea component,True,3
+40-12B400,inshore,12,40,side,400,TL,7.499999999999999,p1 only,True,3
+40-12B400,inshore,12,40,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+40-12B500,inshore,12,40,side,500,RINA,16.666666666666664,moderate sea component,True,3
+40-12B500,inshore,12,40,side,500,BV,5.88,local sea component,True,3
+40-12B500,inshore,12,40,side,500,TL,7.499999999999999,p1 only,True,3
+40-12B500,inshore,12,40,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+40-12B600,inshore,12,40,side,600,RINA,16.666666666666664,moderate sea component,True,3
+40-12B600,inshore,12,40,side,600,BV,5.88,local sea component,True,3
+40-12B600,inshore,12,40,side,600,TL,7.499999999999999,p1 only,True,3
+40-12B600,inshore,12,40,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,3
+40-15D400,inshore,15,40,bottom,400,RINA,23.333333333333336,moderate sea component,True,3
+40-15D400,inshore,15,40,bottom,400,BV,12.343590277499997,local sea component,True,3
+40-15D400,inshore,15,40,bottom,400,TL,16.583333333333332,p1 only,True,3
+40-15D400,inshore,15,40,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+40-15D500,inshore,15,40,bottom,500,RINA,23.333333333333336,moderate sea component,True,3
+40-15D500,inshore,15,40,bottom,500,BV,12.343590277499997,local sea component,True,3
+40-15D500,inshore,15,40,bottom,500,TL,16.583333333333332,p1 only,True,3
+40-15D500,inshore,15,40,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+40-15D600,inshore,15,40,bottom,600,RINA,23.333333333333336,moderate sea component,True,3
+40-15D600,inshore,15,40,bottom,600,BV,12.343590277499997,local sea component,True,3
+40-15D600,inshore,15,40,bottom,600,TL,16.583333333333332,p1 only,True,3
+40-15D600,inshore,15,40,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,3
+40-15B400,inshore,15,40,side,400,RINA,20.833333333333336,moderate sea component,True,3
+40-15B400,inshore,15,40,side,400,BV,7.082553793946947,local sea component,True,3
+40-15B400,inshore,15,40,side,400,TL,8.94375,p1 only,True,3
+40-15B400,inshore,15,40,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+40-15B500,inshore,15,40,side,500,RINA,20.833333333333336,moderate sea component,True,3
+40-15B500,inshore,15,40,side,500,BV,7.082553793946947,local sea component,True,3
+40-15B500,inshore,15,40,side,500,TL,8.94375,p1 only,True,3
+40-15B500,inshore,15,40,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+40-15B600,inshore,15,40,side,600,RINA,20.833333333333336,moderate sea component,True,3
+40-15B600,inshore,15,40,side,600,BV,7.082553793946947,local sea component,True,3
+40-15B600,inshore,15,40,side,600,TL,8.94375,p1 only,True,3
+40-15B600,inshore,15,40,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,3
+40-18D400,inshore,18,40,bottom,400,RINA,28.0,moderate sea component,True,3
+40-18D400,inshore,18,40,bottom,400,BV,14.292516261599998,local sea component,True,3
+40-18D400,inshore,18,40,bottom,400,TL,19.0,p1 only,True,3
+40-18D400,inshore,18,40,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+40-18D500,inshore,18,40,bottom,500,RINA,28.0,moderate sea component,True,3
+40-18D500,inshore,18,40,bottom,500,BV,14.292516261599998,local sea component,True,3
+40-18D500,inshore,18,40,bottom,500,TL,19.0,p1 only,True,3
+40-18D500,inshore,18,40,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+40-18D600,inshore,18,40,bottom,600,RINA,28.0,moderate sea component,True,3
+40-18D600,inshore,18,40,bottom,600,BV,14.292516261599998,local sea component,True,3
+40-18D600,inshore,18,40,bottom,600,TL,19.0,p1 only,True,3
+40-18D600,inshore,18,40,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,3
+40-18B400,inshore,18,40,side,400,RINA,25.0,moderate sea component,True,3
+40-18B400,inshore,18,40,side,400,BV,8.499064552736337,local sea component,True,3
+40-18B400,inshore,18,40,side,400,TL,10.732499999999998,p1 only,True,3
+40-18B400,inshore,18,40,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+40-18B500,inshore,18,40,side,500,RINA,25.0,moderate sea component,True,3
+40-18B500,inshore,18,40,side,500,BV,8.499064552736337,local sea component,True,3
+40-18B500,inshore,18,40,side,500,TL,10.732499999999998,p1 only,True,3
+40-18B500,inshore,18,40,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+40-18B600,inshore,18,40,side,600,RINA,25.0,moderate sea component,True,3
+40-18B600,inshore,18,40,side,600,BV,8.499064552736337,local sea component,True,3
+40-18B600,inshore,18,40,side,600,TL,10.732499999999998,p1 only,True,3
+40-18B600,inshore,18,40,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,3
+O-15-06D400,offshore,6,15,bottom,400,RINA,,outside HDPE scope,False,0
+O-15-06D400,offshore,6,15,bottom,400,BV,6.033149999999999,local sea component,True,2
+O-15-06D400,offshore,6,15,bottom,400,TL,9.333333333333334,p1 only,True,2
+O-15-06D400,offshore,6,15,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-15-06D500,offshore,6,15,bottom,500,RINA,,outside HDPE scope,False,0
+O-15-06D500,offshore,6,15,bottom,500,BV,6.033149999999999,local sea component,True,2
+O-15-06D500,offshore,6,15,bottom,500,TL,9.333333333333334,p1 only,True,2
+O-15-06D500,offshore,6,15,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-15-06D600,offshore,6,15,bottom,600,RINA,,outside HDPE scope,False,0
+O-15-06D600,offshore,6,15,bottom,600,BV,6.033149999999999,local sea component,True,2
+O-15-06D600,offshore,6,15,bottom,600,TL,9.333333333333334,p1 only,True,2
+O-15-06D600,offshore,6,15,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-15-06B400,offshore,6,15,side,400,RINA,,outside HDPE scope,False,0
+O-15-06B400,offshore,6,15,side,400,BV,6.033149999999999,local sea component,True,2
+O-15-06B400,offshore,6,15,side,400,TL,6.000000000000001,p1 only,True,2
+O-15-06B400,offshore,6,15,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-06B500,offshore,6,15,side,500,RINA,,outside HDPE scope,False,0
+O-15-06B500,offshore,6,15,side,500,BV,6.033149999999999,local sea component,True,2
+O-15-06B500,offshore,6,15,side,500,TL,6.000000000000001,p1 only,True,2
+O-15-06B500,offshore,6,15,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-06B600,offshore,6,15,side,600,RINA,,outside HDPE scope,False,0
+O-15-06B600,offshore,6,15,side,600,BV,6.033149999999999,local sea component,True,2
+O-15-06B600,offshore,6,15,side,600,TL,6.000000000000001,p1 only,True,2
+O-15-06B600,offshore,6,15,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-09D400,offshore,9,15,bottom,400,RINA,,outside HDPE scope,False,0
+O-15-09D400,offshore,9,15,bottom,400,BV,9.049724999999999,local sea component,True,2
+O-15-09D400,offshore,9,15,bottom,400,TL,11.75,p1 only,True,2
+O-15-09D400,offshore,9,15,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-15-09D500,offshore,9,15,bottom,500,RINA,,outside HDPE scope,False,0
+O-15-09D500,offshore,9,15,bottom,500,BV,9.049724999999999,local sea component,True,2
+O-15-09D500,offshore,9,15,bottom,500,TL,11.75,p1 only,True,2
+O-15-09D500,offshore,9,15,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-15-09D600,offshore,9,15,bottom,600,RINA,,outside HDPE scope,False,0
+O-15-09D600,offshore,9,15,bottom,600,BV,9.049724999999999,local sea component,True,2
+O-15-09D600,offshore,9,15,bottom,600,TL,11.75,p1 only,True,2
+O-15-09D600,offshore,9,15,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-15-09B400,offshore,9,15,side,400,RINA,,outside HDPE scope,False,0
+O-15-09B400,offshore,9,15,side,400,BV,7.35,local sea component,True,2
+O-15-09B400,offshore,9,15,side,400,TL,6.75,p1 only,True,2
+O-15-09B400,offshore,9,15,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-09B500,offshore,9,15,side,500,RINA,,outside HDPE scope,False,0
+O-15-09B500,offshore,9,15,side,500,BV,7.35,local sea component,True,2
+O-15-09B500,offshore,9,15,side,500,TL,6.75,p1 only,True,2
+O-15-09B500,offshore,9,15,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-09B600,offshore,9,15,side,600,RINA,,outside HDPE scope,False,0
+O-15-09B600,offshore,9,15,side,600,BV,7.35,local sea component,True,2
+O-15-09B600,offshore,9,15,side,600,TL,6.75,p1 only,True,2
+O-15-09B600,offshore,9,15,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-12D400,offshore,12,15,bottom,400,RINA,,outside HDPE scope,False,0
+O-15-12D400,offshore,12,15,bottom,400,BV,11.637155337,local sea component,True,2
+O-15-12D400,offshore,12,15,bottom,400,TL,14.166666666666664,p1 only,True,2
+O-15-12D400,offshore,12,15,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-15-12D500,offshore,12,15,bottom,500,RINA,,outside HDPE scope,False,0
+O-15-12D500,offshore,12,15,bottom,500,BV,11.637155337,local sea component,True,2
+O-15-12D500,offshore,12,15,bottom,500,TL,14.166666666666664,p1 only,True,2
+O-15-12D500,offshore,12,15,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-15-12D600,offshore,12,15,bottom,600,RINA,,outside HDPE scope,False,0
+O-15-12D600,offshore,12,15,bottom,600,BV,11.637155337,local sea component,True,2
+O-15-12D600,offshore,12,15,bottom,600,TL,14.166666666666664,p1 only,True,2
+O-15-12D600,offshore,12,15,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-15-12B400,offshore,12,15,side,400,RINA,,outside HDPE scope,False,0
+O-15-12B400,offshore,12,15,side,400,BV,7.35,local sea component,True,2
+O-15-12B400,offshore,12,15,side,400,TL,7.499999999999999,p1 only,True,2
+O-15-12B400,offshore,12,15,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-12B500,offshore,12,15,side,500,RINA,,outside HDPE scope,False,0
+O-15-12B500,offshore,12,15,side,500,BV,7.35,local sea component,True,2
+O-15-12B500,offshore,12,15,side,500,TL,7.499999999999999,p1 only,True,2
+O-15-12B500,offshore,12,15,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-12B600,offshore,12,15,side,600,RINA,,outside HDPE scope,False,0
+O-15-12B600,offshore,12,15,side,600,BV,7.35,local sea component,True,2
+O-15-12B600,offshore,12,15,side,600,TL,7.499999999999999,p1 only,True,2
+O-15-12B600,offshore,12,15,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-15D400,offshore,15,15,bottom,400,RINA,,outside HDPE scope,False,0
+O-15-15D400,offshore,15,15,bottom,400,BV,13.753612846874997,local sea component,True,2
+O-15-15D400,offshore,15,15,bottom,400,TL,16.583333333333332,p1 only,True,2
+O-15-15D400,offshore,15,15,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-15-15D500,offshore,15,15,bottom,500,RINA,,outside HDPE scope,False,0
+O-15-15D500,offshore,15,15,bottom,500,BV,13.753612846874997,local sea component,True,2
+O-15-15D500,offshore,15,15,bottom,500,TL,16.583333333333332,p1 only,True,2
+O-15-15D500,offshore,15,15,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-15-15D600,offshore,15,15,bottom,600,RINA,,outside HDPE scope,False,0
+O-15-15D600,offshore,15,15,bottom,600,BV,13.753612846874997,local sea component,True,2
+O-15-15D600,offshore,15,15,bottom,600,TL,16.583333333333332,p1 only,True,2
+O-15-15D600,offshore,15,15,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-15-15B400,offshore,15,15,side,400,RINA,,outside HDPE scope,False,0
+O-15-15B400,offshore,15,15,side,400,BV,7.35,local sea component,True,2
+O-15-15B400,offshore,15,15,side,400,TL,8.94375,p1 only,True,2
+O-15-15B400,offshore,15,15,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-15B500,offshore,15,15,side,500,RINA,,outside HDPE scope,False,0
+O-15-15B500,offshore,15,15,side,500,BV,7.35,local sea component,True,2
+O-15-15B500,offshore,15,15,side,500,TL,8.94375,p1 only,True,2
+O-15-15B500,offshore,15,15,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-15B600,offshore,15,15,side,600,RINA,,outside HDPE scope,False,0
+O-15-15B600,offshore,15,15,side,600,BV,7.35,local sea component,True,2
+O-15-15B600,offshore,15,15,side,600,TL,8.94375,p1 only,True,2
+O-15-15B600,offshore,15,15,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-18D400,offshore,18,15,bottom,400,RINA,,outside HDPE scope,False,0
+O-15-18D400,offshore,18,15,bottom,400,BV,15.854595326999998,local sea component,True,2
+O-15-18D400,offshore,18,15,bottom,400,TL,19.0,p1 only,True,2
+O-15-18D400,offshore,18,15,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-15-18D500,offshore,18,15,bottom,500,RINA,,outside HDPE scope,False,0
+O-15-18D500,offshore,18,15,bottom,500,BV,15.854595326999998,local sea component,True,2
+O-15-18D500,offshore,18,15,bottom,500,TL,19.0,p1 only,True,2
+O-15-18D500,offshore,18,15,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-15-18D600,offshore,18,15,bottom,600,RINA,,outside HDPE scope,False,0
+O-15-18D600,offshore,18,15,bottom,600,BV,15.854595326999998,local sea component,True,2
+O-15-18D600,offshore,18,15,bottom,600,TL,19.0,p1 only,True,2
+O-15-18D600,offshore,18,15,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-15-18B400,offshore,18,15,side,400,RINA,,outside HDPE scope,False,0
+O-15-18B400,offshore,18,15,side,400,BV,8.499064552736337,local sea component,True,2
+O-15-18B400,offshore,18,15,side,400,TL,10.732499999999998,p1 only,True,2
+O-15-18B400,offshore,18,15,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-18B500,offshore,18,15,side,500,RINA,,outside HDPE scope,False,0
+O-15-18B500,offshore,18,15,side,500,BV,8.499064552736337,local sea component,True,2
+O-15-18B500,offshore,18,15,side,500,TL,10.732499999999998,p1 only,True,2
+O-15-18B500,offshore,18,15,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-15-18B600,offshore,18,15,side,600,RINA,,outside HDPE scope,False,0
+O-15-18B600,offshore,18,15,side,600,BV,8.499064552736337,local sea component,True,2
+O-15-18B600,offshore,18,15,side,600,TL,10.732499999999998,p1 only,True,2
+O-15-18B600,offshore,18,15,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-06D400,offshore,6,20,bottom,400,RINA,,outside HDPE scope,False,0
+O-20-06D400,offshore,6,20,bottom,400,BV,6.033149999999999,local sea component,True,2
+O-20-06D400,offshore,6,20,bottom,400,TL,9.333333333333334,p1 only,True,2
+O-20-06D400,offshore,6,20,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-20-06D500,offshore,6,20,bottom,500,RINA,,outside HDPE scope,False,0
+O-20-06D500,offshore,6,20,bottom,500,BV,6.033149999999999,local sea component,True,2
+O-20-06D500,offshore,6,20,bottom,500,TL,9.333333333333334,p1 only,True,2
+O-20-06D500,offshore,6,20,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-20-06D600,offshore,6,20,bottom,600,RINA,,outside HDPE scope,False,0
+O-20-06D600,offshore,6,20,bottom,600,BV,6.033149999999999,local sea component,True,2
+O-20-06D600,offshore,6,20,bottom,600,TL,9.333333333333334,p1 only,True,2
+O-20-06D600,offshore,6,20,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-20-06B400,offshore,6,20,side,400,RINA,,outside HDPE scope,False,0
+O-20-06B400,offshore,6,20,side,400,BV,6.033149999999999,local sea component,True,2
+O-20-06B400,offshore,6,20,side,400,TL,6.000000000000001,p1 only,True,2
+O-20-06B400,offshore,6,20,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-06B500,offshore,6,20,side,500,RINA,,outside HDPE scope,False,0
+O-20-06B500,offshore,6,20,side,500,BV,6.033149999999999,local sea component,True,2
+O-20-06B500,offshore,6,20,side,500,TL,6.000000000000001,p1 only,True,2
+O-20-06B500,offshore,6,20,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-06B600,offshore,6,20,side,600,RINA,,outside HDPE scope,False,0
+O-20-06B600,offshore,6,20,side,600,BV,6.033149999999999,local sea component,True,2
+O-20-06B600,offshore,6,20,side,600,TL,6.000000000000001,p1 only,True,2
+O-20-06B600,offshore,6,20,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-09D400,offshore,9,20,bottom,400,RINA,,outside HDPE scope,False,0
+O-20-09D400,offshore,9,20,bottom,400,BV,9.049724999999999,local sea component,True,2
+O-20-09D400,offshore,9,20,bottom,400,TL,11.75,p1 only,True,2
+O-20-09D400,offshore,9,20,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-20-09D500,offshore,9,20,bottom,500,RINA,,outside HDPE scope,False,0
+O-20-09D500,offshore,9,20,bottom,500,BV,9.049724999999999,local sea component,True,2
+O-20-09D500,offshore,9,20,bottom,500,TL,11.75,p1 only,True,2
+O-20-09D500,offshore,9,20,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-20-09D600,offshore,9,20,bottom,600,RINA,,outside HDPE scope,False,0
+O-20-09D600,offshore,9,20,bottom,600,BV,9.049724999999999,local sea component,True,2
+O-20-09D600,offshore,9,20,bottom,600,TL,11.75,p1 only,True,2
+O-20-09D600,offshore,9,20,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-20-09B400,offshore,9,20,side,400,RINA,,outside HDPE scope,False,0
+O-20-09B400,offshore,9,20,side,400,BV,7.35,local sea component,True,2
+O-20-09B400,offshore,9,20,side,400,TL,6.75,p1 only,True,2
+O-20-09B400,offshore,9,20,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-09B500,offshore,9,20,side,500,RINA,,outside HDPE scope,False,0
+O-20-09B500,offshore,9,20,side,500,BV,7.35,local sea component,True,2
+O-20-09B500,offshore,9,20,side,500,TL,6.75,p1 only,True,2
+O-20-09B500,offshore,9,20,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-09B600,offshore,9,20,side,600,RINA,,outside HDPE scope,False,0
+O-20-09B600,offshore,9,20,side,600,BV,7.35,local sea component,True,2
+O-20-09B600,offshore,9,20,side,600,TL,6.75,p1 only,True,2
+O-20-09B600,offshore,9,20,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-12D400,offshore,12,20,bottom,400,RINA,,outside HDPE scope,False,0
+O-20-12D400,offshore,12,20,bottom,400,BV,11.637155337,local sea component,True,2
+O-20-12D400,offshore,12,20,bottom,400,TL,14.166666666666664,p1 only,True,2
+O-20-12D400,offshore,12,20,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-20-12D500,offshore,12,20,bottom,500,RINA,,outside HDPE scope,False,0
+O-20-12D500,offshore,12,20,bottom,500,BV,11.637155337,local sea component,True,2
+O-20-12D500,offshore,12,20,bottom,500,TL,14.166666666666664,p1 only,True,2
+O-20-12D500,offshore,12,20,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-20-12D600,offshore,12,20,bottom,600,RINA,,outside HDPE scope,False,0
+O-20-12D600,offshore,12,20,bottom,600,BV,11.637155337,local sea component,True,2
+O-20-12D600,offshore,12,20,bottom,600,TL,14.166666666666664,p1 only,True,2
+O-20-12D600,offshore,12,20,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-20-12B400,offshore,12,20,side,400,RINA,,outside HDPE scope,False,0
+O-20-12B400,offshore,12,20,side,400,BV,7.35,local sea component,True,2
+O-20-12B400,offshore,12,20,side,400,TL,7.499999999999999,p1 only,True,2
+O-20-12B400,offshore,12,20,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-12B500,offshore,12,20,side,500,RINA,,outside HDPE scope,False,0
+O-20-12B500,offshore,12,20,side,500,BV,7.35,local sea component,True,2
+O-20-12B500,offshore,12,20,side,500,TL,7.499999999999999,p1 only,True,2
+O-20-12B500,offshore,12,20,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-12B600,offshore,12,20,side,600,RINA,,outside HDPE scope,False,0
+O-20-12B600,offshore,12,20,side,600,BV,7.35,local sea component,True,2
+O-20-12B600,offshore,12,20,side,600,TL,7.499999999999999,p1 only,True,2
+O-20-12B600,offshore,12,20,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-15D400,offshore,15,20,bottom,400,RINA,,outside HDPE scope,False,0
+O-20-15D400,offshore,15,20,bottom,400,BV,13.753612846874997,local sea component,True,2
+O-20-15D400,offshore,15,20,bottom,400,TL,16.583333333333332,p1 only,True,2
+O-20-15D400,offshore,15,20,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-20-15D500,offshore,15,20,bottom,500,RINA,,outside HDPE scope,False,0
+O-20-15D500,offshore,15,20,bottom,500,BV,13.753612846874997,local sea component,True,2
+O-20-15D500,offshore,15,20,bottom,500,TL,16.583333333333332,p1 only,True,2
+O-20-15D500,offshore,15,20,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-20-15D600,offshore,15,20,bottom,600,RINA,,outside HDPE scope,False,0
+O-20-15D600,offshore,15,20,bottom,600,BV,13.753612846874997,local sea component,True,2
+O-20-15D600,offshore,15,20,bottom,600,TL,16.583333333333332,p1 only,True,2
+O-20-15D600,offshore,15,20,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-20-15B400,offshore,15,20,side,400,RINA,,outside HDPE scope,False,0
+O-20-15B400,offshore,15,20,side,400,BV,7.35,local sea component,True,2
+O-20-15B400,offshore,15,20,side,400,TL,8.94375,p1 only,True,2
+O-20-15B400,offshore,15,20,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-15B500,offshore,15,20,side,500,RINA,,outside HDPE scope,False,0
+O-20-15B500,offshore,15,20,side,500,BV,7.35,local sea component,True,2
+O-20-15B500,offshore,15,20,side,500,TL,8.94375,p1 only,True,2
+O-20-15B500,offshore,15,20,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-15B600,offshore,15,20,side,600,RINA,,outside HDPE scope,False,0
+O-20-15B600,offshore,15,20,side,600,BV,7.35,local sea component,True,2
+O-20-15B600,offshore,15,20,side,600,TL,8.94375,p1 only,True,2
+O-20-15B600,offshore,15,20,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-18D400,offshore,18,20,bottom,400,RINA,,outside HDPE scope,False,0
+O-20-18D400,offshore,18,20,bottom,400,BV,15.854595326999998,local sea component,True,2
+O-20-18D400,offshore,18,20,bottom,400,TL,19.0,p1 only,True,2
+O-20-18D400,offshore,18,20,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-20-18D500,offshore,18,20,bottom,500,RINA,,outside HDPE scope,False,0
+O-20-18D500,offshore,18,20,bottom,500,BV,15.854595326999998,local sea component,True,2
+O-20-18D500,offshore,18,20,bottom,500,TL,19.0,p1 only,True,2
+O-20-18D500,offshore,18,20,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-20-18D600,offshore,18,20,bottom,600,RINA,,outside HDPE scope,False,0
+O-20-18D600,offshore,18,20,bottom,600,BV,15.854595326999998,local sea component,True,2
+O-20-18D600,offshore,18,20,bottom,600,TL,19.0,p1 only,True,2
+O-20-18D600,offshore,18,20,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-20-18B400,offshore,18,20,side,400,RINA,,outside HDPE scope,False,0
+O-20-18B400,offshore,18,20,side,400,BV,8.499064552736337,local sea component,True,2
+O-20-18B400,offshore,18,20,side,400,TL,10.732499999999998,p1 only,True,2
+O-20-18B400,offshore,18,20,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-18B500,offshore,18,20,side,500,RINA,,outside HDPE scope,False,0
+O-20-18B500,offshore,18,20,side,500,BV,8.499064552736337,local sea component,True,2
+O-20-18B500,offshore,18,20,side,500,TL,10.732499999999998,p1 only,True,2
+O-20-18B500,offshore,18,20,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-20-18B600,offshore,18,20,side,600,RINA,,outside HDPE scope,False,0
+O-20-18B600,offshore,18,20,side,600,BV,8.499064552736337,local sea component,True,2
+O-20-18B600,offshore,18,20,side,600,TL,10.732499999999998,p1 only,True,2
+O-20-18B600,offshore,18,20,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-06D400,offshore,6,30,bottom,400,RINA,,outside HDPE scope,False,0
+O-30-06D400,offshore,6,30,bottom,400,BV,6.033149999999999,local sea component,True,2
+O-30-06D400,offshore,6,30,bottom,400,TL,9.333333333333334,p1 only,True,2
+O-30-06D400,offshore,6,30,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-30-06D500,offshore,6,30,bottom,500,RINA,,outside HDPE scope,False,0
+O-30-06D500,offshore,6,30,bottom,500,BV,6.033149999999999,local sea component,True,2
+O-30-06D500,offshore,6,30,bottom,500,TL,9.333333333333334,p1 only,True,2
+O-30-06D500,offshore,6,30,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-30-06D600,offshore,6,30,bottom,600,RINA,,outside HDPE scope,False,0
+O-30-06D600,offshore,6,30,bottom,600,BV,6.033149999999999,local sea component,True,2
+O-30-06D600,offshore,6,30,bottom,600,TL,9.333333333333334,p1 only,True,2
+O-30-06D600,offshore,6,30,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-30-06B400,offshore,6,30,side,400,RINA,,outside HDPE scope,False,0
+O-30-06B400,offshore,6,30,side,400,BV,6.033149999999999,local sea component,True,2
+O-30-06B400,offshore,6,30,side,400,TL,6.000000000000001,p1 only,True,2
+O-30-06B400,offshore,6,30,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-06B500,offshore,6,30,side,500,RINA,,outside HDPE scope,False,0
+O-30-06B500,offshore,6,30,side,500,BV,6.033149999999999,local sea component,True,2
+O-30-06B500,offshore,6,30,side,500,TL,6.000000000000001,p1 only,True,2
+O-30-06B500,offshore,6,30,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-06B600,offshore,6,30,side,600,RINA,,outside HDPE scope,False,0
+O-30-06B600,offshore,6,30,side,600,BV,6.033149999999999,local sea component,True,2
+O-30-06B600,offshore,6,30,side,600,TL,6.000000000000001,p1 only,True,2
+O-30-06B600,offshore,6,30,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-09D400,offshore,9,30,bottom,400,RINA,,outside HDPE scope,False,0
+O-30-09D400,offshore,9,30,bottom,400,BV,9.049724999999999,local sea component,True,2
+O-30-09D400,offshore,9,30,bottom,400,TL,11.75,p1 only,True,2
+O-30-09D400,offshore,9,30,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-30-09D500,offshore,9,30,bottom,500,RINA,,outside HDPE scope,False,0
+O-30-09D500,offshore,9,30,bottom,500,BV,9.049724999999999,local sea component,True,2
+O-30-09D500,offshore,9,30,bottom,500,TL,11.75,p1 only,True,2
+O-30-09D500,offshore,9,30,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-30-09D600,offshore,9,30,bottom,600,RINA,,outside HDPE scope,False,0
+O-30-09D600,offshore,9,30,bottom,600,BV,9.049724999999999,local sea component,True,2
+O-30-09D600,offshore,9,30,bottom,600,TL,11.75,p1 only,True,2
+O-30-09D600,offshore,9,30,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-30-09B400,offshore,9,30,side,400,RINA,,outside HDPE scope,False,0
+O-30-09B400,offshore,9,30,side,400,BV,7.35,local sea component,True,2
+O-30-09B400,offshore,9,30,side,400,TL,6.75,p1 only,True,2
+O-30-09B400,offshore,9,30,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-09B500,offshore,9,30,side,500,RINA,,outside HDPE scope,False,0
+O-30-09B500,offshore,9,30,side,500,BV,7.35,local sea component,True,2
+O-30-09B500,offshore,9,30,side,500,TL,6.75,p1 only,True,2
+O-30-09B500,offshore,9,30,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-09B600,offshore,9,30,side,600,RINA,,outside HDPE scope,False,0
+O-30-09B600,offshore,9,30,side,600,BV,7.35,local sea component,True,2
+O-30-09B600,offshore,9,30,side,600,TL,6.75,p1 only,True,2
+O-30-09B600,offshore,9,30,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-12D400,offshore,12,30,bottom,400,RINA,,outside HDPE scope,False,0
+O-30-12D400,offshore,12,30,bottom,400,BV,11.637155337,local sea component,True,2
+O-30-12D400,offshore,12,30,bottom,400,TL,14.166666666666664,p1 only,True,2
+O-30-12D400,offshore,12,30,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-30-12D500,offshore,12,30,bottom,500,RINA,,outside HDPE scope,False,0
+O-30-12D500,offshore,12,30,bottom,500,BV,11.637155337,local sea component,True,2
+O-30-12D500,offshore,12,30,bottom,500,TL,14.166666666666664,p1 only,True,2
+O-30-12D500,offshore,12,30,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-30-12D600,offshore,12,30,bottom,600,RINA,,outside HDPE scope,False,0
+O-30-12D600,offshore,12,30,bottom,600,BV,11.637155337,local sea component,True,2
+O-30-12D600,offshore,12,30,bottom,600,TL,14.166666666666664,p1 only,True,2
+O-30-12D600,offshore,12,30,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-30-12B400,offshore,12,30,side,400,RINA,,outside HDPE scope,False,0
+O-30-12B400,offshore,12,30,side,400,BV,7.35,local sea component,True,2
+O-30-12B400,offshore,12,30,side,400,TL,7.499999999999999,p1 only,True,2
+O-30-12B400,offshore,12,30,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-12B500,offshore,12,30,side,500,RINA,,outside HDPE scope,False,0
+O-30-12B500,offshore,12,30,side,500,BV,7.35,local sea component,True,2
+O-30-12B500,offshore,12,30,side,500,TL,7.499999999999999,p1 only,True,2
+O-30-12B500,offshore,12,30,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-12B600,offshore,12,30,side,600,RINA,,outside HDPE scope,False,0
+O-30-12B600,offshore,12,30,side,600,BV,7.35,local sea component,True,2
+O-30-12B600,offshore,12,30,side,600,TL,7.499999999999999,p1 only,True,2
+O-30-12B600,offshore,12,30,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-15D400,offshore,15,30,bottom,400,RINA,,outside HDPE scope,False,0
+O-30-15D400,offshore,15,30,bottom,400,BV,13.753612846874997,local sea component,True,2
+O-30-15D400,offshore,15,30,bottom,400,TL,16.583333333333332,p1 only,True,2
+O-30-15D400,offshore,15,30,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-30-15D500,offshore,15,30,bottom,500,RINA,,outside HDPE scope,False,0
+O-30-15D500,offshore,15,30,bottom,500,BV,13.753612846874997,local sea component,True,2
+O-30-15D500,offshore,15,30,bottom,500,TL,16.583333333333332,p1 only,True,2
+O-30-15D500,offshore,15,30,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-30-15D600,offshore,15,30,bottom,600,RINA,,outside HDPE scope,False,0
+O-30-15D600,offshore,15,30,bottom,600,BV,13.753612846874997,local sea component,True,2
+O-30-15D600,offshore,15,30,bottom,600,TL,16.583333333333332,p1 only,True,2
+O-30-15D600,offshore,15,30,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-30-15B400,offshore,15,30,side,400,RINA,,outside HDPE scope,False,0
+O-30-15B400,offshore,15,30,side,400,BV,7.35,local sea component,True,2
+O-30-15B400,offshore,15,30,side,400,TL,8.94375,p1 only,True,2
+O-30-15B400,offshore,15,30,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-15B500,offshore,15,30,side,500,RINA,,outside HDPE scope,False,0
+O-30-15B500,offshore,15,30,side,500,BV,7.35,local sea component,True,2
+O-30-15B500,offshore,15,30,side,500,TL,8.94375,p1 only,True,2
+O-30-15B500,offshore,15,30,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-15B600,offshore,15,30,side,600,RINA,,outside HDPE scope,False,0
+O-30-15B600,offshore,15,30,side,600,BV,7.35,local sea component,True,2
+O-30-15B600,offshore,15,30,side,600,TL,8.94375,p1 only,True,2
+O-30-15B600,offshore,15,30,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-18D400,offshore,18,30,bottom,400,RINA,,outside HDPE scope,False,0
+O-30-18D400,offshore,18,30,bottom,400,BV,15.854595326999998,local sea component,True,2
+O-30-18D400,offshore,18,30,bottom,400,TL,19.0,p1 only,True,2
+O-30-18D400,offshore,18,30,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-30-18D500,offshore,18,30,bottom,500,RINA,,outside HDPE scope,False,0
+O-30-18D500,offshore,18,30,bottom,500,BV,15.854595326999998,local sea component,True,2
+O-30-18D500,offshore,18,30,bottom,500,TL,19.0,p1 only,True,2
+O-30-18D500,offshore,18,30,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-30-18D600,offshore,18,30,bottom,600,RINA,,outside HDPE scope,False,0
+O-30-18D600,offshore,18,30,bottom,600,BV,15.854595326999998,local sea component,True,2
+O-30-18D600,offshore,18,30,bottom,600,TL,19.0,p1 only,True,2
+O-30-18D600,offshore,18,30,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-30-18B400,offshore,18,30,side,400,RINA,,outside HDPE scope,False,0
+O-30-18B400,offshore,18,30,side,400,BV,8.499064552736337,local sea component,True,2
+O-30-18B400,offshore,18,30,side,400,TL,10.732499999999998,p1 only,True,2
+O-30-18B400,offshore,18,30,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-18B500,offshore,18,30,side,500,RINA,,outside HDPE scope,False,0
+O-30-18B500,offshore,18,30,side,500,BV,8.499064552736337,local sea component,True,2
+O-30-18B500,offshore,18,30,side,500,TL,10.732499999999998,p1 only,True,2
+O-30-18B500,offshore,18,30,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-30-18B600,offshore,18,30,side,600,RINA,,outside HDPE scope,False,0
+O-30-18B600,offshore,18,30,side,600,BV,8.499064552736337,local sea component,True,2
+O-30-18B600,offshore,18,30,side,600,TL,10.732499999999998,p1 only,True,2
+O-30-18B600,offshore,18,30,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-06D400,offshore,6,40,bottom,400,RINA,,outside HDPE scope,False,0
+O-40-06D400,offshore,6,40,bottom,400,BV,6.033149999999999,local sea component,True,2
+O-40-06D400,offshore,6,40,bottom,400,TL,9.333333333333334,p1 only,True,2
+O-40-06D400,offshore,6,40,bottom,400,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-40-06D500,offshore,6,40,bottom,500,RINA,,outside HDPE scope,False,0
+O-40-06D500,offshore,6,40,bottom,500,BV,6.033149999999999,local sea component,True,2
+O-40-06D500,offshore,6,40,bottom,500,TL,9.333333333333334,p1 only,True,2
+O-40-06D500,offshore,6,40,bottom,500,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-40-06D600,offshore,6,40,bottom,600,RINA,,outside HDPE scope,False,0
+O-40-06D600,offshore,6,40,bottom,600,BV,6.033149999999999,local sea component,True,2
+O-40-06D600,offshore,6,40,bottom,600,TL,9.333333333333334,p1 only,True,2
+O-40-06D600,offshore,6,40,bottom,600,LR,21.704506404207166,SSC 2026-07 shell only / PBP,True,2
+O-40-06B400,offshore,6,40,side,400,RINA,,outside HDPE scope,False,0
+O-40-06B400,offshore,6,40,side,400,BV,6.033149999999999,local sea component,True,2
+O-40-06B400,offshore,6,40,side,400,TL,6.000000000000001,p1 only,True,2
+O-40-06B400,offshore,6,40,side,400,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-06B500,offshore,6,40,side,500,RINA,,outside HDPE scope,False,0
+O-40-06B500,offshore,6,40,side,500,BV,6.033149999999999,local sea component,True,2
+O-40-06B500,offshore,6,40,side,500,TL,6.000000000000001,p1 only,True,2
+O-40-06B500,offshore,6,40,side,500,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-06B600,offshore,6,40,side,600,RINA,,outside HDPE scope,False,0
+O-40-06B600,offshore,6,40,side,600,BV,6.033149999999999,local sea component,True,2
+O-40-06B600,offshore,6,40,side,600,TL,6.000000000000001,p1 only,True,2
+O-40-06B600,offshore,6,40,side,600,LR,21.704506404207166,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-09D400,offshore,9,40,bottom,400,RINA,,outside HDPE scope,False,0
+O-40-09D400,offshore,9,40,bottom,400,BV,9.049724999999999,local sea component,True,2
+O-40-09D400,offshore,9,40,bottom,400,TL,11.75,p1 only,True,2
+O-40-09D400,offshore,9,40,bottom,400,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-40-09D500,offshore,9,40,bottom,500,RINA,,outside HDPE scope,False,0
+O-40-09D500,offshore,9,40,bottom,500,BV,9.049724999999999,local sea component,True,2
+O-40-09D500,offshore,9,40,bottom,500,TL,11.75,p1 only,True,2
+O-40-09D500,offshore,9,40,bottom,500,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-40-09D600,offshore,9,40,bottom,600,RINA,,outside HDPE scope,False,0
+O-40-09D600,offshore,9,40,bottom,600,BV,9.049724999999999,local sea component,True,2
+O-40-09D600,offshore,9,40,bottom,600,TL,11.75,p1 only,True,2
+O-40-09D600,offshore,9,40,bottom,600,LR,27.5,SSC 2026-07 shell only / PBP,True,2
+O-40-09B400,offshore,9,40,side,400,RINA,,outside HDPE scope,False,0
+O-40-09B400,offshore,9,40,side,400,BV,7.35,local sea component,True,2
+O-40-09B400,offshore,9,40,side,400,TL,6.75,p1 only,True,2
+O-40-09B400,offshore,9,40,side,400,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-09B500,offshore,9,40,side,500,RINA,,outside HDPE scope,False,0
+O-40-09B500,offshore,9,40,side,500,BV,7.35,local sea component,True,2
+O-40-09B500,offshore,9,40,side,500,TL,6.75,p1 only,True,2
+O-40-09B500,offshore,9,40,side,500,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-09B600,offshore,9,40,side,600,RINA,,outside HDPE scope,False,0
+O-40-09B600,offshore,9,40,side,600,BV,7.35,local sea component,True,2
+O-40-09B600,offshore,9,40,side,600,TL,6.75,p1 only,True,2
+O-40-09B600,offshore,9,40,side,600,LR,27.5,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-12D400,offshore,12,40,bottom,400,RINA,,outside HDPE scope,False,0
+O-40-12D400,offshore,12,40,bottom,400,BV,11.637155337,local sea component,True,2
+O-40-12D400,offshore,12,40,bottom,400,TL,14.166666666666664,p1 only,True,2
+O-40-12D400,offshore,12,40,bottom,400,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-40-12D500,offshore,12,40,bottom,500,RINA,,outside HDPE scope,False,0
+O-40-12D500,offshore,12,40,bottom,500,BV,11.637155337,local sea component,True,2
+O-40-12D500,offshore,12,40,bottom,500,TL,14.166666666666664,p1 only,True,2
+O-40-12D500,offshore,12,40,bottom,500,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-40-12D600,offshore,12,40,bottom,600,RINA,,outside HDPE scope,False,0
+O-40-12D600,offshore,12,40,bottom,600,BV,11.637155337,local sea component,True,2
+O-40-12D600,offshore,12,40,bottom,600,TL,14.166666666666664,p1 only,True,2
+O-40-12D600,offshore,12,40,bottom,600,LR,32.64742878019982,SSC 2026-07 shell only / PBP,True,2
+O-40-12B400,offshore,12,40,side,400,RINA,,outside HDPE scope,False,0
+O-40-12B400,offshore,12,40,side,400,BV,7.35,local sea component,True,2
+O-40-12B400,offshore,12,40,side,400,TL,7.499999999999999,p1 only,True,2
+O-40-12B400,offshore,12,40,side,400,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-12B500,offshore,12,40,side,500,RINA,,outside HDPE scope,False,0
+O-40-12B500,offshore,12,40,side,500,BV,7.35,local sea component,True,2
+O-40-12B500,offshore,12,40,side,500,TL,7.499999999999999,p1 only,True,2
+O-40-12B500,offshore,12,40,side,500,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-12B600,offshore,12,40,side,600,RINA,,outside HDPE scope,False,0
+O-40-12B600,offshore,12,40,side,600,BV,7.35,local sea component,True,2
+O-40-12B600,offshore,12,40,side,600,TL,7.499999999999999,p1 only,True,2
+O-40-12B600,offshore,12,40,side,600,LR,32.64742878019982,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-15D400,offshore,15,40,bottom,400,RINA,,outside HDPE scope,False,0
+O-40-15D400,offshore,15,40,bottom,400,BV,13.753612846874997,local sea component,True,2
+O-40-15D400,offshore,15,40,bottom,400,TL,16.583333333333332,p1 only,True,2
+O-40-15D400,offshore,15,40,bottom,400,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-40-15D500,offshore,15,40,bottom,500,RINA,,outside HDPE scope,False,0
+O-40-15D500,offshore,15,40,bottom,500,BV,13.753612846874997,local sea component,True,2
+O-40-15D500,offshore,15,40,bottom,500,TL,16.583333333333332,p1 only,True,2
+O-40-15D500,offshore,15,40,bottom,500,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-40-15D600,offshore,15,40,bottom,600,RINA,,outside HDPE scope,False,0
+O-40-15D600,offshore,15,40,bottom,600,BV,13.753612846874997,local sea component,True,2
+O-40-15D600,offshore,15,40,bottom,600,TL,16.583333333333332,p1 only,True,2
+O-40-15D600,offshore,15,40,bottom,600,LR,37.38070842988896,SSC 2026-07 shell only / PBP,True,2
+O-40-15B400,offshore,15,40,side,400,RINA,,outside HDPE scope,False,0
+O-40-15B400,offshore,15,40,side,400,BV,7.35,local sea component,True,2
+O-40-15B400,offshore,15,40,side,400,TL,8.94375,p1 only,True,2
+O-40-15B400,offshore,15,40,side,400,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-15B500,offshore,15,40,side,500,RINA,,outside HDPE scope,False,0
+O-40-15B500,offshore,15,40,side,500,BV,7.35,local sea component,True,2
+O-40-15B500,offshore,15,40,side,500,TL,8.94375,p1 only,True,2
+O-40-15B500,offshore,15,40,side,500,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-15B600,offshore,15,40,side,600,RINA,,outside HDPE scope,False,0
+O-40-15B600,offshore,15,40,side,600,BV,7.35,local sea component,True,2
+O-40-15B600,offshore,15,40,side,600,TL,8.94375,p1 only,True,2
+O-40-15B600,offshore,15,40,side,600,LR,37.38070842988896,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-18D400,offshore,18,40,bottom,400,RINA,,outside HDPE scope,False,0
+O-40-18D400,offshore,18,40,bottom,400,BV,15.854595326999998,local sea component,True,2
+O-40-18D400,offshore,18,40,bottom,400,TL,19.0,p1 only,True,2
+O-40-18D400,offshore,18,40,bottom,400,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-40-18D500,offshore,18,40,bottom,500,RINA,,outside HDPE scope,False,0
+O-40-18D500,offshore,18,40,bottom,500,BV,15.854595326999998,local sea component,True,2
+O-40-18D500,offshore,18,40,bottom,500,TL,19.0,p1 only,True,2
+O-40-18D500,offshore,18,40,bottom,500,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-40-18D600,offshore,18,40,bottom,600,RINA,,outside HDPE scope,False,0
+O-40-18D600,offshore,18,40,bottom,600,BV,15.854595326999998,local sea component,True,2
+O-40-18D600,offshore,18,40,bottom,600,TL,19.0,p1 only,True,2
+O-40-18D600,offshore,18,40,bottom,600,LR,41.81980515339464,SSC 2026-07 shell only / PBP,True,2
+O-40-18B400,offshore,18,40,side,400,RINA,,outside HDPE scope,False,0
+O-40-18B400,offshore,18,40,side,400,BV,8.499064552736337,local sea component,True,2
+O-40-18B400,offshore,18,40,side,400,TL,10.732499999999998,p1 only,True,2
+O-40-18B400,offshore,18,40,side,400,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-18B500,offshore,18,40,side,500,RINA,,outside HDPE scope,False,0
+O-40-18B500,offshore,18,40,side,500,BV,8.499064552736337,local sea component,True,2
+O-40-18B500,offshore,18,40,side,500,TL,10.732499999999998,p1 only,True,2
+O-40-18B500,offshore,18,40,side,500,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2
+O-40-18B600,offshore,18,40,side,600,RINA,,outside HDPE scope,False,0
+O-40-18B600,offshore,18,40,side,600,BV,8.499064552736337,local sea component,True,2
+O-40-18B600,offshore,18,40,side,600,TL,10.732499999999998,p1 only,True,2
+O-40-18B600,offshore,18,40,side,600,LR,41.81980515339464,SSC 2026-07 shell only / PSP=PBP,True,2

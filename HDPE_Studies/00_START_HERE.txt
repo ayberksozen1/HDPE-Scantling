@@ -1,0 +1,27 @@
+HDPE Studies v1.0   /   2026
+
+Research use only. Results may contain errors. Do not use for production or construction.
+
+Extract this archive to its own writable folder. Keep every subfolder.
+Use Python 3.12 x64 for Windows, with the Python launcher and Tcl/Tk.
+Double-click HDPE_STUDIES.bat. The first run installs packages from the internet.
+Keep the console open until you finish. Each app uses its own local environment.
+
+For the article choose Run all and Start. The fresh plan has 1,786 unique jobs.
+Check RESULTS.zip and lr_audit.csv.
+LR uses the July 2026 non-impact shell term. See LR_PRESSURE.md.
+
+Choose Run all, Parametric study, Mesh convergence or Validation.
+The preview never starts a solve. Click Start when ready.
+Parametric study uses the fine M4 mesh. The worker limit is 46.
+Actual concurrency depends on available RAM, CPU topology and remaining jobs.
+View log shows detailed events. Active solves shows the running cases.
+Stop keeps the window open. Resume reuses finished jobs where possible.
+Closing the window stops the worker tree. Keep the work folder for recovery.
+Validation restarts all reference checks. A finished study writes a ZIP here.
+Check its timestamp and SUMMARY.txt. Review verification_report.pdf for validation.
+User_Guide.pdf in the folder above explains both programs with screenshots.
+Use the separate HDPE Scantling package for interactive projects.
+
+Local panel analysis for 6–24 m sheet-built HDPE monohulls. Rotationally moulded craft, multihulls and whole-hull analysis are excluded.
+See README.md for the workflow and assumptions.

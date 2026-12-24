@@ -1,0 +1,320 @@
+{
+ "title": "Cases of the accompanying study",
+ "note": "Six panels of the HDPE Studies v1.0 case matrix, each with clamped and with simply supported edges. Pressure and thickness are the values of the matrix, entered here as a manual pressure. The reference results are the matrix values for NL, mesh M4 at 23 °C. They are the same twelve cases as the stored CalculiX comparison under Verification.",
+ "source": "HDPE Studies v1.0 case matrix",
+ "tolerance_pct": 0.01,
+ "cases": [
+  {
+   "id": "P1_clamped",
+   "panel": "P1",
+   "matrix_id": "40-18B400-RI",
+   "pressure_source": "RINA",
+   "thickness_source": "IRS_BKI",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 400.0,
+    "thickness_mm": 22.448434255009687,
+    "pressure_mode": "manual",
+    "pressure_kpa": 25.0,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "clamped",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 1.2945121298299551,
+    "max_abs_bx_MPa": 2.5527521487219156,
+    "max_abs_by_MPa": 3.4466333886875073,
+    "max_von_mises_MPa": 2.5913135858865686
+   },
+   "label": "P1 · RINA pressure on IRS plate · clamped"
+  },
+  {
+   "id": "P1_simple",
+   "panel": "P1",
+   "matrix_id": "40-18B400-RI",
+   "pressure_source": "RINA",
+   "thickness_source": "IRS_BKI",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 400.0,
+    "thickness_mm": 22.448434255009687,
+    "pressure_mode": "manual",
+    "pressure_kpa": 25.0,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "simple",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 4.333810245873951,
+    "max_abs_bx_MPa": 2.771609698967818,
+    "max_abs_by_MPa": 3.9177031452795377,
+    "max_von_mises_MPa": 3.3995479297786524
+   },
+   "label": "P1 · RINA pressure on IRS plate · simply supported"
+  },
+  {
+   "id": "P2_clamped",
+   "panel": "P2",
+   "matrix_id": "20-09D400-BB",
+   "pressure_source": "BV",
+   "thickness_source": "BV",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 400.0,
+    "thickness_mm": 10.0,
+    "pressure_mode": "manual",
+    "pressure_kpa": 8.4085982379,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "clamped",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 4.290826749506359,
+    "max_abs_bx_MPa": 4.168294697096291,
+    "max_abs_by_MPa": 5.475638554044986,
+    "max_von_mises_MPa": 4.300514717768485
+   },
+   "label": "P2 · BV pressure on BV plate · clamped"
+  },
+  {
+   "id": "P2_simple",
+   "panel": "P2",
+   "matrix_id": "20-09D400-BB",
+   "pressure_source": "BV",
+   "thickness_source": "BV",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 400.0,
+    "thickness_mm": 10.0,
+    "pressure_mode": "manual",
+    "pressure_kpa": 8.4085982379,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "simple",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 8.069319114187744,
+    "max_abs_bx_MPa": 2.249524070138748,
+    "max_abs_by_MPa": 3.0975295204614413,
+    "max_von_mises_MPa": 3.490460582711491
+   },
+   "label": "P2 · BV pressure on BV plate · simply supported"
+  },
+  {
+   "id": "P3_clamped",
+   "panel": "P3",
+   "matrix_id": "20-09D600-RR",
+   "pressure_source": "RINA",
+   "thickness_source": "RINA",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 600.0,
+    "thickness_mm": 12.363855899425673,
+    "pressure_mode": "manual",
+    "pressure_kpa": 14.0,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "clamped",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 9.308338276642209,
+    "max_abs_bx_MPa": 8.324637890441691,
+    "max_abs_by_MPa": 8.324637890441519,
+    "max_von_mises_MPa": 6.859705724716524
+   },
+   "label": "P3 · RINA pressure on RINA plate · clamped"
+  },
+  {
+   "id": "P3_simple",
+   "panel": "P3",
+   "matrix_id": "20-09D600-RR",
+   "pressure_source": "RINA",
+   "thickness_source": "RINA",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 600.0,
+    "thickness_mm": 12.363855899425673,
+    "pressure_mode": "manual",
+    "pressure_kpa": 14.0,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "simple",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 13.69973392393619,
+    "max_abs_bx_MPa": 3.2378106518204834,
+    "max_abs_by_MPa": 3.23781065182562,
+    "max_von_mises_MPa": 5.197029679610649
+   },
+   "label": "P3 · RINA pressure on RINA plate · simply supported"
+  },
+  {
+   "id": "P4_clamped",
+   "panel": "P4",
+   "matrix_id": "15-18B400-LR",
+   "pressure_source": "LR",
+   "thickness_source": "RINA",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 400.0,
+    "thickness_mm": 12.2292663146676,
+    "pressure_mode": "manual",
+    "pressure_kpa": 41.81980515339464,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "clamped",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 9.525549194506942,
+    "max_abs_bx_MPa": 12.53016422119639,
+    "max_abs_by_MPa": 15.912463634073156,
+    "max_von_mises_MPa": 13.116880429913971
+   },
+   "label": "P4 · LR pressure on RINA plate · clamped"
+  },
+  {
+   "id": "P4_simple",
+   "panel": "P4",
+   "matrix_id": "15-18B400-LR",
+   "pressure_source": "LR",
+   "thickness_source": "RINA",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 400.0,
+    "thickness_mm": 12.2292663146676,
+    "pressure_mode": "manual",
+    "pressure_kpa": 41.81980515339464,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "simple",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 13.993288338762651,
+    "max_abs_bx_MPa": 5.060988947584102,
+    "max_abs_by_MPa": 6.314696487537838,
+    "max_von_mises_MPa": 10.530577896768943
+   },
+   "label": "P4 · LR pressure on RINA plate · simply supported"
+  },
+  {
+   "id": "P5_clamped",
+   "panel": "P5",
+   "matrix_id": "15-15D500-LB",
+   "pressure_source": "LR",
+   "thickness_source": "BV",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 500.0,
+    "thickness_mm": 10.065208443749894,
+    "pressure_mode": "manual",
+    "pressure_kpa": 37.38070842988896,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "clamped",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 15.965930805770077,
+    "max_abs_bx_MPa": 17.925613871624495,
+    "max_abs_by_MPa": 19.59681334348175,
+    "max_von_mises_MPa": 16.788178812091207
+   },
+   "label": "P5 · LR pressure on BV plate · clamped"
+  },
+  {
+   "id": "P5_simple",
+   "panel": "P5",
+   "matrix_id": "15-15D500-LB",
+   "pressure_source": "LR",
+   "thickness_source": "BV",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 500.0,
+    "thickness_mm": 10.065208443749894,
+    "pressure_mode": "manual",
+    "pressure_kpa": 37.38070842988896,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "simple",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 18.72676125729125,
+    "max_abs_bx_MPa": 4.372286049200316,
+    "max_abs_by_MPa": 4.467935814806397,
+    "max_von_mises_MPa": 12.370267432842502
+   },
+   "label": "P5 · LR pressure on BV plate · simply supported"
+  },
+  {
+   "id": "P6_clamped",
+   "panel": "P6",
+   "matrix_id": "15-18B600-LB",
+   "pressure_source": "LR",
+   "thickness_source": "BV",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 600.0,
+    "thickness_mm": 10.0,
+    "pressure_mode": "manual",
+    "pressure_kpa": 41.81980515339464,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "clamped",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 20.164381593971623,
+    "max_abs_bx_MPa": 22.15150135100132,
+    "max_abs_by_MPa": 22.151501351001166,
+    "max_von_mises_MPa": 19.11075596013838
+   },
+   "label": "P6 · LR pressure on BV plate · clamped"
+  },
+  {
+   "id": "P6_simple",
+   "panel": "P6",
+   "matrix_id": "15-18B600-LB",
+   "pressure_source": "LR",
+   "thickness_source": "BV",
+   "inputs": {
+    "length_mm": 600.0,
+    "width_mm": 600.0,
+    "thickness_mm": 10.0,
+    "pressure_mode": "manual",
+    "pressure_kpa": 41.81980515339464,
+    "model": "NL",
+    "level": 4,
+    "mesh_study": false,
+    "fem_support": "simple",
+    "fem_temp_c": 23.0
+   },
+   "expected": {
+    "w_mid_mm": 22.59431396473668,
+    "max_abs_bx_MPa": 4.306710415420245,
+    "max_abs_by_MPa": 4.306710415421238,
+    "max_von_mises_MPa": 14.041904154598763
+   },
+   "label": "P6 · LR pressure on BV plate · simply supported"
+  }
+ ]
+}

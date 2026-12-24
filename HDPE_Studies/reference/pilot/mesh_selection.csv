@@ -1,0 +1,35 @@
+﻿case_id,reason,zone,area,s_mm,p_kPa,t_mm,layer_study,step_study
+15-06B400-LI,flexible / inshore / side,side,inshore,400,21.704506404207166,8.245483618049482,False,False
+15-12D600-LB,flexible / inshore / bottom,bottom,inshore,600,32.64742878019982,10.194772890029952,True,True
+15-15D500-LB,flexible / inshore / bottom,bottom,inshore,500,37.38070842988896,10.065208443749894,False,False
+15-18D400-TB,pressure / TL / bottom,bottom,inshore,400,19.0,10.0,False,False
+15-18D400-LB,flexible / inshore / bottom,bottom,inshore,400,41.81980515339464,10.0,False,False
+15-18D500-LB,pressure / LR / bottom,bottom,inshore,500,41.81980515339464,10.830696146102865,False,False
+15-18B400-TB,pressure / TL / side,side,inshore,400,10.732499999999998,10.0,False,False
+15-18B400-LR,pressure / LR / side,side,inshore,400,41.81980515339464,12.2292663146676,False,False
+15-18B500-LB,flexible / inshore / side,side,inshore,500,41.81980515339464,10.0,False,False
+15-18B600-LB,flexible / inshore / side,side,inshore,600,41.81980515339464,10.0,True,True
+20-09D400-RR,pilot,bottom,inshore,400,14.0,10.080059098016706,True,True
+20-09D400-BB,pilot,bottom,inshore,400,8.4085982379,10.0,True,True
+20-09D500-RR,pilot,bottom,inshore,500,14.0,11.520310342652024,False,False
+20-09D500-BB,pilot,bottom,inshore,500,8.4085982379,10.0,False,False
+20-09D600-RR,pilot,bottom,inshore,600,14.0,12.363855899425673,False,False
+20-09D600-BB,pilot,bottom,inshore,600,8.4085982379,10.0,False,False
+40-18D400-RI,thick / inshore / bottom,bottom,inshore,400,28.0,32.54399704134182,False,False
+40-18D500-RI,thick / inshore / bottom,bottom,inshore,500,28.0,40.67999630167728,False,False
+40-18D600-RI,thick / inshore / bottom,bottom,inshore,600,28.0,48.81599556201274,False,False
+40-18B400-RI,thick / inshore / side,side,inshore,400,25.0,22.448434255009687,False,False
+40-18B500-RI,thick / inshore / side,side,inshore,500,25.0,28.06054281876211,False,False
+40-18B600-RI,thick / inshore / side,side,inshore,600,25.0,33.67265138251453,False,False
+O-15-09D600-LB,flexible / offshore / bottom,bottom,offshore,600,27.5,10.0,True,True
+O-15-12D500-LB,flexible / offshore / bottom,bottom,offshore,500,32.64742878019982,10.0,False,False
+O-15-15D400-LB,flexible / offshore / bottom,bottom,offshore,400,37.38070842988896,10.0,False,False
+O-15-15B500-LB,flexible / offshore / side,side,offshore,500,37.38070842988896,10.0,False,False
+O-15-15B600-LB,flexible / offshore / side,side,offshore,600,37.38070842988896,10.0,True,True
+O-20-06B400-LI,flexible / offshore / side,side,offshore,400,21.704506404207166,8.556742736387276,False,False
+O-40-18D400-BI,thick / offshore / bottom,bottom,offshore,400,15.854595326999998,32.54399704134182,False,False
+O-40-18D500-BI,thick / offshore / bottom,bottom,offshore,500,15.854595326999998,40.67999630167728,False,False
+O-40-18D600-BI,thick / offshore / bottom,bottom,offshore,600,15.854595326999998,48.81599556201274,False,False
+O-40-18B400-BI,thick / offshore / side,side,offshore,400,8.499064552736337,22.448434255009687,False,False
+O-40-18B500-BI,thick / offshore / side,side,offshore,500,8.499064552736337,28.06054281876211,False,False
+O-40-18B600-BI,thick / offshore / side,side,offshore,600,8.499064552736337,33.67265138251453,False,False

@@ -1,0 +1,721 @@
+Case ID,Length (m),Zone,Spacing (mm),Speed (kn),Pressure source,Thickness source,Comparison,p (kPa),t (mm),NL (mm),QLV (mm),"NL |σb,y| (MPa)",Status,BV screening
+15-06D400-RR,6,Bottom,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-06D400-BB,6,Bottom,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-06D400-RB,6,Bottom,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-06D400-BR,6,Bottom,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-06D400-RI,6,Bottom,400,15,RINA,IRS,Secondary,,9.968303620109419,,,,Planned,Below threshold
+15-06D400-BI,6,Bottom,400,15,BV,IRS,Secondary,,9.968303620109419,,,,Planned,Below threshold
+15-06D500-RR,6,Bottom,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-06D500-BB,6,Bottom,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-06D500-RB,6,Bottom,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-06D500-BR,6,Bottom,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-06D500-RI,6,Bottom,500,15,RINA,IRS,Secondary,,12.460379525136773,,,,Planned,Below threshold
+15-06D500-BI,6,Bottom,500,15,BV,IRS,Secondary,,12.460379525136773,,,,Planned,Below threshold
+15-06D600-RR,6,Bottom,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-06D600-BB,6,Bottom,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-06D600-RB,6,Bottom,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-06D600-BR,6,Bottom,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-06D600-RI,6,Bottom,600,15,RINA,IRS,Secondary,,14.952455430164129,,,,Planned,Below threshold
+15-06D600-BI,6,Bottom,600,15,BV,IRS,Secondary,,14.952455430164129,,,,Planned,Below threshold
+15-06B400-RR,6,Side,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-06B400-BB,6,Side,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-06B400-RB,6,Side,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-06B400-BR,6,Side,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-06B400-RI,6,Side,400,15,RINA,IRS,Secondary,,8.245483618049482,,,,Planned,Below threshold
+15-06B400-BI,6,Side,400,15,BV,IRS,Secondary,,8.245483618049482,,,,Planned,Below threshold
+15-06B500-RR,6,Side,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-06B500-BB,6,Side,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-06B500-RB,6,Side,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-06B500-BR,6,Side,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-06B500-RI,6,Side,500,15,RINA,IRS,Secondary,,10.306854522561853,,,,Planned,Below threshold
+15-06B500-BI,6,Side,500,15,BV,IRS,Secondary,,10.306854522561853,,,,Planned,Below threshold
+15-06B600-RR,6,Side,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-06B600-BB,6,Side,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-06B600-RB,6,Side,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-06B600-BR,6,Side,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-06B600-RI,6,Side,600,15,RINA,IRS,Secondary,,12.368225427074224,,,,Planned,Below threshold
+15-06B600-BI,6,Side,600,15,BV,IRS,Secondary,,12.368225427074224,,,,Planned,Below threshold
+15-09D400-RR,9,Bottom,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-09D400-BB,9,Bottom,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-09D400-RB,9,Bottom,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-09D400-BR,9,Bottom,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-09D400-RI,9,Bottom,400,15,RINA,IRS,Secondary,,12.168493498779982,,,,Planned,Below threshold
+15-09D400-BI,9,Bottom,400,15,BV,IRS,Secondary,,12.168493498779982,,,,Planned,Below threshold
+15-09D500-RR,9,Bottom,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-09D500-BB,9,Bottom,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-09D500-RB,9,Bottom,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-09D500-BR,9,Bottom,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-09D500-RI,9,Bottom,500,15,RINA,IRS,Secondary,,15.210616873474978,,,,Planned,Below threshold
+15-09D500-BI,9,Bottom,500,15,BV,IRS,Secondary,,15.210616873474978,,,,Planned,Below threshold
+15-09D600-RR,9,Bottom,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-09D600-BB,9,Bottom,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-09D600-RB,9,Bottom,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-09D600-BR,9,Bottom,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-09D600-RI,9,Bottom,600,15,RINA,IRS,Secondary,,18.252740248169975,,,,Planned,Below threshold
+15-09D600-BI,9,Bottom,600,15,BV,IRS,Secondary,,18.252740248169975,,,,Planned,Below threshold
+15-09B400-RR,9,Side,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-09B400-BB,9,Side,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-09B400-RB,9,Side,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-09B400-BR,9,Side,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-09B400-RI,9,Side,400,15,RINA,IRS,Secondary,,10.608246691262725,,,,Planned,Below threshold
+15-09B400-BI,9,Side,400,15,BV,IRS,Secondary,,10.608246691262725,,,,Planned,Below threshold
+15-09B500-RR,9,Side,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-09B500-BB,9,Side,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-09B500-RB,9,Side,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-09B500-BR,9,Side,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-09B500-RI,9,Side,500,15,RINA,IRS,Secondary,,13.260308364078405,,,,Planned,Below threshold
+15-09B500-BI,9,Side,500,15,BV,IRS,Secondary,,13.260308364078405,,,,Planned,Below threshold
+15-09B600-RR,9,Side,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-09B600-BB,9,Side,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-09B600-RB,9,Side,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-09B600-BR,9,Side,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-09B600-RI,9,Side,600,15,RINA,IRS,Secondary,,15.912370036894089,,,,Planned,Below threshold
+15-09B600-BI,9,Side,600,15,BV,IRS,Secondary,,15.912370036894089,,,,Planned,Below threshold
+15-12D400-RR,12,Bottom,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-12D400-BB,12,Bottom,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-12D400-RB,12,Bottom,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-12D400-BR,12,Bottom,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-12D400-RI,12,Bottom,400,15,RINA,IRS,Secondary,,14.812118249756718,,,,Planned,Below threshold
+15-12D400-BI,12,Bottom,400,15,BV,IRS,Secondary,,14.812118249756718,,,,Planned,Below threshold
+15-12D500-RR,12,Bottom,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-12D500-BB,12,Bottom,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-12D500-RB,12,Bottom,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-12D500-BR,12,Bottom,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-12D500-RI,12,Bottom,500,15,RINA,IRS,Secondary,,18.515147812195902,,,,Planned,Below threshold
+15-12D500-BI,12,Bottom,500,15,BV,IRS,Secondary,,18.515147812195902,,,,Planned,Below threshold
+15-12D600-RR,12,Bottom,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-12D600-BB,12,Bottom,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-12D600-RB,12,Bottom,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-12D600-BR,12,Bottom,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-12D600-RI,12,Bottom,600,15,RINA,IRS,Secondary,,22.21817737463508,,,,Planned,Below threshold
+15-12D600-BI,12,Bottom,600,15,BV,IRS,Secondary,,22.21817737463508,,,,Planned,Below threshold
+15-12B400-RR,12,Side,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-12B400-BB,12,Side,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-12B400-RB,12,Side,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-12B400-BR,12,Side,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-12B400-RI,12,Side,400,15,RINA,IRS,Secondary,,13.625167091403199,,,,Planned,Below threshold
+15-12B400-BI,12,Side,400,15,BV,IRS,Secondary,,13.625167091403199,,,,Planned,Below threshold
+15-12B500-RR,12,Side,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-12B500-BB,12,Side,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-12B500-RB,12,Side,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-12B500-BR,12,Side,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-12B500-RI,12,Side,500,15,RINA,IRS,Secondary,,17.031458864254,,,,Planned,Below threshold
+15-12B500-BI,12,Side,500,15,BV,IRS,Secondary,,17.031458864254,,,,Planned,Below threshold
+15-12B600-RR,12,Side,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-12B600-BB,12,Side,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-12B600-RB,12,Side,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-12B600-BR,12,Side,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-12B600-RI,12,Side,600,15,RINA,IRS,Secondary,,20.4377506371048,,,,Planned,Below threshold
+15-12B600-BI,12,Side,600,15,BV,IRS,Secondary,,20.4377506371048,,,,Planned,Below threshold
+15-15D400-RR,15,Bottom,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-15D400-BB,15,Bottom,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-15D400-RB,15,Bottom,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-15D400-BR,15,Bottom,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-15D400-RI,15,Bottom,400,15,RINA,IRS,Secondary,,17.47283448884659,,,,Planned,Below threshold
+15-15D400-BI,15,Bottom,400,15,BV,IRS,Secondary,,17.47283448884659,,,,Planned,Below threshold
+15-15D500-RR,15,Bottom,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-15D500-BB,15,Bottom,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-15D500-RB,15,Bottom,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-15D500-BR,15,Bottom,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-15D500-RI,15,Bottom,500,15,RINA,IRS,Secondary,,21.841043111058237,,,,Planned,Below threshold
+15-15D500-BI,15,Bottom,500,15,BV,IRS,Secondary,,21.841043111058237,,,,Planned,Below threshold
+15-15D600-RR,15,Bottom,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-15D600-BB,15,Bottom,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-15D600-RB,15,Bottom,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-15D600-BR,15,Bottom,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-15D600-RI,15,Bottom,600,15,RINA,IRS,Secondary,,26.209251733269884,,,,Planned,Below threshold
+15-15D600-BI,15,Bottom,600,15,BV,IRS,Secondary,,26.209251733269884,,,,Planned,Below threshold
+15-15B400-RR,15,Side,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-15B400-BB,15,Side,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-15B400-RB,15,Side,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-15B400-BR,15,Side,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-15B400-RI,15,Side,400,15,RINA,IRS,Secondary,,16.576186249169744,,,,Planned,Below threshold
+15-15B400-BI,15,Side,400,15,BV,IRS,Secondary,,16.576186249169744,,,,Planned,Below threshold
+15-15B500-RR,15,Side,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-15B500-BB,15,Side,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-15B500-RB,15,Side,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-15B500-BR,15,Side,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-15B500-RI,15,Side,500,15,RINA,IRS,Secondary,,20.720232811462182,,,,Planned,Below threshold
+15-15B500-BI,15,Side,500,15,BV,IRS,Secondary,,20.720232811462182,,,,Planned,Below threshold
+15-15B600-RR,15,Side,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-15B600-BB,15,Side,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-15B600-RB,15,Side,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-15B600-BR,15,Side,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-15B600-RI,15,Side,600,15,RINA,IRS,Secondary,,24.86427937375462,,,,Planned,Below threshold
+15-15B600-BI,15,Side,600,15,BV,IRS,Secondary,,24.86427937375462,,,,Planned,Below threshold
+15-18D400-RR,18,Bottom,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-18D400-BB,18,Bottom,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-18D400-RB,18,Bottom,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-18D400-BR,18,Bottom,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-18D400-RI,18,Bottom,400,15,RINA,IRS,Secondary,,20.14219768352967,,,,Planned,Below threshold
+15-18D400-BI,18,Bottom,400,15,BV,IRS,Secondary,,20.14219768352967,,,,Planned,Below threshold
+15-18D500-RR,18,Bottom,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-18D500-BB,18,Bottom,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-18D500-RB,18,Bottom,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-18D500-BR,18,Bottom,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-18D500-RI,18,Bottom,500,15,RINA,IRS,Secondary,,25.177747104412084,,,,Planned,Below threshold
+15-18D500-BI,18,Bottom,500,15,BV,IRS,Secondary,,25.177747104412084,,,,Planned,Below threshold
+15-18D600-RR,18,Bottom,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-18D600-BB,18,Bottom,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-18D600-RB,18,Bottom,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-18D600-BR,18,Bottom,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-18D600-RI,18,Bottom,600,15,RINA,IRS,Secondary,,30.213296525294506,,,,Planned,Below threshold
+15-18D600-BI,18,Bottom,600,15,BV,IRS,Secondary,,30.213296525294506,,,,Planned,Below threshold
+15-18B400-RR,18,Side,400,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-18B400-BB,18,Side,400,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-18B400-RB,18,Side,400,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-18B400-BR,18,Side,400,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-18B400-RI,18,Side,400,15,RINA,IRS,Secondary,,19.60497559751362,,,,Planned,Below threshold
+15-18B400-BI,18,Side,400,15,BV,IRS,Secondary,,19.60497559751362,,,,Planned,Below threshold
+15-18B500-RR,18,Side,500,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-18B500-BB,18,Side,500,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-18B500-RB,18,Side,500,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-18B500-BR,18,Side,500,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-18B500-RI,18,Side,500,15,RINA,IRS,Secondary,,24.506219496892026,,,,Planned,Below threshold
+15-18B500-BI,18,Side,500,15,BV,IRS,Secondary,,24.506219496892026,,,,Planned,Below threshold
+15-18B600-RR,18,Side,600,15,RINA,RINA,Direct,,,,,,Planned,Below threshold
+15-18B600-BB,18,Side,600,15,BV,BV,Direct,,,,,,Planned,Below threshold
+15-18B600-RB,18,Side,600,15,RINA,BV,Cross,,,,,,Planned,Below threshold
+15-18B600-BR,18,Side,600,15,BV,RINA,Cross,,,,,,Planned,Below threshold
+15-18B600-RI,18,Side,600,15,RINA,IRS,Secondary,,29.40746339627043,,,,Planned,Below threshold
+15-18B600-BI,18,Side,600,15,BV,IRS,Secondary,,29.40746339627043,,,,Planned,Below threshold
+20-06D400-RR,6,Bottom,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-06D400-BB,6,Bottom,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-06D400-RB,6,Bottom,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-06D400-BR,6,Bottom,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-06D400-RI,6,Bottom,400,20,RINA,IRS,Secondary,,11.54820666209467,,,,Planned,Below threshold
+20-06D400-BI,6,Bottom,400,20,BV,IRS,Secondary,,11.54820666209467,,,,Planned,Below threshold
+20-06D500-RR,6,Bottom,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-06D500-BB,6,Bottom,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-06D500-RB,6,Bottom,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-06D500-BR,6,Bottom,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-06D500-RI,6,Bottom,500,20,RINA,IRS,Secondary,,14.435258327618339,,,,Planned,Below threshold
+20-06D500-BI,6,Bottom,500,20,BV,IRS,Secondary,,14.435258327618339,,,,Planned,Below threshold
+20-06D600-RR,6,Bottom,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-06D600-BB,6,Bottom,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-06D600-RB,6,Bottom,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-06D600-BR,6,Bottom,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-06D600-RI,6,Bottom,600,20,RINA,IRS,Secondary,,17.322309993142007,,,,Planned,Below threshold
+20-06D600-BI,6,Bottom,600,20,BV,IRS,Secondary,,17.322309993142007,,,,Planned,Below threshold
+20-06B400-RR,6,Side,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-06B400-BB,6,Side,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-06B400-RB,6,Side,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-06B400-BR,6,Side,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-06B400-RI,6,Side,400,20,RINA,IRS,Secondary,,8.556742736387276,,,,Planned,Below threshold
+20-06B400-BI,6,Side,400,20,BV,IRS,Secondary,,8.556742736387276,,,,Planned,Below threshold
+20-06B500-RR,6,Side,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-06B500-BB,6,Side,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-06B500-RB,6,Side,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-06B500-BR,6,Side,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-06B500-RI,6,Side,500,20,RINA,IRS,Secondary,,10.695928420484096,,,,Planned,Below threshold
+20-06B500-BI,6,Side,500,20,BV,IRS,Secondary,,10.695928420484096,,,,Planned,Below threshold
+20-06B600-RR,6,Side,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-06B600-BB,6,Side,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-06B600-RB,6,Side,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-06B600-BR,6,Side,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-06B600-RI,6,Side,600,20,RINA,IRS,Secondary,,12.835114104580914,,,,Planned,Below threshold
+20-06B600-BI,6,Side,600,20,BV,IRS,Secondary,,12.835114104580914,,,,Planned,Below threshold
+20-09D400-RR,9,Bottom,400,20,RINA,RINA,Direct,14,10.080059098016706,6.274051317312434,6.709182515387933,8.250159175540272,Solved,Below threshold
+20-09D400-BB,9,Bottom,400,20,BV,BV,Direct,8.4085982379,10,4.281902081913449,4.522236995442533,5.39578361239364,Solved,Below threshold
+20-09D400-RB,9,Bottom,400,20,RINA,BV,Cross,14,10,6.368582592454465,6.8093477509521,8.333975265996003,Solved,Below threshold
+20-09D400-BR,9,Bottom,400,20,BV,RINA,Cross,8.4085982379,10.080059098016706,4.202490017437236,4.437866031552022,5.328568422101631,Solved,Below threshold
+20-09D400-RI,9,Bottom,400,20,RINA,IRS,Secondary,14,13.980534643546466,2.8438362350928754,3.0104852608398174,4.843750813327964,Solved,Below threshold
+20-09D400-BI,9,Bottom,400,20,BV,IRS,Secondary,8.4085982379,13.980534643546466,1.7337421554414247,1.8069681764559418,2.938868756223706,Solved,Below threshold
+20-09D500-RR,9,Bottom,500,20,RINA,RINA,Direct,14,11.520310342652024,7.864054987313097,8.379874118784306,8.29410712981864,Solved,Below threshold
+20-09D500-BB,9,Bottom,500,20,BV,BV,Direct,8.4085982379,10,7.091525076019094,7.464768817234593,6.543055469386455,Solved,Below threshold
+20-09D500-RB,9,Bottom,500,20,RINA,BV,Cross,14,10,9.794436056073442,10.391932440536202,9.696320356646568,Solved,Below threshold
+20-09D500-BR,9,Bottom,500,20,BV,RINA,Cross,8.4085982379,11.520310342652024,5.32377462355754,5.610773703648363,5.377140355218109,Solved,Below threshold
+20-09D500-RI,9,Bottom,500,20,RINA,IRS,Secondary,14,17.475668304433082,2.8305283316889707,2.9778913490700893,4.140506786622636,Solved,Below threshold
+20-09D500-BI,9,Bottom,500,20,BV,IRS,Secondary,8.4085982379,17.475668304433082,1.7156910530499907,1.7808240978757774,2.5017613928942937,Solved,Below threshold
+20-09D600-RR,9,Bottom,600,20,RINA,RINA,Direct,14,12.363855899425673,9.29784101566204,9.890570776445829,8.219546459189857,Solved,Below threshold
+20-09D600-BB,9,Bottom,600,20,BV,BV,Direct,8.4085982379,10,9.316682278370505,9.773110603795661,7.0180743144110025,Solved,Below threshold
+20-09D600-RB,9,Bottom,600,20,RINA,BV,Cross,14,10,12.345955417945882,13.040545738610563,10.230415708244314,Solved,Below threshold
+20-09D600-BR,9,Bottom,600,20,BV,RINA,Cross,8.4085982379,12.363855899425673,6.3935668385175815,6.7342188971459755,5.356000383633997,Solved,Below threshold
+20-09D600-RI,9,Bottom,600,20,RINA,IRS,Secondary,14,20.9708019653197,2.519182095730963,2.636772890711451,3.3464990020059924,Solved,Below threshold
+20-09D600-BI,9,Bottom,600,20,BV,IRS,Secondary,8.4085982379,20.9708019653197,1.5207132714057383,1.5732408003239586,2.016240494739118,Solved,Below threshold
+20-09B400-RR,9,Side,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-09B400-BB,9,Side,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-09B400-RB,9,Side,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-09B400-BR,9,Side,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-09B400-RI,9,Side,400,20,RINA,IRS,Secondary,,10.88383145881452,,,,Planned,Below threshold
+20-09B400-BI,9,Side,400,20,BV,IRS,Secondary,,10.88383145881452,,,,Planned,Below threshold
+20-09B500-RR,9,Side,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-09B500-BB,9,Side,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-09B500-RB,9,Side,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-09B500-BR,9,Side,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-09B500-RI,9,Side,500,20,RINA,IRS,Secondary,,13.60478932351815,,,,Planned,Below threshold
+20-09B500-BI,9,Side,500,20,BV,IRS,Secondary,,13.60478932351815,,,,Planned,Below threshold
+20-09B600-RR,9,Side,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-09B600-BB,9,Side,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-09B600-RB,9,Side,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-09B600-BR,9,Side,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-09B600-RI,9,Side,600,20,RINA,IRS,Secondary,,16.32574718822178,,,,Planned,Below threshold
+20-09B600-BI,9,Side,600,20,BV,IRS,Secondary,,16.32574718822178,,,,Planned,Below threshold
+20-12D400-RR,12,Bottom,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-12D400-BB,12,Bottom,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-12D400-RB,12,Bottom,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-12D400-BR,12,Bottom,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-12D400-RI,12,Bottom,400,20,RINA,IRS,Secondary,,16.636708928276022,,,,Planned,Below threshold
+20-12D400-BI,12,Bottom,400,20,BV,IRS,Secondary,,16.636708928276022,,,,Planned,Below threshold
+20-12D500-RR,12,Bottom,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-12D500-BB,12,Bottom,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-12D500-RB,12,Bottom,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-12D500-BR,12,Bottom,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-12D500-RI,12,Bottom,500,20,RINA,IRS,Secondary,,20.795886160345027,,,,Planned,Below threshold
+20-12D500-BI,12,Bottom,500,20,BV,IRS,Secondary,,20.795886160345027,,,,Planned,Below threshold
+20-12D600-RR,12,Bottom,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-12D600-BB,12,Bottom,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-12D600-RB,12,Bottom,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-12D600-BR,12,Bottom,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-12D600-RI,12,Bottom,600,20,RINA,IRS,Secondary,,24.955063392414033,,,,Planned,Below threshold
+20-12D600-BI,12,Bottom,600,20,BV,IRS,Secondary,,24.955063392414033,,,,Planned,Below threshold
+20-12B400-RR,12,Side,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-12B400-BB,12,Side,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-12B400-RB,12,Side,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-12B400-BR,12,Side,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-12B400-RI,12,Side,400,20,RINA,IRS,Secondary,,13.870685348023745,,,,Planned,Below threshold
+20-12B400-BI,12,Side,400,20,BV,IRS,Secondary,,13.870685348023745,,,,Planned,Below threshold
+20-12B500-RR,12,Side,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-12B500-BB,12,Side,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-12B500-RB,12,Side,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-12B500-BR,12,Side,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-12B500-RI,12,Side,500,20,RINA,IRS,Secondary,,17.338356685029684,,,,Planned,Below threshold
+20-12B500-BI,12,Side,500,20,BV,IRS,Secondary,,17.338356685029684,,,,Planned,Below threshold
+20-12B600-RR,12,Side,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-12B600-BB,12,Side,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-12B600-RB,12,Side,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-12B600-BR,12,Side,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-12B600-RI,12,Side,600,20,RINA,IRS,Secondary,,20.80602802203562,,,,Planned,Below threshold
+20-12B600-BI,12,Side,600,20,BV,IRS,Secondary,,20.80602802203562,,,,Planned,Below threshold
+20-15D400-RR,15,Bottom,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-15D400-BB,15,Bottom,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-15D400-RB,15,Bottom,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-15D400-BR,15,Bottom,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-15D400-RI,15,Bottom,400,20,RINA,IRS,Secondary,,19.23996318611304,,,,Planned,Below threshold
+20-15D400-BI,15,Bottom,400,20,BV,IRS,Secondary,,19.23996318611304,,,,Planned,Below threshold
+20-15D500-RR,15,Bottom,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-15D500-BB,15,Bottom,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-15D500-RB,15,Bottom,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-15D500-BR,15,Bottom,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-15D500-RI,15,Bottom,500,20,RINA,IRS,Secondary,,24.049953982641302,,,,Planned,Below threshold
+20-15D500-BI,15,Bottom,500,20,BV,IRS,Secondary,,24.049953982641302,,,,Planned,Below threshold
+20-15D600-RR,15,Bottom,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-15D600-BB,15,Bottom,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-15D600-RB,15,Bottom,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-15D600-BR,15,Bottom,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-15D600-RI,15,Bottom,600,20,RINA,IRS,Secondary,,28.859944779169563,,,,Planned,Below threshold
+20-15D600-BI,15,Bottom,600,20,BV,IRS,Secondary,,28.859944779169563,,,,Planned,Below threshold
+20-15B400-RR,15,Side,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-15B400-BB,15,Side,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-15B400-RB,15,Side,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-15B400-BR,15,Side,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-15B400-RI,15,Side,400,20,RINA,IRS,Secondary,,16.80483410194905,,,,Planned,Below threshold
+20-15B400-BI,15,Side,400,20,BV,IRS,Secondary,,16.80483410194905,,,,Planned,Below threshold
+20-15B500-RR,15,Side,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-15B500-BB,15,Side,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-15B500-RB,15,Side,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-15B500-BR,15,Side,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-15B500-RI,15,Side,500,20,RINA,IRS,Secondary,,21.006042627436315,,,,Planned,Below threshold
+20-15B500-BI,15,Side,500,20,BV,IRS,Secondary,,21.006042627436315,,,,Planned,Below threshold
+20-15B600-RR,15,Side,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-15B600-BB,15,Side,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-15B600-RB,15,Side,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-15B600-BR,15,Side,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-15B600-RI,15,Side,600,20,RINA,IRS,Secondary,,25.20725115292358,,,,Planned,Below threshold
+20-15B600-BI,15,Side,600,20,BV,IRS,Secondary,,25.20725115292358,,,,Planned,Below threshold
+20-18D400-RR,18,Bottom,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-18D400-BB,18,Bottom,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-18D400-RB,18,Bottom,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-18D400-BR,18,Bottom,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-18D400-RI,18,Bottom,400,20,RINA,IRS,Secondary,,21.870265871487526,,,,Planned,Below threshold
+20-18D400-BI,18,Bottom,400,20,BV,IRS,Secondary,,21.870265871487526,,,,Planned,Below threshold
+20-18D500-RR,18,Bottom,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-18D500-BB,18,Bottom,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-18D500-RB,18,Bottom,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-18D500-BR,18,Bottom,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-18D500-RI,18,Bottom,500,20,RINA,IRS,Secondary,,27.33783233935941,,,,Planned,Below threshold
+20-18D500-BI,18,Bottom,500,20,BV,IRS,Secondary,,27.33783233935941,,,,Planned,Below threshold
+20-18D600-RR,18,Bottom,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-18D600-BB,18,Bottom,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-18D600-RB,18,Bottom,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-18D600-BR,18,Bottom,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-18D600-RI,18,Bottom,600,20,RINA,IRS,Secondary,,32.80539880723129,,,,Planned,Below threshold
+20-18D600-BI,18,Bottom,600,20,BV,IRS,Secondary,,32.80539880723129,,,,Planned,Below threshold
+20-18B400-RR,18,Side,400,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-18B400-BB,18,Side,400,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-18B400-RB,18,Side,400,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-18B400-BR,18,Side,400,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-18B400-RI,18,Side,400,20,RINA,IRS,Secondary,,19.821611738615452,,,,Planned,Below threshold
+20-18B400-BI,18,Side,400,20,BV,IRS,Secondary,,19.821611738615452,,,,Planned,Below threshold
+20-18B500-RR,18,Side,500,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-18B500-BB,18,Side,500,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-18B500-RB,18,Side,500,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-18B500-BR,18,Side,500,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-18B500-RI,18,Side,500,20,RINA,IRS,Secondary,,24.777014673269314,,,,Planned,Below threshold
+20-18B500-BI,18,Side,500,20,BV,IRS,Secondary,,24.777014673269314,,,,Planned,Below threshold
+20-18B600-RR,18,Side,600,20,RINA,RINA,Direct,,,,,,Planned,Below threshold
+20-18B600-BB,18,Side,600,20,BV,BV,Direct,,,,,,Planned,Below threshold
+20-18B600-RB,18,Side,600,20,RINA,BV,Cross,,,,,,Planned,Below threshold
+20-18B600-BR,18,Side,600,20,BV,RINA,Cross,,,,,,Planned,Below threshold
+20-18B600-RI,18,Side,600,20,RINA,IRS,Secondary,,29.73241760792318,,,,Planned,Below threshold
+20-18B600-BI,18,Side,600,20,BV,IRS,Secondary,,29.73241760792318,,,,Planned,Below threshold
+30-06D400-RR,6,Bottom,400,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-06D400-BB,6,Bottom,400,30,BV,BV,Direct,,,,,,Planned,Review
+30-06D400-RB,6,Bottom,400,30,RINA,BV,Cross,,,,,,Planned,Review
+30-06D400-BR,6,Bottom,400,30,BV,RINA,Cross,,,,,,Planned,Review
+30-06D400-RI,6,Bottom,400,30,RINA,IRS,Secondary,,15.425887343499184,,,,Planned,Review
+30-06D400-BI,6,Bottom,400,30,BV,IRS,Secondary,,15.425887343499184,,,,Planned,Review
+30-06D500-RR,6,Bottom,500,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-06D500-BB,6,Bottom,500,30,BV,BV,Direct,,,,,,Planned,Review
+30-06D500-RB,6,Bottom,500,30,RINA,BV,Cross,,,,,,Planned,Review
+30-06D500-BR,6,Bottom,500,30,BV,RINA,Cross,,,,,,Planned,Review
+30-06D500-RI,6,Bottom,500,30,RINA,IRS,Secondary,,19.28235917937398,,,,Planned,Review
+30-06D500-BI,6,Bottom,500,30,BV,IRS,Secondary,,19.28235917937398,,,,Planned,Review
+30-06D600-RR,6,Bottom,600,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-06D600-BB,6,Bottom,600,30,BV,BV,Direct,,,,,,Planned,Review
+30-06D600-RB,6,Bottom,600,30,RINA,BV,Cross,,,,,,Planned,Review
+30-06D600-BR,6,Bottom,600,30,BV,RINA,Cross,,,,,,Planned,Review
+30-06D600-RI,6,Bottom,600,30,RINA,IRS,Secondary,,23.138831015248776,,,,Planned,Review
+30-06D600-BI,6,Bottom,600,30,BV,IRS,Secondary,,23.138831015248776,,,,Planned,Review
+30-06B400-RR,6,Side,400,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-06B400-BB,6,Side,400,30,BV,BV,Direct,,,,,,Planned,Review
+30-06B400-RB,6,Side,400,30,RINA,BV,Cross,,,,,,Planned,Review
+30-06B400-BR,6,Side,400,30,BV,RINA,Cross,,,,,,Planned,Review
+30-06B400-RI,6,Side,400,30,RINA,IRS,Secondary,,9.70243427710245,,,,Planned,Review
+30-06B400-BI,6,Side,400,30,BV,IRS,Secondary,,9.70243427710245,,,,Planned,Review
+30-06B500-RR,6,Side,500,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-06B500-BB,6,Side,500,30,BV,BV,Direct,,,,,,Planned,Review
+30-06B500-RB,6,Side,500,30,RINA,BV,Cross,,,,,,Planned,Review
+30-06B500-BR,6,Side,500,30,BV,RINA,Cross,,,,,,Planned,Review
+30-06B500-RI,6,Side,500,30,RINA,IRS,Secondary,,12.12804284637806,,,,Planned,Review
+30-06B500-BI,6,Side,500,30,BV,IRS,Secondary,,12.12804284637806,,,,Planned,Review
+30-06B600-RR,6,Side,600,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-06B600-BB,6,Side,600,30,BV,BV,Direct,,,,,,Planned,Review
+30-06B600-RB,6,Side,600,30,RINA,BV,Cross,,,,,,Planned,Review
+30-06B600-BR,6,Side,600,30,BV,RINA,Cross,,,,,,Planned,Review
+30-06B600-RI,6,Side,600,30,RINA,IRS,Secondary,,14.553651415653674,,,,Planned,Review
+30-06B600-BI,6,Side,600,30,BV,IRS,Secondary,,14.553651415653674,,,,Planned,Review
+30-09D400-RR,9,Bottom,400,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-09D400-BB,9,Bottom,400,30,BV,BV,Direct,,,,,,Planned,Review
+30-09D400-RB,9,Bottom,400,30,RINA,BV,Cross,,,,,,Planned,Review
+30-09D400-BR,9,Bottom,400,30,BV,RINA,Cross,,,,,,Planned,Review
+30-09D400-RI,9,Bottom,400,30,RINA,IRS,Secondary,,18.212133434248322,,,,Planned,Review
+30-09D400-BI,9,Bottom,400,30,BV,IRS,Secondary,,18.212133434248322,,,,Planned,Review
+30-09D500-RR,9,Bottom,500,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-09D500-BB,9,Bottom,500,30,BV,BV,Direct,,,,,,Planned,Review
+30-09D500-RB,9,Bottom,500,30,RINA,BV,Cross,,,,,,Planned,Review
+30-09D500-BR,9,Bottom,500,30,BV,RINA,Cross,,,,,,Planned,Review
+30-09D500-RI,9,Bottom,500,30,RINA,IRS,Secondary,,22.7651667928104,,,,Planned,Review
+30-09D500-BI,9,Bottom,500,30,BV,IRS,Secondary,,22.7651667928104,,,,Planned,Review
+30-09D600-RR,9,Bottom,600,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-09D600-BB,9,Bottom,600,30,BV,BV,Direct,,,,,,Planned,Review
+30-09D600-RB,9,Bottom,600,30,RINA,BV,Cross,,,,,,Planned,Review
+30-09D600-BR,9,Bottom,600,30,BV,RINA,Cross,,,,,,Planned,Review
+30-09D600-RI,9,Bottom,600,30,RINA,IRS,Secondary,,27.31820015137248,,,,Planned,Review
+30-09D600-BI,9,Bottom,600,30,BV,IRS,Secondary,,27.31820015137248,,,,Planned,Review
+30-09B400-RR,9,Side,400,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-09B400-BB,9,Side,400,30,BV,BV,Direct,,,,,,Planned,Review
+30-09B400-RB,9,Side,400,30,RINA,BV,Cross,,,,,,Planned,Review
+30-09B400-BR,9,Side,400,30,BV,RINA,Cross,,,,,,Planned,Review
+30-09B400-RI,9,Side,400,30,RINA,IRS,Secondary,,11.922640004154141,,,,Planned,Review
+30-09B400-BI,9,Side,400,30,BV,IRS,Secondary,,11.922640004154141,,,,Planned,Review
+30-09B500-RR,9,Side,500,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-09B500-BB,9,Side,500,30,BV,BV,Direct,,,,,,Planned,Review
+30-09B500-RB,9,Side,500,30,RINA,BV,Cross,,,,,,Planned,Review
+30-09B500-BR,9,Side,500,30,BV,RINA,Cross,,,,,,Planned,Review
+30-09B500-RI,9,Side,500,30,RINA,IRS,Secondary,,14.903300005192676,,,,Planned,Review
+30-09B500-BI,9,Side,500,30,BV,IRS,Secondary,,14.903300005192676,,,,Planned,Review
+30-09B600-RR,9,Side,600,30,RINA,RINA,Direct,,,,,,Planned,Review
+30-09B600-BB,9,Side,600,30,BV,BV,Direct,,,,,,Planned,Review
+30-09B600-RB,9,Side,600,30,RINA,BV,Cross,,,,,,Planned,Review
+30-09B600-BR,9,Side,600,30,BV,RINA,Cross,,,,,,Planned,Review
+30-09B600-RI,9,Side,600,30,RINA,IRS,Secondary,,17.883960006231213,,,,Planned,Review
+30-09B600-BI,9,Side,600,30,BV,IRS,Secondary,,17.883960006231213,,,,Planned,Review
+30-12D400-RR,12,Bottom,400,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-12D400-BB,12,Bottom,400,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-12D400-RB,12,Bottom,400,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-12D400-BR,12,Bottom,400,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-12D400-RI,12,Bottom,400,30,RINA,IRS,Secondary,,21.027911474208846,,,,Planned,Below threshold
+30-12D400-BI,12,Bottom,400,30,BV,IRS,Secondary,,21.027911474208846,,,,Planned,Below threshold
+30-12D500-RR,12,Bottom,500,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-12D500-BB,12,Bottom,500,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-12D500-RB,12,Bottom,500,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-12D500-BR,12,Bottom,500,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-12D500-RI,12,Bottom,500,30,RINA,IRS,Secondary,,26.28488934276106,,,,Planned,Below threshold
+30-12D500-BI,12,Bottom,500,30,BV,IRS,Secondary,,26.28488934276106,,,,Planned,Below threshold
+30-12D600-RR,12,Bottom,600,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-12D600-BB,12,Bottom,600,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-12D600-RB,12,Bottom,600,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-12D600-BR,12,Bottom,600,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-12D600-RI,12,Bottom,600,30,RINA,IRS,Secondary,,31.54186721131327,,,,Planned,Below threshold
+30-12D600-BI,12,Bottom,600,30,BV,IRS,Secondary,,31.54186721131327,,,,Planned,Below threshold
+30-12B400-RR,12,Side,400,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-12B400-BB,12,Side,400,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-12B400-RB,12,Side,400,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-12B400-BR,12,Side,400,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-12B400-RI,12,Side,400,30,RINA,IRS,Secondary,,14.925622731477171,,,,Planned,Below threshold
+30-12B400-BI,12,Side,400,30,BV,IRS,Secondary,,14.925622731477171,,,,Planned,Below threshold
+30-12B500-RR,12,Side,500,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-12B500-BB,12,Side,500,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-12B500-RB,12,Side,500,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-12B500-BR,12,Side,500,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-12B500-RI,12,Side,500,30,RINA,IRS,Secondary,,18.657028414346467,,,,Planned,Below threshold
+30-12B500-BI,12,Side,500,30,BV,IRS,Secondary,,18.657028414346467,,,,Planned,Below threshold
+30-12B600-RR,12,Side,600,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-12B600-BB,12,Side,600,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-12B600-RB,12,Side,600,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-12B600-BR,12,Side,600,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-12B600-RI,12,Side,600,30,RINA,IRS,Secondary,,22.388434097215757,,,,Planned,Below threshold
+30-12B600-BI,12,Side,600,30,BV,IRS,Secondary,,22.388434097215757,,,,Planned,Below threshold
+30-15D400-RR,15,Bottom,400,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-15D400-BB,15,Bottom,400,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-15D400-RB,15,Bottom,400,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-15D400-BR,15,Bottom,400,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-15D400-RI,15,Bottom,400,30,RINA,IRS,Secondary,,23.925663982738815,,,,Planned,Below threshold
+30-15D400-BI,15,Bottom,400,30,BV,IRS,Secondary,,23.925663982738815,,,,Planned,Below threshold
+30-15D500-RR,15,Bottom,500,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-15D500-BB,15,Bottom,500,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-15D500-RB,15,Bottom,500,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-15D500-BR,15,Bottom,500,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-15D500-RI,15,Bottom,500,30,RINA,IRS,Secondary,,29.90707997842352,,,,Planned,Below threshold
+30-15D500-BI,15,Bottom,500,30,BV,IRS,Secondary,,29.90707997842352,,,,Planned,Below threshold
+30-15D600-RR,15,Bottom,600,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-15D600-BB,15,Bottom,600,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-15D600-RB,15,Bottom,600,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-15D600-BR,15,Bottom,600,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-15D600-RI,15,Bottom,600,30,RINA,IRS,Secondary,,35.888495974108224,,,,Planned,Below threshold
+30-15D600-BI,15,Bottom,600,30,BV,IRS,Secondary,,35.888495974108224,,,,Planned,Below threshold
+30-15B400-RR,15,Side,400,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-15B400-BB,15,Side,400,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-15B400-RB,15,Side,400,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-15B400-BR,15,Side,400,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-15B400-RI,15,Side,400,30,RINA,IRS,Secondary,,17.797435012240538,,,,Planned,Below threshold
+30-15B400-BI,15,Side,400,30,BV,IRS,Secondary,,17.797435012240538,,,,Planned,Below threshold
+30-15B500-RR,15,Side,500,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-15B500-BB,15,Side,500,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-15B500-RB,15,Side,500,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-15B500-BR,15,Side,500,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-15B500-RI,15,Side,500,30,RINA,IRS,Secondary,,22.24679376530067,,,,Planned,Below threshold
+30-15B500-BI,15,Side,500,30,BV,IRS,Secondary,,22.24679376530067,,,,Planned,Below threshold
+30-15B600-RR,15,Side,600,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-15B600-BB,15,Side,600,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-15B600-RB,15,Side,600,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-15B600-BR,15,Side,600,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-15B600-RI,15,Side,600,30,RINA,IRS,Secondary,,26.696152518360805,,,,Planned,Below threshold
+30-15B600-BI,15,Side,600,30,BV,IRS,Secondary,,26.696152518360805,,,,Planned,Below threshold
+30-18D400-RR,18,Bottom,400,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-18D400-BB,18,Bottom,400,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-18D400-RB,18,Bottom,400,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-18D400-BR,18,Bottom,400,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-18D400-RI,18,Bottom,400,30,RINA,IRS,Secondary,,26.54526244602524,,,,Planned,Below threshold
+30-18D400-BI,18,Bottom,400,30,BV,IRS,Secondary,,26.54526244602524,,,,Planned,Below threshold
+30-18D500-RR,18,Bottom,500,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-18D500-BB,18,Bottom,500,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-18D500-RB,18,Bottom,500,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-18D500-BR,18,Bottom,500,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-18D500-RI,18,Bottom,500,30,RINA,IRS,Secondary,,33.18157805753155,,,,Planned,Below threshold
+30-18D500-BI,18,Bottom,500,30,BV,IRS,Secondary,,33.18157805753155,,,,Planned,Below threshold
+30-18D600-RR,18,Bottom,600,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-18D600-BB,18,Bottom,600,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-18D600-RB,18,Bottom,600,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-18D600-BR,18,Bottom,600,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-18D600-RI,18,Bottom,600,30,RINA,IRS,Secondary,,39.817893669037865,,,,Planned,Below threshold
+30-18D600-BI,18,Bottom,600,30,BV,IRS,Secondary,,39.817893669037865,,,,Planned,Below threshold
+30-18B400-RR,18,Side,400,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-18B400-BB,18,Side,400,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-18B400-RB,18,Side,400,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-18B400-BR,18,Side,400,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-18B400-RI,18,Side,400,30,RINA,IRS,Secondary,,20.871090307000852,,,,Planned,Below threshold
+30-18B400-BI,18,Side,400,30,BV,IRS,Secondary,,20.871090307000852,,,,Planned,Below threshold
+30-18B500-RR,18,Side,500,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-18B500-BB,18,Side,500,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-18B500-RB,18,Side,500,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-18B500-BR,18,Side,500,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-18B500-RI,18,Side,500,30,RINA,IRS,Secondary,,26.088862883751066,,,,Planned,Below threshold
+30-18B500-BI,18,Side,500,30,BV,IRS,Secondary,,26.088862883751066,,,,Planned,Below threshold
+30-18B600-RR,18,Side,600,30,RINA,RINA,Direct,,,,,,Planned,Below threshold
+30-18B600-BB,18,Side,600,30,BV,BV,Direct,,,,,,Planned,Below threshold
+30-18B600-RB,18,Side,600,30,RINA,BV,Cross,,,,,,Planned,Below threshold
+30-18B600-BR,18,Side,600,30,BV,RINA,Cross,,,,,,Planned,Below threshold
+30-18B600-RI,18,Side,600,30,RINA,IRS,Secondary,,31.30663546050128,,,,Planned,Below threshold
+30-18B600-BI,18,Side,600,30,BV,IRS,Secondary,,31.30663546050128,,,,Planned,Below threshold
+40-06D400-RR,6,Bottom,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-06D400-BB,6,Bottom,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-06D400-RB,6,Bottom,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-06D400-BR,6,Bottom,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-06D400-RI,6,Bottom,400,40,RINA,IRS,Secondary,,19.805011034825306,,,,Planned,Review
+40-06D400-BI,6,Bottom,400,40,BV,IRS,Secondary,,19.805011034825306,,,,Planned,Review
+40-06D500-RR,6,Bottom,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-06D500-BB,6,Bottom,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-06D500-RB,6,Bottom,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-06D500-BR,6,Bottom,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-06D500-RI,6,Bottom,500,40,RINA,IRS,Secondary,,24.756263793531634,,,,Planned,Review
+40-06D500-BI,6,Bottom,500,40,BV,IRS,Secondary,,24.756263793531634,,,,Planned,Review
+40-06D600-RR,6,Bottom,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-06D600-BB,6,Bottom,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-06D600-RB,6,Bottom,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-06D600-BR,6,Bottom,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-06D600-RI,6,Bottom,600,40,RINA,IRS,Secondary,,29.707516552237962,,,,Planned,Review
+40-06D600-BI,6,Bottom,600,40,BV,IRS,Secondary,,29.707516552237962,,,,Planned,Review
+40-06B400-RR,6,Side,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-06B400-BB,6,Side,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-06B400-RB,6,Side,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-06B400-BR,6,Side,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-06B400-RI,6,Side,400,40,RINA,IRS,Secondary,,11.54820666209467,,,,Planned,Review
+40-06B400-BI,6,Side,400,40,BV,IRS,Secondary,,11.54820666209467,,,,Planned,Review
+40-06B500-RR,6,Side,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-06B500-BB,6,Side,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-06B500-RB,6,Side,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-06B500-BR,6,Side,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-06B500-RI,6,Side,500,40,RINA,IRS,Secondary,,14.435258327618339,,,,Planned,Review
+40-06B500-BI,6,Side,500,40,BV,IRS,Secondary,,14.435258327618339,,,,Planned,Review
+40-06B600-RR,6,Side,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-06B600-BB,6,Side,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-06B600-RB,6,Side,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-06B600-BR,6,Side,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-06B600-RI,6,Side,600,40,RINA,IRS,Secondary,,17.322309993142007,,,,Planned,Review
+40-06B600-BI,6,Side,600,40,BV,IRS,Secondary,,17.322309993142007,,,,Planned,Review
+40-09D400-RR,9,Bottom,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-09D400-BB,9,Bottom,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-09D400-RB,9,Bottom,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-09D400-BR,9,Bottom,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-09D400-RI,9,Bottom,400,40,RINA,IRS,Secondary,,23.023870174817816,,,,Planned,Review
+40-09D400-BI,9,Bottom,400,40,BV,IRS,Secondary,,23.023870174817816,,,,Planned,Review
+40-09D500-RR,9,Bottom,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-09D500-BB,9,Bottom,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-09D500-RB,9,Bottom,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-09D500-BR,9,Bottom,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-09D500-RI,9,Bottom,500,40,RINA,IRS,Secondary,,28.779837718522273,,,,Planned,Review
+40-09D500-BI,9,Bottom,500,40,BV,IRS,Secondary,,28.779837718522273,,,,Planned,Review
+40-09D600-RR,9,Bottom,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-09D600-BB,9,Bottom,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-09D600-RB,9,Bottom,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-09D600-BR,9,Bottom,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-09D600-RI,9,Bottom,600,40,RINA,IRS,Secondary,,34.53580526222673,,,,Planned,Review
+40-09D600-BI,9,Bottom,600,40,BV,IRS,Secondary,,34.53580526222673,,,,Planned,Review
+40-09B400-RR,9,Side,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-09B400-BB,9,Side,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-09B400-RB,9,Side,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-09B400-BR,9,Side,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-09B400-RI,9,Side,400,40,RINA,IRS,Secondary,,13.65910007568624,,,,Planned,Review
+40-09B400-BI,9,Side,400,40,BV,IRS,Secondary,,13.65910007568624,,,,Planned,Review
+40-09B500-RR,9,Side,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-09B500-BB,9,Side,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-09B500-RB,9,Side,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-09B500-BR,9,Side,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-09B500-RI,9,Side,500,40,RINA,IRS,Secondary,,17.0738750946078,,,,Planned,Review
+40-09B500-BI,9,Side,500,40,BV,IRS,Secondary,,17.0738750946078,,,,Planned,Review
+40-09B600-RR,9,Side,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-09B600-BB,9,Side,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-09B600-RB,9,Side,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-09B600-BR,9,Side,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-09B600-RI,9,Side,600,40,RINA,IRS,Secondary,,20.48865011352936,,,,Planned,Review
+40-09B600-BI,9,Side,600,40,BV,IRS,Secondary,,20.48865011352936,,,,Planned,Review
+40-12D400-RR,12,Bottom,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-12D400-BB,12,Bottom,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-12D400-RB,12,Bottom,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-12D400-BR,12,Bottom,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-12D400-RI,12,Bottom,400,40,RINA,IRS,Secondary,,26.304946491305543,,,,Planned,Review
+40-12D400-BI,12,Bottom,400,40,BV,IRS,Secondary,,26.304946491305543,,,,Planned,Review
+40-12D500-RR,12,Bottom,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-12D500-BB,12,Bottom,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-12D500-RB,12,Bottom,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-12D500-BR,12,Bottom,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-12D500-RI,12,Bottom,500,40,RINA,IRS,Secondary,,32.88118311413192,,,,Planned,Review
+40-12D500-BI,12,Bottom,500,40,BV,IRS,Secondary,,32.88118311413192,,,,Planned,Review
+40-12D600-RR,12,Bottom,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-12D600-BB,12,Bottom,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-12D600-RB,12,Bottom,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-12D600-BR,12,Bottom,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-12D600-RI,12,Bottom,600,40,RINA,IRS,Secondary,,39.457419736958315,,,,Planned,Review
+40-12D600-BI,12,Bottom,600,40,BV,IRS,Secondary,,39.457419736958315,,,,Planned,Review
+40-12B400-RR,12,Side,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-12B400-BB,12,Side,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-12B400-RB,12,Side,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-12B400-BR,12,Side,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-12B400-RI,12,Side,400,40,RINA,IRS,Secondary,,16.432569799302698,,,,Planned,Review
+40-12B400-BI,12,Side,400,40,BV,IRS,Secondary,,16.432569799302698,,,,Planned,Review
+40-12B500-RR,12,Side,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-12B500-BB,12,Side,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-12B500-RB,12,Side,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-12B500-BR,12,Side,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-12B500-RI,12,Side,500,40,RINA,IRS,Secondary,,20.540712249128376,,,,Planned,Review
+40-12B500-BI,12,Side,500,40,BV,IRS,Secondary,,20.540712249128376,,,,Planned,Review
+40-12B600-RR,12,Side,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-12B600-BB,12,Side,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-12B600-RB,12,Side,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-12B600-BR,12,Side,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-12B600-RI,12,Side,600,40,RINA,IRS,Secondary,,24.64885469895405,,,,Planned,Review
+40-12B600-BI,12,Side,600,40,BV,IRS,Secondary,,24.64885469895405,,,,Planned,Review
+40-15D400-RR,15,Bottom,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-15D400-BB,15,Bottom,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-15D400-RB,15,Bottom,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-15D400-BR,15,Bottom,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-15D400-RI,15,Bottom,400,40,RINA,IRS,Secondary,,29.43278094487936,,,,Planned,Review
+40-15D400-BI,15,Bottom,400,40,BV,IRS,Secondary,,29.43278094487936,,,,Planned,Review
+40-15D500-RR,15,Bottom,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-15D500-BB,15,Bottom,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-15D500-RB,15,Bottom,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-15D500-BR,15,Bottom,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-15D500-RI,15,Bottom,500,40,RINA,IRS,Secondary,,36.790976181099204,,,,Planned,Review
+40-15D500-BI,15,Bottom,500,40,BV,IRS,Secondary,,36.790976181099204,,,,Planned,Review
+40-15D600-RR,15,Bottom,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-15D600-BB,15,Bottom,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-15D600-RB,15,Bottom,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-15D600-BR,15,Bottom,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-15D600-RI,15,Bottom,600,40,RINA,IRS,Secondary,,44.149171417319046,,,,Planned,Review
+40-15D600-BI,15,Bottom,600,40,BV,IRS,Secondary,,44.149171417319046,,,,Planned,Review
+40-15B400-RR,15,Side,400,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-15B400-BB,15,Side,400,40,BV,BV,Direct,,,,,,Planned,Review
+40-15B400-RB,15,Side,400,40,RINA,BV,Cross,,,,,,Planned,Review
+40-15B400-BR,15,Side,400,40,BV,RINA,Cross,,,,,,Planned,Review
+40-15B400-RI,15,Side,400,40,RINA,IRS,Secondary,,19.3388839573647,,,,Planned,Review
+40-15B400-BI,15,Side,400,40,BV,IRS,Secondary,,19.3388839573647,,,,Planned,Review
+40-15B500-RR,15,Side,500,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-15B500-BB,15,Side,500,40,BV,BV,Direct,,,,,,Planned,Review
+40-15B500-RB,15,Side,500,40,RINA,BV,Cross,,,,,,Planned,Review
+40-15B500-BR,15,Side,500,40,BV,RINA,Cross,,,,,,Planned,Review
+40-15B500-RI,15,Side,500,40,RINA,IRS,Secondary,,24.17360494670588,,,,Planned,Review
+40-15B500-BI,15,Side,500,40,BV,IRS,Secondary,,24.17360494670588,,,,Planned,Review
+40-15B600-RR,15,Side,600,40,RINA,RINA,Direct,,,,,,Planned,Review
+40-15B600-BB,15,Side,600,40,BV,BV,Direct,,,,,,Planned,Review
+40-15B600-RB,15,Side,600,40,RINA,BV,Cross,,,,,,Planned,Review
+40-15B600-BR,15,Side,600,40,BV,RINA,Cross,,,,,,Planned,Review
+40-15B600-RI,15,Side,600,40,RINA,IRS,Secondary,,29.008325936047054,,,,Planned,Review
+40-15B600-BI,15,Side,600,40,BV,IRS,Secondary,,29.008325936047054,,,,Planned,Review
+40-18D400-RR,18,Bottom,400,40,RINA,RINA,Direct,,,,,,Planned,Below threshold
+40-18D400-BB,18,Bottom,400,40,BV,BV,Direct,,,,,,Planned,Below threshold
+40-18D400-RB,18,Bottom,400,40,RINA,BV,Cross,,,,,,Planned,Below threshold
+40-18D400-BR,18,Bottom,400,40,BV,RINA,Cross,,,,,,Planned,Below threshold
+40-18D400-RI,18,Bottom,400,40,RINA,IRS,Secondary,,32.54399704134182,,,,Planned,Below threshold
+40-18D400-BI,18,Bottom,400,40,BV,IRS,Secondary,,32.54399704134182,,,,Planned,Below threshold
+40-18D500-RR,18,Bottom,500,40,RINA,RINA,Direct,,,,,,Planned,Below threshold
+40-18D500-BB,18,Bottom,500,40,BV,BV,Direct,,,,,,Planned,Below threshold
+40-18D500-RB,18,Bottom,500,40,RINA,BV,Cross,,,,,,Planned,Below threshold
+40-18D500-BR,18,Bottom,500,40,BV,RINA,Cross,,,,,,Planned,Below threshold
+40-18D500-RI,18,Bottom,500,40,RINA,IRS,Secondary,,40.67999630167728,,,,Planned,Below threshold
+40-18D500-BI,18,Bottom,500,40,BV,IRS,Secondary,,40.67999630167728,,,,Planned,Below threshold
+40-18D600-RR,18,Bottom,600,40,RINA,RINA,Direct,,,,,,Planned,Below threshold
+40-18D600-BB,18,Bottom,600,40,BV,BV,Direct,,,,,,Planned,Below threshold
+40-18D600-RB,18,Bottom,600,40,RINA,BV,Cross,,,,,,Planned,Below threshold
+40-18D600-BR,18,Bottom,600,40,BV,RINA,Cross,,,,,,Planned,Below threshold
+40-18D600-RI,18,Bottom,600,40,RINA,IRS,Secondary,,48.81599556201274,,,,Planned,Below threshold
+40-18D600-BI,18,Bottom,600,40,BV,IRS,Secondary,,48.81599556201274,,,,Planned,Below threshold
+40-18B400-RR,18,Side,400,40,RINA,RINA,Direct,,,,,,Planned,Below threshold
+40-18B400-BB,18,Side,400,40,BV,BV,Direct,,,,,,Planned,Below threshold
+40-18B400-RB,18,Side,400,40,RINA,BV,Cross,,,,,,Planned,Below threshold
+40-18B400-BR,18,Side,400,40,BV,RINA,Cross,,,,,,Planned,Below threshold
+40-18B400-RI,18,Side,400,40,RINA,IRS,Secondary,,22.448434255009687,,,,Planned,Below threshold
+40-18B400-BI,18,Side,400,40,BV,IRS,Secondary,,22.448434255009687,,,,Planned,Below threshold
+40-18B500-RR,18,Side,500,40,RINA,RINA,Direct,,,,,,Planned,Below threshold
+40-18B500-BB,18,Side,500,40,BV,BV,Direct,,,,,,Planned,Below threshold
+40-18B500-RB,18,Side,500,40,RINA,BV,Cross,,,,,,Planned,Below threshold
+40-18B500-BR,18,Side,500,40,BV,RINA,Cross,,,,,,Planned,Below threshold
+40-18B500-RI,18,Side,500,40,RINA,IRS,Secondary,,28.06054281876211,,,,Planned,Below threshold
+40-18B500-BI,18,Side,500,40,BV,IRS,Secondary,,28.06054281876211,,,,Planned,Below threshold
+40-18B600-RR,18,Side,600,40,RINA,RINA,Direct,,,,,,Planned,Below threshold
+40-18B600-BB,18,Side,600,40,BV,BV,Direct,,,,,,Planned,Below threshold
+40-18B600-RB,18,Side,600,40,RINA,BV,Cross,,,,,,Planned,Below threshold
+40-18B600-BR,18,Side,600,40,BV,RINA,Cross,,,,,,Planned,Below threshold
+40-18B600-RI,18,Side,600,40,RINA,IRS,Secondary,,33.67265138251453,,,,Planned,Below threshold
+40-18B600-BI,18,Side,600,40,BV,IRS,Secondary,,33.67265138251453,,,,Planned,Below threshold

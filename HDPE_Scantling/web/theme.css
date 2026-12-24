@@ -1,0 +1,167 @@
+/* HDPE Scantling 6.2.1 desktop theme.
+   Loaded last. It restyles the shell as a conventional engineering application:
+   light window chrome, thin borders, small radii, regular type weights and a
+   single steel-blue accent. Colour stays reserved for result fields, plot
+   scales and warnings. No layout, ID or behaviour changes are made here. */
+
+:root{
+  --ink:#1f2328;--soft:#5b6168;--line:#cfd3d8;--bg:#e8eaed;--sea:#2b5797;--pale:#e4ebf5;--warm:#3a3f45;
+  --chrome:#f6f7f8;--chrome2:#eef0f2;--field:#b8bec6;--accent:#2b5797;--accent-dark:#21467c;--accent-soft:#dfe8f4;
+  --radius:3px
+}
+body{background:var(--bg);color:var(--ink);font-size:13px}
+
+/* ---- Title bar: light chrome instead of a dark band ---- */
+header{background:var(--chrome);color:var(--ink);border-bottom:1px solid var(--line)}
+header nav,nav{height:44px;gap:18px}
+.brand strong,.brand strong{font-size:15px;font-weight:600;letter-spacing:0;color:var(--ink)}
+.logo,.brand span{color:var(--soft)}
+header .switcher,.switcher{background:transparent;border-radius:0;padding:0;gap:0;align-self:stretch;margin-right:auto}
+header .switcher button{color:var(--soft);font-size:13px;font-weight:500;min-width:0;padding:0 16px;border-radius:0;
+  border-bottom:2px solid transparent;height:100%}
+header .switcher button:hover{background:var(--chrome2);color:var(--ink)}
+header .switcher button[aria-pressed=true]{background:transparent;color:var(--accent);border-bottom-color:var(--accent);font-weight:600}
+header .right{gap:2px}
+#aboutOpen,header #windowOpen,header #helpOpen,header #quitApp,#helpOpen{background:transparent;color:var(--ink);
+  border:1px solid transparent;font-weight:500;border-radius:var(--radius);padding:5px 9px}
+#aboutOpen:hover,header #windowOpen:hover,header #helpOpen:hover,header #quitApp:hover{background:var(--chrome2);border-color:var(--line);color:var(--ink)}
+header #quitApp{padding:5px 7px}
+.qm{font-weight:600}
+
+/* ---- Toolbar ---- */
+#projectBar{background:var(--chrome);border-bottom:1px solid var(--line)}
+.fileRow{min-height:40px;padding-block:4px;gap:10px}
+.fileRow button,.fileRow .action{font-weight:500;font-size:12.5px}
+.fileActions button,#projectTitle{border:1px solid transparent;border-radius:var(--radius);padding:4px 8px}
+.fileActions button:hover,#projectTitle:hover{background:var(--chrome2);border-color:var(--line)}
+.fileActions:after{border-left-color:var(--line)}
+#projectLabel{font-weight:600}
+.fileExports select{background:#fff;height:28px}
+.fileExports #pdf,.fileExports #ruleExport,.fileExports #export,.right .action{background:#fff;color:var(--ink);
+  border:1px solid var(--field);border-radius:var(--radius);height:28px;padding:3px 11px;font-weight:500}
+.fileExports #pdf:hover:not(:disabled),.fileExports #ruleExport:hover:not(:disabled),.fileExports #export:hover:not(:disabled){background:var(--chrome2)}
+
+/* ---- Research notice: a thin strip, still red ---- */
+.safety{background:#fbf3f3;color:#b21220;border-bottom:1px solid #ecd2d2;padding-block:3px;font-size:11.5px;gap:7px}
+.safety strong{font-weight:600}
+.safety svg{height:14px;width:14px}
+#scopeBar{font-size:11.5px;color:var(--soft);margin-top:7px}
+#scopeBar strong{font-weight:600;color:var(--ink)}
+main{padding-top:8px;gap:12px}
+
+/* ---- Panels ---- */
+.card{border:1px solid var(--line);border-radius:var(--radius);box-shadow:none;background:#fff}
+.heading{padding:8px 12px;background:var(--chrome);border-bottom:1px solid var(--line)}
+h2{font-size:13.5px;font-weight:600;letter-spacing:0}
+h2 svg{color:var(--soft);width:16px;height:16px}
+h1{font-size:16px;font-weight:600;letter-spacing:0}
+h3,.overline{text-transform:none;letter-spacing:0;font-size:12px;font-weight:600;color:var(--ink)}
+h3{margin-bottom:7px;padding-bottom:4px;border-bottom:1px solid #e6e8eb}
+h3 small{font-weight:400;color:var(--soft)}
+.overline{font-weight:500;color:var(--soft)}
+.overline:before{background:var(--accent);width:6px;height:6px}
+.block{padding:10px 12px;border-top:0}
+.block+.block{border-top:1px solid #e6e8eb}
+.text{color:var(--accent);font-weight:500}
+label{color:#3b4047;font-size:12px;font-weight:400}
+.hint,.asideNote,footer,#fieldnote,#ruleinfo,#notes,#warnings{color:var(--soft)}
+
+/* ---- Fields ---- */
+input,select,#projectNotes{border:1px solid var(--field);border-radius:var(--radius);height:28px;padding:3px 7px;font-size:13px;font-weight:400}
+label input,label select{margin-top:3px}
+#vessel label input,#vessel label select{height:28px;border-radius:var(--radius);padding:3px 7px}
+#projectEdit input{height:30px}
+a:focus-visible,select:focus,input:focus,button:focus-visible,summary:focus-visible{outline:1px solid var(--accent);outline-offset:1px}
+input:focus,select:focus{border-color:var(--accent)}
+input[type=checkbox]{accent-color:var(--accent)}
+#stationSlider{accent-color:var(--accent)}
+
+/* ---- Buttons ---- */
+button{border-radius:var(--radius);font-weight:500}
+.primary,#run,.deskModal .primary,#applyPressure{background:var(--accent);color:#fff;border:1px solid var(--accent-dark)}
+.primary:hover,#run:hover:not(:disabled),.deskModal .primary:hover,#applyPressure:hover:not(:disabled){background:var(--accent-dark)}
+#run,.foot a{min-height:34px;font-size:13px;font-weight:600}
+.foot{padding:4px 12px 12px}
+#cancel{background:#fff;border:1px solid var(--field);color:var(--ink)}
+.deskModal button{border:1px solid var(--field);border-radius:var(--radius);min-height:28px}
+.deskModal .primary{border-color:var(--accent-dark)}
+td button{background:#fff!important;border:1px solid var(--field);color:var(--ink)!important}
+
+/* Segmented controls become plain toggle strips with one highlighted entry. */
+.pills{background:#fff;border:1px solid var(--field);border-radius:var(--radius);padding:0;gap:0}
+.pills button{color:var(--ink);font-weight:500;border-radius:0;padding:4px 11px;font-size:12px}
+.pills button+button{border-left:1px solid #dde0e4}
+.pills button.on,.floating .pills button.on{background:var(--accent-soft);color:#1d3f70;font-weight:600;box-shadow:inset 0 -2px 0 var(--accent)}
+.pills button.on:hover:not(:disabled){background:#d4e0f0}
+.pills button:hover:not(:disabled){background:var(--chrome2)}
+.floating>button,.floating .pills{border-color:var(--field);border-radius:var(--radius)}
+.floating>button{height:28px;width:28px;padding:5px}
+#loadTypes button,#gridOptions button,.meshpick button{border:1px solid var(--field);border-radius:var(--radius);background:#fff;color:var(--ink);font-weight:500}
+#loadTypes button.on,#gridOptions button[aria-pressed=true],.meshpick button.on{background:var(--accent-soft);color:#1d3f70;border-color:var(--accent);font-weight:600}
+#loadTypes button:hover:not(.on),.meshpick button:hover:not(.on){background:var(--chrome2);border-color:#8f969e}
+.meshpick button i{opacity:.6}
+
+/* ---- Result area ---- */
+.paneBar{background:var(--chrome);border-bottom:1px solid var(--line);padding:3px 8px 3px 12px}
+.paneBar>span{font-weight:600;color:var(--ink)}
+.paneBar [aria-pressed=true]{background:var(--accent-soft);color:#1d3f70}
+.paneBar button:last-child:hover{background:#c42b1c;color:#fff}
+.headrow{padding:10px 14px 6px}
+.toolrow{padding:2px 14px 9px}
+.under{padding:6px 14px;min-height:42px}
+#dataset{background:#fff;border-color:var(--field);font-weight:500}
+.viewport,.ruleplot{background:#fbfbfc;border-block:1px solid #e3e5e8}
+.metrics{padding:9px 0 8px;border-top:1px solid var(--line)}
+.metrics>div{padding:0 12px 0 14px;border-left:1px solid #e3e5e8}
+.metrics span{font-size:11.5px;color:var(--soft);margin-bottom:1px}
+.metrics b{font-size:16px;font-weight:600;letter-spacing:0}
+.metrics small{font-size:12px}
+#fieldnote{padding:0 14px 10px}
+#meshquick b{font-weight:600;font-size:13px}
+#meshd table tr.selected{background:var(--accent-soft)}
+#meshd table tr.selected td:first-child{box-shadow:inset 3px 0 var(--accent)}
+th{background:var(--chrome);color:var(--soft);font-weight:600}
+td,th{padding:5px 11px;border-top:1px solid #e6e8eb}
+td:first-child,th:first-child{padding-left:14px;font-weight:500}
+#error,#gridwarning,#warnings:not(:empty){border-left:3px solid #c98a00;background:#fdf8ec;color:#3a3220}
+#progress{background:var(--chrome);border:1px solid var(--line)}
+.bar{border:1px solid var(--line);border-radius:var(--radius);padding:9px 10px}
+.bar:hover,.bar.active{border-color:var(--accent)}
+.bar.active{box-shadow:inset 0 0 0 1px var(--accent)}
+.bar b{font-size:13px;font-weight:600}
+.threshold{background:var(--ink)}
+.chartfoot{font-weight:500}
+.barchart{padding:16px 16px 12px}
+#probe{background:#ffffffee;color:var(--ink);border:1px solid var(--field);border-radius:var(--radius);box-shadow:0 2px 6px #0002}
+#folded{border-radius:var(--radius)}
+#showPane{background:var(--accent);color:#fff}
+body[data-display=tab] #showPane{border-radius:var(--radius) var(--radius) 0 0}
+
+/* ---- Dialogs ---- */
+.deskModal,#vessel,#peHelp{border-radius:4px;border:1px solid #9aa1a9;box-shadow:0 10px 32px #0003}
+.deskModal::backdrop,#vessel::backdrop,#peHelp::backdrop{background:#1d232a59;backdrop-filter:none}
+.dhead,.pressHead{background:var(--chrome);padding:10px 16px}
+.dhead h2,.dmain h2,.pressHead h2{font-size:15px;font-weight:600;letter-spacing:0}
+.dfoot,.pressFooter{background:var(--chrome);padding:9px 16px}
+.pressFooter{border-top:1px solid var(--line)}
+.dmain{padding:14px 16px}
+.editorInputs,.pressReview{padding:12px 16px 16px}
+.pressReview{background:#f7f8f9}
+#vessel h3{color:var(--ink);font-size:12px;letter-spacing:0}
+.vesselShape,#vessel #coeffDetails,#draftError,#credit,#draftMesh:not(:empty),#caseSummary{border-radius:var(--radius)}
+.loadFill{background:var(--accent);border-radius:0}
+.liveLoad:nth-child(2) .loadFill{background:#5f7fb0}
+.liveLoad:nth-child(3) .loadFill{background:#93a9cb}
+.liveLoad strong{font-size:14px;font-weight:600}
+#closePressure{border-color:var(--field)}
+#projectList button{border-radius:var(--radius)}
+.tileMenu button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent)}
+.deskError{background:#fdf8ec;border-left-color:#c98a00}
+#toast{background:#2f3439;border-radius:var(--radius);box-shadow:0 4px 14px #0003}
+#peHelp details{border-radius:var(--radius)}
+#peHelp #phTopics button[aria-pressed=true]{background:var(--accent-soft);color:#1d3f70;font-weight:600}
+#peHelp #helpSearch:focus{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent)}
+#rules .tinyGuide:hover,#isoComparison .tinyGuide:hover{background:var(--accent);color:#fff}
+
+/* Material hint is guidance, not a safety notice. */
+body #settingsDialog #materialHint{color:#4a4a4a}

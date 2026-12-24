@@ -1,0 +1,471 @@
+{
+ "software": "HDPE Scantling",
+ "version": "1.0",
+ "mode": "full",
+ "computed_utc": "2026-12-22T12:23:17Z",
+ "seconds": 249.3,
+ "environment": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "system": "Linux",
+  "machine": "x86_64"
+ },
+ "groups": [
+  {
+   "id": "numerical",
+   "kind": "criterion",
+   "title": "Numerical checks",
+   "note": "Seven checks of the element formulation, the nonlinear solver and the time integration. The criteria are fixed in VERIFICATION.md.",
+   "rows": [
+    {
+     "case": "Uniform compression of a prism",
+     "source": "Closed-form solution",
+     "quantity": "Largest displacement error",
+     "reference": null,
+     "value": 1.6466320494623599e-18,
+     "unit": "mm",
+     "difference_pct": null,
+     "limit": 1e-10,
+     "limit_kind": "abs",
+     "passed": true
+    },
+    {
+     "case": "Clamped panel, linear",
+     "source": "CalculiX 2.20, stored output",
+     "quantity": "Largest centre deflection difference",
+     "reference": null,
+     "value": 3.1067842076737406e-07,
+     "unit": "mm",
+     "difference_pct": null,
+     "limit": 0.0001,
+     "limit_kind": "abs",
+     "passed": true
+    },
+    {
+     "case": "Clamped panel, geometrically nonlinear",
+     "source": "CalculiX 2.20, stored output",
+     "quantity": "Largest centre deflection difference",
+     "reference": null,
+     "value": 7.850723482416555e-06,
+     "unit": "mm",
+     "difference_pct": null,
+     "limit": 0.0001,
+     "limit_kind": "abs",
+     "passed": true
+    },
+    {
+     "case": "Stress recovery under prescribed bending",
+     "source": "Closed-form stress field",
+     "quantity": "Largest stress error",
+     "reference": null,
+     "value": 6.413536368654604e-12,
+     "unit": "MPa",
+     "difference_pct": null,
+     "limit": 1e-09,
+     "limit_kind": "abs",
+     "passed": true
+    },
+    {
+     "case": "Rigid rotation, NL and QLV",
+     "source": "Zero stress and frame indifference",
+     "quantity": "Largest stress error",
+     "reference": null,
+     "value": 9.001133172148457e-13,
+     "unit": "MPa",
+     "difference_pct": null,
+     "limit": 1e-09,
+     "limit_kind": "abs",
+     "passed": true
+    },
+    {
+     "case": "QLV relaxation integral",
+     "source": "Independent numerical quadrature",
+     "quantity": "Largest stress difference",
+     "reference": null,
+     "value": 6.908898715352052e-06,
+     "unit": "MPa",
+     "difference_pct": null,
+     "limit": 0.0001,
+     "limit_kind": "abs",
+     "passed": true
+    },
+    {
+     "case": "QLV creep of a prism",
+     "source": "Independent scalar history sum",
+     "quantity": "Largest displacement error",
+     "reference": null,
+     "value": 3.574694863034411e-09,
+     "unit": "mm",
+     "difference_pct": null,
+     "limit": 1e-07,
+     "limit_kind": "abs",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "plates",
+   "kind": "criterion",
+   "title": "Linear plate theory",
+   "note": "LIN, E = 950 MPa, ν = 0.45, 10 kPa. The tabulated coefficients assume a thin plate, so a solid model is expected to deflect slightly more where shear matters.",
+   "rows": [
+    {
+     "case": "All edges clamped, 600 × 600 × 10 mm, M4",
+     "source": "Timoshenko and Woinowsky-Krieger (1959), Table 35",
+     "quantity": "Centre deflection",
+     "reference": 16.449923368421054,
+     "value": 16.46558501936618,
+     "unit": "mm",
+     "difference_pct": 0.0952080480520312,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true
+    },
+    {
+     "case": "All edges clamped, 600 × 500 × 10 mm, M4",
+     "source": "Timoshenko and Woinowsky-Krieger (1959), Table 35",
+     "quantity": "Centre deflection",
+     "reference": 10.82921052631579,
+     "value": 10.827858411894722,
+     "unit": "mm",
+     "difference_pct": -0.01248580787844844,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true
+    },
+    {
+     "case": "All edges clamped, 600 × 400 × 10 mm, M4",
+     "source": "Timoshenko and Woinowsky-Krieger (1959), Table 35",
+     "quantity": "Centre deflection",
+     "reference": 5.673498947368422,
+     "value": 5.651136456352343,
+     "unit": "mm",
+     "difference_pct": -0.39415696069622363,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true
+    },
+    {
+     "case": "All edges simply supported, 600 × 600 × 10 mm, M4",
+     "source": "Timoshenko and Woinowsky-Krieger (1959), Table 8",
+     "quantity": "Centre deflection",
+     "reference": 53.00530863157896,
+     "value": 53.70917079022255,
+     "unit": "mm",
+     "difference_pct": 1.3279088016181273,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true
+    },
+    {
+     "case": "All edges simply supported, 600 × 500 × 10 mm, M4",
+     "source": "Timoshenko and Woinowsky-Krieger (1959), Table 8",
+     "quantity": "Centre deflection",
+     "reference": 35.50973684210526,
+     "value": 36.064275199000015,
+     "unit": "mm",
+     "difference_pct": 1.5616515530952002,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true
+    },
+    {
+     "case": "All edges simply supported, 600 × 400 × 10 mm, M4",
+     "source": "Timoshenko and Woinowsky-Krieger (1959), Table 8",
+     "quantity": "Centre deflection",
+     "reference": 19.908823578947374,
+     "value": 20.2028282869649,
+     "unit": "mm",
+     "difference_pct": 1.4767558055435392,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true
+    }
+   ]
+  },
+  {
+   "id": "levy",
+   "kind": "criterion",
+   "title": "Large deflection of a clamped plate",
+   "note": "NL, 600 × 400 × 4 mm, ν = 0.316, mesh M4, follower pressure. P = p a⁴ / (E h⁴) with a the short side.",
+   "rows": [
+    {
+     "case": "P = 4.93  (0.0468 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 0.1143,
+     "value": 0.11600656249859147,
+     "unit": "w/h",
+     "difference_pct": 1.4930555543232416,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 4.93
+    },
+    {
+     "case": "P = 10  (0.095 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 0.2283,
+     "value": 0.23016457241463542,
+     "unit": "w/h",
+     "difference_pct": 0.8167202867435108,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 10.0
+    },
+    {
+     "case": "P = 21.4  (0.203 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 0.4508,
+     "value": 0.4538010517529139,
+     "unit": "w/h",
+     "difference_pct": 0.665716892838053,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 21.4
+    },
+    {
+     "case": "P = 35.6  (0.338 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 0.6654,
+     "value": 0.6697514060200687,
+     "unit": "w/h",
+     "difference_pct": 0.6539534144978543,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 35.6
+    },
+    {
+     "case": "P = 53.2  (0.505 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 0.864,
+     "value": 0.8717296296484665,
+     "unit": "w/h",
+     "difference_pct": 0.8946330611651065,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 53.2
+    },
+    {
+     "case": "P = 74.5  (0.708 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 1.066,
+     "value": 1.058714195144893,
+     "unit": "w/h",
+     "difference_pct": -0.6834713747755128,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 74.5
+    },
+    {
+     "case": "P = 104  (0.988 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 1.263,
+     "value": 1.2587060514313309,
+     "unit": "w/h",
+     "difference_pct": -0.3399800925312002,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 104.0
+    },
+    {
+     "case": "P = 137  (1.3 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 1.441,
+     "value": 1.4353831232823828,
+     "unit": "w/h",
+     "difference_pct": -0.3897901955320804,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 137.0
+    },
+    {
+     "case": "P = 178  (1.69 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 1.632,
+     "value": 1.6137496906004674,
+     "unit": "w/h",
+     "difference_pct": -1.1182787622262547,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 178.0
+    },
+    {
+     "case": "P = 282  (2.68 kPa)",
+     "source": "Levy and Greenman (1942), NACA TN-853, Table 6",
+     "quantity": "Centre deflection / thickness",
+     "reference": 1.972,
+     "value": 1.9559655502406352,
+     "unit": "w/h",
+     "difference_pct": -0.813105971570216,
+     "limit": 2.0,
+     "limit_kind": "pct",
+     "passed": true,
+     "load": 282.0
+    }
+   ]
+  },
+  {
+   "id": "coupon",
+   "kind": "descriptive",
+   "title": "Material law against PE100 coupon readings",
+   "note": "Descriptive errors of the fixed QLV coefficients at 23 °C. No pass criterion. The percentage is the mean absolute percentage error.",
+   "rows": [
+    {
+     "case": "5 s ramp to 1–4 % strain, used for fitting",
+     "source": "Yan et al. (2025), digitised coupon readings",
+     "quantity": "Mean absolute error over 52 readings",
+     "reference": null,
+     "value": 0.10277374351166395,
+     "unit": "MPa",
+     "difference_pct": 1.2497780604148017,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "5 s ramp to 1.5 % strain, held out",
+     "source": "Yan et al. (2025), digitised coupon readings",
+     "quantity": "Mean absolute error over 13 readings",
+     "reference": null,
+     "value": 0.07549181412917659,
+     "unit": "MPa",
+     "difference_pct": 1.1665908085169432,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "120 s ramp to 4 % strain, held out",
+     "source": "Yan et al. (2025), digitised coupon readings",
+     "quantity": "Mean absolute error over 19 readings",
+     "reference": null,
+     "value": 0.784185229301883,
+     "unit": "MPa",
+     "difference_pct": 5.855277123703433,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    }
+   ]
+  },
+  {
+   "id": "temperature",
+   "kind": "descriptive",
+   "title": "Temperature factor against tensile moduli",
+   "note": "Short-term modulus ratio of the model against tensile tests. A plausibility check, not a pass criterion.",
+   "rows": [
+    {
+     "case": "Shahin et al. (2020), 10 mm/min · 40 °C",
+     "source": "Shahin et al. (2020), Table 1",
+     "quantity": "E(40 °C) / E(23 °C)",
+     "reference": 0.7445109780439122,
+     "value": 0.699772497734611,
+     "unit": "–",
+     "difference_pct": -6.00910955360855,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "Shahin et al. (2020), 10 mm/min · 60 °C",
+     "source": "Shahin et al. (2020), Table 1",
+     "quantity": "E(60 °C) / E(23 °C)",
+     "reference": 0.48902195608782434,
+     "value": 0.4597832942305652,
+     "unit": "–",
+     "difference_pct": -5.979007996117081,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "Shahin et al. (2020), 10 mm/min · 80 °C",
+     "source": "Shahin et al. (2020), Table 1",
+     "quantity": "E(80 °C) / E(23 °C)",
+     "reference": 0.26746506986027946,
+     "value": 0.30209915127828346,
+     "unit": "–",
+     "difference_pct": 12.949011037626867,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "Ryu et al. (2024), 50 mm/min · 40 °C",
+     "source": "Ryu et al. (2024), Table 1",
+     "quantity": "E(40 °C) / E(25 °C)",
+     "reference": 0.8484848484848485,
+     "value": 0.7297888742690568,
+     "unit": "–",
+     "difference_pct": -13.989168389718309,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "Ryu et al. (2024), 50 mm/min · 55 °C",
+     "source": "Ryu et al. (2024), Table 1",
+     "quantity": "E(55 °C) / E(25 °C)",
+     "reference": 0.6893939393939394,
+     "value": 0.5325918010068972,
+     "unit": "–",
+     "difference_pct": -22.7449255682303,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "Ryu et al. (2024), 50 mm/min · 65 °C",
+     "source": "Ryu et al. (2024), Table 1",
+     "quantity": "E(65 °C) / E(25 °C)",
+     "reference": 0.5,
+     "value": 0.43171052342907973,
+     "unit": "–",
+     "difference_pct": -13.657895314184055,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    },
+    {
+     "case": "Ryu et al. (2024), 50 mm/min · 75 °C",
+     "source": "Ryu et al. (2024), Table 1",
+     "quantity": "E(75 °C) / E(25 °C)",
+     "reference": 0.4015151515151515,
+     "value": 0.34993774911115544,
+     "unit": "–",
+     "difference_pct": -12.845692674202791,
+     "limit": null,
+     "limit_kind": null,
+     "passed": null
+    }
+   ]
+  }
+ ],
+ "summary": {
+  "criteria": 23,
+  "within": 23,
+  "descriptive": 10
+ },
+ "passed": true,
+ "structural_panel_validation": "NOT_ESTABLISHED",
+ "notice": "Research use only. Results may contain errors. Do not use for production or construction.",
+ "scope": "These checks test the numerical solver against independent solutions. They are not an experimental validation of a panel, a weld or a hull."
+}

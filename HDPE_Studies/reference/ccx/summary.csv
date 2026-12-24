@@ -1,0 +1,4 @@
+case,nodes_quarter,elements_quarter,bottom_Uz_mm,mid_Uz_mm,top_Uz_mm
+linear,4533,864,-7.696044,-7.706006,-7.696063
+nonlinear_p2,4533,864,-6.263442,-6.274051,-6.269451
+nonlinear_dead,4533,864,-6.284169,-6.294811,-6.29018

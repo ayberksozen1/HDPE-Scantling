@@ -1,0 +1,105 @@
+/* Local, searchable handbook. The dialog also opens over the pressure editor. */
+#peHelp{box-sizing:border-box;width:min(1040px,96vw);max-width:96vw;height:min(820px,94vh);height:min(820px,94dvh);max-height:95vh;margin:auto;padding:0;color:#181818;background:#fff;border:1px solid #d5d5d5;border-radius:15px;overflow:hidden;box-shadow:0 12px 58px #0004;font:14px/1.5 "Segoe UI",Arial,sans-serif;text-align:left}
+#peHelp:not([open]){display:none}
+#peHelp[open]{display:flex;flex-direction:column}
+#peHelp::backdrop{background:#09090983}
+html:has(#peHelp[open]){overflow:hidden}
+#peHelp .ph-head{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 21px 10px}
+#peHelp h2{color:#141414;font-size:21px;font-weight:650;letter-spacing:-.4px;margin:0;display:flex;align-items:baseline;gap:12px;line-height:1.2}
+#peHelp button{border:1px solid transparent;line-height:1.35;white-space:normal;text-align:left;justify-content:flex-start;padding:8px 11px;background:transparent;color:#414141;font-size:13px;font-weight:550;min-height:34px;border-radius:7px;cursor:pointer}
+#peHelp #helpClose{gap:9px;padding:5px 8px;white-space:nowrap;display:inline-flex}
+#peHelp kbd{border:1px solid #d8d8d8;font:inherit;font-size:11px;background:white;padding:2px 6px;border-radius:4px;color:#444}
+#peHelp button:hover,#peHelp summary:hover{background:#f1f1f1;color:#171717}
+#peHelp .ph-find{padding:0 21px 16px;display:flex;align-items:center;gap:10px}
+#peHelp #helpSearch{display:block;color:#1b1b1b;appearance:auto;width:100%;height:39px;background:#fafafa;border:1px solid #ccc;font:inherit;border-radius:7px;padding:8px 12px}
+#peHelp #helpSearch:focus{border-color:#222;background:#fff;outline:none;box-shadow:0 0 0 1px #222}
+#peHelp #helpSearch::placeholder{color:#636363}
+#peHelp .ph-body{display:grid;grid-template-columns:211px minmax(0,1fr);flex:1;min-height:0;border-top:1px solid #ddd}
+#peHelp #phTopics{display:flex;flex-direction:column;gap:1px;overflow:auto;overscroll-behavior:contain;background:#f7f7f7;border-right:1px solid #e4e4e4;padding:9px 12px 10px;scrollbar-width:thin}
+#peHelp #phTopics button{flex:none;font-size:13px;padding:5px 10px;min-height:29px;transition:none}
+#peHelp #phTopics button[aria-pressed=true]{color:white;background:#202020}
+#peHelp .ph-scroll{min-width:0;min-height:0;overflow:auto;overscroll-behavior:contain;padding:20px 24px;overflow-wrap:anywhere;scrollbar-gutter:auto;scrollbar-width:thin}
+#peHelp #phHeading{font-size:21px;color:#141414;font-weight:650;letter-spacing:-.3px;line-height:1.35;text-transform:none;margin:0 0 5px}
+#peHelp #phIntro{font-size:13px;color:#5a5a5a;line-height:1.5;margin:0 0 10px}
+#peHelp #phContent{display:flex;flex-direction:column;gap:9px}
+#peHelp details{border:1px solid #dedede;background:white;border-radius:9px;padding:0;overflow:clip;margin:0}
+#peHelp details[open]{border-color:#acacac}
+#peHelp summary{display:flex;align-items:center;gap:10px;color:#242424;border-radius:8px;margin:0;font:inherit;line-height:1.35;font-weight:600;list-style-type:none;padding:13px 15px;cursor:pointer}
+#peHelp summary::after{content:"+";display:block;margin-left:auto;font-size:19px;line-height:1;flex:none;font-weight:400}
+#peHelp details[open] summary::after{content:"−"}
+#peHelp summary span{flex:none;display:inline-block;background:#ededed;color:#414141;font-size:11px;font-weight:500;line-height:1.25;border-radius:4px;padding:4px 6px;margin-left:0}
+#peHelp li{margin:0;padding-left:4px}
+#peHelp li+li{margin-top:7px}
+#peHelp li::marker{font-weight:650;color:#191919}
+#peHelp .ph-notice{margin:0;color:#b42318;border-top:1px solid #ddd;background:#f7f7f7;font-size:12px;line-height:1.5;padding:10px 16px;text-align:center}
+#peHelp :is(button,input,summary):focus-visible{outline:2px solid #353535;outline-offset:1px}
+#peHelp summary:focus-visible{outline-offset:-3px}
+#peHelp h2 span{border-left:1px solid #ccc;padding-left:13px;font-size:16px;font-weight:450;letter-spacing:-.25px}
+#peHelp input[type=search]::-webkit-search-cancel-button{display:none}
+#peHelp #phClear{border-color:#ccc}
+#peHelp #phClear[hidden],#peHelp #phExpand[hidden]{display:none}
+#peHelp #phTopicMenu{display:none}
+#peHelp #phTopics h4{font-size:10px;font-weight:650;letter-spacing:1.1px;text-transform:uppercase;line-height:1.3;color:#666;margin:10px 0 4px 10px}
+#peHelp #phTopics h4:first-child{margin-top:5px}
+#peHelp .ph-tools{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+#peHelp #phExpand{font-size:12px;min-height:26px;padding:4px 8px;white-space:nowrap;flex-shrink:0;border-color:#ddd}
+#peHelp #phRelated{display:flex;align-items:center;gap:5px;flex-wrap:wrap;margin-bottom:16px}
+#peHelp #phRelated:empty{display:none}
+#peHelp #phRelated button{display:inline-flex;font-size:12px;font-weight:500;min-height:26px;line-height:1.35;padding:4px 9px;border-radius:6px;background:#f1f1f1}
+#peHelp #phRelated button::after{content:"→";font-size:13px}
+#peHelp #phRelated button:hover{background:#e2e2e2}
+#peHelp .ph-scroll:focus-visible{outline:2px solid #999;outline-offset:-3px}
+#peHelp summary span.ph-result-topic{border:0}
+#peHelp .ph-answer{padding:0 15px 15px;display:grid;grid-template-columns:minmax(0,1fr);gap:10px;color:#303030;font-size:13.5px;line-height:1.56}
+#peHelp .ph-answer p,#peHelp .ph-answer ol{padding:0;margin:0;font:inherit;color:inherit}
+#peHelp .ph-answer ol{padding-left:22px}
+#peHelp .ph-answer p.ph-ref{font-size:11.5px;color:#676767;border-top:1px solid #e6e6e6;padding-top:9px;line-height:1.45}
+#peHelp .ph-answer p.ph-note{border-left:3px solid #222;background:#fafafa;padding:8px 11px;font-size:13px}
+#peHelp .ph-equation{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;background:#f3f3f3;padding:10px 13px;border-radius:6px;line-height:1.45;font-family:"Cambria Math","Segoe UI","DejaVu Sans",sans-serif;font-variant-numeric:tabular-nums;font-size:14px;color:#171717}
+#peHelp table.ph-grid{border-collapse:separate;border-spacing:0;border:1px solid #dedede;border-radius:6px;overflow:hidden;width:100%;margin:0;min-width:0;white-space:normal;table-layout:auto;color:#262626;font:inherit;font-size:13px}
+#peHelp table.ph-grid th,#peHelp table.ph-grid td{padding:6px 10px;border:none;text-align:left;background:#fff;white-space:normal;font:inherit;line-height:1.4;letter-spacing:0;color:inherit;text-transform:none;min-width:0;overflow-wrap:anywhere}
+#peHelp table.ph-grid td,#peHelp table.ph-grid tbody th{border-top:1px solid #e5e5e5}
+#peHelp table.ph-grid thead th{background:#f4f4f4;font-weight:600}
+#peHelp table.ph-grid tbody tr:hover :is(th,td){background:#fafafa}
+@media(max-width:735px){
+  #peHelp #helpSearch{font-size:16px}
+  #peHelp summary span{max-width:77px;font-size:10px;overflow-wrap:normal}
+  #peHelp{width:97vw;max-width:97vw;height:95dvh}
+  #peHelp .ph-head{padding:10px 12px 8px}
+  #peHelp h2{font-size:18px;gap:7px;align-items:center}
+  #peHelp h2 span{padding-left:9px;font-size:13px}
+  #peHelp kbd,#peHelp #phTopics{display:none}
+  #peHelp .ph-body{grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr);border:0}
+  #peHelp #phTopicMenu{display:block;width:calc(100% - 24px);margin:0 12px 4px;padding:5px 10px;border-radius:6px;border:1px solid #d5d5d5;background:#f4f4f4;color:#191919;height:35px;font:inherit;font-weight:600}
+  #peHelp .ph-find{padding:0 12px 8px}
+  #peHelp #phHeading{font-size:17px}
+  #peHelp #phExpand{font-size:11px;padding:3px 6px}
+  #peHelp .ph-scroll{padding:11px 12px 18px}
+  #peHelp .ph-answer{padding:0 11px 12px;font-size:13px}
+  #peHelp summary{padding:11px;font-size:13px}
+  #peHelp .ph-equation{font-size:13px;padding:8px}
+  #peHelp table.ph-grid th,#peHelp table.ph-grid td{padding:5px 6px;font-size:12px}
+  #peHelp .ph-notice{padding:8px 12px;font-size:11px}
+}
+@media(max-height:500px){
+  #peHelp #helpSearch{height:31px}
+  #peHelp .ph-scroll{padding:11px 12px}
+  #peHelp{height:96dvh;max-height:96dvh}
+  #peHelp .ph-head{padding:2px 12px 4px}
+  #peHelp .ph-find{padding-bottom:6px}
+  #peHelp #phTopicMenu{height:29px;font-size:13px;padding:2px 8px}
+  #peHelp .ph-notice{padding:4px 12px;font-size:11px}
+}
+
+#peHelp .ph-identity p{font-size:12px;color:#535353;margin:3px 0 0}
+#peHelp .ph-notice span{display:block;color:#434343}
+#peHelp .ph-notice strong{font-weight:700;color:inherit}
+#peHelp .ph-notice{padding-block:7px}
+@media(max-width:735px){
+  #peHelp .ph-identity p{font-size:11px}
+  #peHelp .ph-notice{padding-block:6px;line-height:1.35}
+  #peHelp table.ph-grid{table-layout:fixed}
+}
+@media(max-height:500px){
+  #peHelp .ph-identity p,#peHelp .ph-notice span{display:none}
+}

@@ -1,0 +1,143 @@
+/* Shared panel load editor. The field maps retain their own colour scales. */
+#helpOpen{padding:7px 10px;background:#282828;color:white;border:1px solid #545454}
+#helpOpen:hover{background:#414141}
+.qm,.ask{display:inline-flex;align-items:center;justify-content:center;height:17px;width:17px;padding:0;border-radius:50%;border:1px solid currentColor;font-size:12px;line-height:1;font-weight:600}
+.ask{color:#555;border-color:#aaa}
+.ask:hover,.quiet:hover,#closePressure:hover{background:#ededed}
+.boxlabel,.pressHead,.pressHead>div+div,.pressFooter,.pressFooter>div,.lineHeading,.isoHeadline{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.boxlabel,.lineHeading{margin-bottom:9px}
+.boxlabel h3,.lineHeading h3{margin:0}
+#editVessel{width:100%;margin-top:13px;border:1px solid #ccc;padding:9px 10px;background:#f8f8f8;text-align:left;gap:10px;color:#151515}
+#editVessel:hover{background:#eee;border-color:#aaa}
+#editVessel>svg:first-child{width:23px;height:23px}
+#editVessel span{flex:1;white-space:normal}
+#vtext{display:block;font-size:11.5px;font-weight:400;color:#5d5d5d;margin-top:2px}
+#empirical>div,#coeffs>div{display:flex;align-items:baseline;justify-content:space-between;gap:12px;font-size:12px;padding:3px 0;font-weight:400}
+#empirical strong,#coeffs strong{font-weight:620;color:#212121;text-align:right}
+.noticeSmall{font-size:11.5px;line-height:1.45;margin-top:6px;border-left:2px solid #646464;padding-left:8px;color:#535353}
+#isoComparison{background:#f5f5f5;padding:12px 16px;font-size:12.5px;line-height:1.5;margin:12px 19px 0;border-radius:7px}
+.isoHeadline{flex-wrap:wrap;gap:3px 10px;margin-bottom:3px}
+#isoComparison button{padding:5px 0 0;text-decoration:underline;text-underline-offset:2px;color:#111}
+body:has(#vessel[open]){overflow:hidden}
+#vessel{margin:auto;padding:0;width:min(1140px,96vw);max-width:96vw;height:min(890px,94vh);height:min(890px,94dvh);max-height:96dvh;overflow:hidden;border:1px solid #ccc;border-radius:14px;color:#1c1c1c;background:white;box-shadow:0 20px 70px #0003}
+#vessel[open]{display:flex;flex-direction:column}
+#vessel::backdrop{background:#10101083;backdrop-filter:blur(2px)}
+.pressHead,.pressFooter{flex-shrink:0;background:#fff;padding:15px 24px}
+.pressHead{border-bottom:1px solid var(--line)}
+.pressHead h2{font-size:21px;letter-spacing:-.4px}
+#panelCaption{font-size:12px;color:#595959;margin-top:2px}
+#closePressure{border:1px solid var(--line);padding:7px}
+.pressContent{min-height:0;flex:1;display:grid;grid-template-columns:1.31fr 1fr}
+.editorInputs,.pressReview{min-width:0;overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin;padding:19px 24px 23px}
+.pressReview{background:#f6f6f6;border-left:1px solid #e0e0e0}
+#vessel h3{color:#555;font-size:11px;letter-spacing:1.24px}
+#vessel .micro{color:#5d5d5d;font-size:12px;line-height:1.45}
+#vessel p.micro{margin-top:8px}
+.editorInputs section+section{padding-top:14px;margin-top:14px;border-top:1px solid var(--line)}
+#loadTypes,.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 9px}
+#loadTypes button{border:1px solid #d5d5d5;padding:8px 4px;line-height:1.2;font-size:12.5px}
+#loadTypes button:hover,#scaleHull:hover{background:#e8e8e8}
+#loadTypes button.on,#applyPressure{background:#191919;color:white;border-color:#191919}
+#applyPressure:hover:not(:disabled){background:#373737}
+.edZone{display:flex;align-items:center;gap:12px;margin-top:11px}
+#manualDraft{flex:0 0 108px}
+#vessel #scaleHull{font-size:11.5px;color:#4f4f4f;padding:5px 8px;line-height:1.2}
+#vessel .nums{align-items:end;gap:9px 12px}
+#vessel .nums sub{line-height:0}
+#vessel label input,#vessel label select{margin-top:3px;height:33px;padding:6px 9px;border-radius:6px}
+#stationValue,.lineHeading span{font-size:12px;color:#393939;text-align:right;font-weight:550}
+.vesselShape{background:#fff;border:1px solid #dedede;border-radius:9px;padding:8px 12px 10px}
+.vesselShape svg{display:block;width:100%;height:auto}
+#stationSlider{display:block;width:calc(76.585% + 15px);margin:0 0 0 calc(10.24% - 7.5px);height:20px;accent-color:#171717;padding:0;cursor:ew-resize}
+.lineHeading{border-top:1px solid #dcdcdc;margin-top:17px;padding-top:16px}
+#liveLoads{min-height:34px}
+.liveLoad{display:grid;grid-template-columns:100px 1fr minmax(52px,max-content);gap:10px;align-items:center;padding:5px 0}
+.liveLoad span{font-size:13px;font-weight:550}
+.liveLoad strong{font-size:15px;font-weight:620;text-align:right}
+.loadTrack{height:8px;background:#e4e4e4;border-radius:3px;overflow:hidden}
+.loadFill{height:100%;background:#242424;border-radius:3px}
+.liveLoad:nth-child(2) .loadFill{background:#5b5b5b}
+.liveLoad:nth-child(3) .loadFill{background:#808080}
+#vessel #coeffDetails,#draftError{padding:12px 14px;background:#fff;border:1px solid #ddd;border-radius:8px;margin-top:15px}
+#vessel #coeffDetails summary{color:#292929;text-decoration:none;font-size:13px;justify-content:space-between}
+#coeffDetails summary:after{content:"+";font-size:19px;font-weight:400;line-height:1}
+#coeffDetails[open] summary:after{content:"−"}
+#coeffs h4{font-size:12.5px;padding-top:10px;margin:9px 0 3px;border-top:1px solid #e5e5e5}
+#draftError{font-size:13px;color:#131313;font-weight:600;border-left:3px solid #1e1e1e}
+#draftWarnings:not(:empty){margin-top:18px}
+#draftWarnings ul{padding-left:16px;font-size:12px;line-height:1.45;color:#4a4a4a;margin:6px 0 0}
+#draftWarnings li+li{margin-top:5px}
+.pressFooter{border-top:1px solid var(--line);padding-block:13px}
+.pressFooter p{font-size:12px;color:#565656}
+.pressFooter b{color:#252525}
+#cancelPressure{border:1px solid #ddd;padding-inline:16px}
+#cancelPressure:hover{background:#f2f2f2}
+#applyPressure{padding-inline:19px}
+@media(min-width:801px) and (max-width:1110px){nav{height:auto;min-height:66px;flex-wrap:wrap;padding-block:10px}.right{gap:7px}}
+@media(max-width:980px){
+  .pressContent{grid-template-columns:1.2fr 1fr}
+  .editorInputs,.pressReview,.pressHead,.pressFooter{padding-inline:16px}
+  .edZone{gap:9px;flex-wrap:wrap}
+  #pressureMeaning{flex:1 1 155px}
+  .liveLoad{grid-template-columns:96px 1fr minmax(50px,max-content)}
+  #vessel .nums{gap:8px}
+}
+@media(max-width:800px){
+  .pressContent{display:block;overflow:auto;overscroll-behavior:contain}
+  .editorInputs,.pressReview{overflow:visible}
+  .pressReview{border-top:1px solid #ddd;border-left:none}
+  .pressHead,.pressFooter{padding:11px 15px}
+  #vessel{height:96dvh}
+  .pressHead h2{font-size:18px}
+  .pressHead>div+div{gap:4px}
+  .pressHead .quiet{padding-inline:5px}
+  .pressFooter p{font-size:11px}
+}
+@media(max-width:560px){
+  .pressFooter{display:block}
+  .pressFooter>div{margin-top:9px;justify-content:end}
+  .pressFooter>div button{flex:1}
+  #vessel .nums,#loadTypes{grid-template-columns:repeat(2,minmax(0,1fr))}
+  #panelCaption{font-size:10px}
+  #vessel .nums label{font-size:11.5px}
+  #loadTypes button{font-size:12px}
+  #vessel .boxlabel{gap:6px}
+  .pressHead .qm{display:none}
+  .right{gap:6px;flex-wrap:wrap}
+  #helpOpen{padding-inline:7px}
+  #stationValue{font-size:11px}
+  #vessel .edZone{gap:8px}
+  #manualDraft{flex-basis:94px}
+  .pressHead,.pressFooter,.editorInputs,.pressReview{padding-inline:12px}
+}
+@media(min-height:990px) and (min-width:1000px){#vessel{height:min(1020px,94dvh)}}
+@media(min-width:1000px){
+  #vessel .nums{gap:7px 12px}
+  .editorInputs section+section{padding-top:12px;margin-top:12px}
+  #vessel p.micro{margin-top:7px}
+}
+
+/* Keep the disclaimer visible in the desk, pressure editor and About panel. */
+body .safety,body .safety strong,#vessel .pressFooter p,body .fineprint,body .fineprint strong{color:#b21220}
+body .safety{background:#fff5f5;border-color:#edcbcd}
+body .safety svg{stroke:currentColor}
+#vessel #loadTypes{grid-template-columns:repeat(4,minmax(0,1fr))}
+#vessel .edZone{flex-wrap:wrap;gap:8px 12px}
+#vessel #pressureMeaning{flex:1 1 100%;line-height:1.4}
+#tlFields,#lrFields{margin-top:10px}
+#useMidship{margin-top:9px;text-decoration:underline}
+#vessel #rina_service,#vessel #bv_service,#vessel .nums select{min-width:0;width:100%;text-overflow:ellipsis}
+#vessel .nums label{min-width:0}
+#vessel #rina_service,#vessel #bv_service{font-size:12.5px}
+@media(max-width:960px){#vessel #loadTypes{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+@media(min-width:1000px){
+ .liveLoad{grid-template-columns:145px 1fr minmax(64px,max-content)}
+}
+#vessel #loadsUnit,#vessel .liveLoad strong{white-space:nowrap}
+#vessel .liveLoad span{line-height:1.4}
+#vessel .nums select{cursor:pointer}
+#pressureBox{grid-row:1;grid-column:1}
+#vessel .pressFooter strong{font-weight:700}
+
+.pressureControls:has(#pressureBox:not([hidden])) label:last-child{grid-column:1/-1}

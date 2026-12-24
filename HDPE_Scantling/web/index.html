@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HDPE Scantling · Panel FEM</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="pressure.css">
+<link rel="stylesheet" href="help.css">
+<script defer src="shared.js"></script><script defer src="help.js"></script><script defer src="pressure.js"></script><script defer src="view.js"></script><script defer src="app.js"></script>
+<link rel="stylesheet" href="desk.css">
+<link rel="stylesheet" href="settings.css">
+<link rel="stylesheet" href="theme.css">
+<link rel="stylesheet" href="verify.css">
+<script defer src="classes.js"></script><script defer src="settings.js"></script><script defer src="desk.js"></script><script defer src="verify.js"></script><script defer src="cases.js"></script>
+</head>
+<body>
+<svg style="display:none" xmlns="http://www.w3.org/2000/svg">
+<symbol id="save" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+<symbol id="sliders" viewBox="0 0 24 24"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></symbol>
+<symbol id="mesh" viewBox="0 0 24 24"><path d="M3 3h18v18H3zM9 3v18m6-18v18M3 9h18M3 15h18"/></symbol>
+<symbol id="cross" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6"/><path d="M9 12h6m-3-3v6"/></symbol>
+<symbol id="camera" viewBox="0 0 24 24"><path d="M2 7h5l2-3h6l2 3h5v13H2z"/><circle cx="12" cy="13" r="4"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path d="M4 20V9h4v11m4 0V4h4v16m4 0v-6M2 20h20"/></symbol>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path d="M6 4v16l13-8z" fill="currentColor"/></symbol>
+<symbol id="doc" viewBox="0 0 24 24"><path d="M6 3H15L20 8V21H6ZM15 3V9H20M10 14H16M10 17H16"/></symbol>
+<symbol id="plus" viewBox="0 0 24 24"><path d="M5 12H19M12 5V19"/></symbol>
+<symbol id="folder" viewBox="0 0 24 24"><path d="M3 19V5H10L12 8H20V11M3 19L6 11H22L19 19Z"/></symbol>
+<symbol id="disk" viewBox="0 0 24 24"><path d="M4 4H17L20 7V20H4ZM8 4V10H16V4M8 20V14H16V20"/></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M6 6L18 18M6 18L18 6"/></symbol>
+<symbol id="mini" viewBox="0 0 24 24"><path d="M5 17H19"/></symbol>
+<symbol id="full" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V15"/></symbol>
+<symbol id="window" viewBox="0 0 24 24"><path d="M3 5H21V19H3ZM3 9H21"/></symbol>
+<symbol id="split" viewBox="0 0 24 24"><path d="M3 5H21V19H3ZM12 5V19"/></symbol>
+<symbol id="left" viewBox="0 0 24 24"><path d="M3 5H21V19H3ZM12 5V19M6 8V16M9 8V16"/></symbol>
+<symbol id="right" viewBox="0 0 24 24"><path d="M3 5H21V19H3ZM12 5V19M15 8V16M18 8V16"/></symbol>
+<symbol id="restore" viewBox="0 0 24 24"><path d="M4 8H16V20H4ZM8 8V4H20V16H16"/></symbol>
+<symbol id="tab" viewBox="0 0 24 24"><path d="M3 6H11L14 10H21V19H3ZM14 4H20V10"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M6 9L12 15L18 9"/></symbol>
+<symbol id="more" viewBox="0 0 24 24"><path d="M4 9L10 15L16 9"/></symbol>
+<symbol id="edit" viewBox="0 0 24 24"><path d="M5 15L16 4L20 8L9 19L4 20ZM14 6L18 10"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><path d="M4 10A8.3 8.3 0 1 1 5 16M4 5V10H9M12 7V12L15 14"/></symbol>
+<symbol id="screen" viewBox="0 0 24 24"><path d="M3 4H21V17H3ZM12 17V21M8 21H16"/></symbol>
+<symbol id="exit" viewBox="0 0 24 24"><path d="M11 4H4V20H11M9 12H21M16 7L21 12L16 17"/></symbol>
+<symbol id="upload" viewBox="0 0 24 24"><path d="M4 16V20H20V16M12 15V4M7 9L12 4L17 9"/></symbol>
+<symbol id="search" viewBox="0 0 24 24"><path d="M17 10a7 7 0 1 1-14 0a7 7 0 0 1 14 0ZM15 15L21 21"/></symbol>
+</svg>
+<header><nav>
+<div class="brand"><div><strong>HDPE Scantling</strong></div></div>
+<div class="switcher" aria-label="Workspaces">
+<button id="femTab" data-workspace="fem" aria-pressed="true" aria-controls="femResult">Panel FEM</button><button id="classTab" data-workspace="rules" aria-pressed="false" aria-controls="classResult">Class Rules</button></div>
+<div class="right">
+ <button id="verifyOpen" aria-haspopup="dialog" title="Solver checks against independent solutions">Verification</button>
+ <button id="aboutOpen" aria-haspopup="dialog">About</button>
+ <button id="helpOpen" title="Handbook (F1)"><span class="qm">?</span> Help</button>
+ <button id="windowOpen" aria-haspopup="dialog"><svg aria-hidden="true"><use href="#window"/></svg> Window <svg aria-hidden="true"><use href="#down"/></svg></button>
+ <button id="quitApp" aria-label="Quit HDPE Scantling" title="Quit HDPE Scantling"><svg aria-hidden="true"><use href="#exit"/></svg></button>
+ </div></nav></header>
+<div id="projectBar"><div class="fileRow">
+<div class="fileActions">
+<button id="newProject" title="Start a fresh case"><svg aria-hidden="true"><use href="#plus"/></svg> New</button>
+<button id="openProject" title="Open a local project or import inputs (Ctrl+O)"><svg aria-hidden="true"><use href="#folder"/></svg> Open</button>
+<button id="saveProject" title="Save project (Ctrl+S)"><svg aria-hidden="true"><use href="#disk"/></svg> Save</button>
+<button id="saveCopy" title="Save as (Ctrl+Shift+S)">Save as</button>
+<button id="openCases" aria-haspopup="dialog" title="Load a case of the accompanying study and solve it here">Study cases</button>
+</div>
+<button id="projectTitle" title="Edit project details, notes or download inputs"><span id="projectLabel">Untitled</span><svg aria-hidden="true"><use href="#edit"/></svg><time id="dateBadge"></time><small id="saveState"></small></button>
+<div class="fileExports"><select id="recent" aria-label="Recent FEM results"></select>
+<button id="pdf" class="action" disabled><svg aria-hidden="true"><use href="#doc"/></svg> A4 PDF</button><button id="export" class="action" disabled><svg aria-hidden="true"><use href="#save"/></svg>Export ZIP</button>
+</div></div></div>
+<div class="safety" role="note"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 2 21h20L12 3ZM12 10v4m0 3v.2"/></svg><span><strong>Research use only.</strong> Results may contain errors. <strong>Do not use for production or construction.</strong></span></div>
+<div id="scopeBar"><span><strong>Local panel analysis</strong> · 6–24 m sheet-built HDPE monohulls · Excludes rotationally moulded boats and whole-hull analysis</span><button id="credits">2026</button></div>
+<main>
+<aside>
+<section class="card inputs">
+<div class="heading"><h2><svg><use href="#sliders"/></svg>Panel setup</h2><button class="text" id="reset" title="Start a new case with the default settings">Reset</button></div>
+<fieldset id="setup">
+<div class="block">
+<h3>Geometry <small>mm</small></h3>
+<div class="grid three">
+<label>Length<input id="length_mm" type="number" step="any"></label>
+<label>Width<input id="width_mm" type="number" step="any"></label>
+<label>Thickness<input id="thickness_mm" type="number" step="any"></label></div>
+<p class="hint">Long edge along X · All edges clamped</p>
+</div>
+<div class="block selection">
+<div class="boxlabel"><h3>Pressure source</h3><button class="ask" data-info="pressure" aria-label="Help with pressures">?</button></div>
+<select id="pressure_mode" aria-label="Pressure source">
+<option value="manual">Manual pressure</option>
+<option value="rina">RINA</option>
+<option value="bv">Bureau Veritas</option>
+<option value="iso">ISO 12215-5 · CE reference</option>
+<option value="tl">Türk Loydu · p1 only</option>
+<option value="lr">Lloyd’s Register · 2026 shell</option>
+<option value="both">Compare RINA + BV</option>
+<option value="all">Compare RINA + BV + ISO</option>
+</select>
+<div class="grid gap pressureControls">
+<label>Pressure unit<select id="pressure_unit"><option value="kPa">kPa</option><option value="Pa">Pa</option><option value="MPa">MPa</option><option value="bar">bar</option><option value="mbar">mbar</option><option value="psi">psi</option><option value="kgf/cm2">kgf/cm²</option><option value="N/mm2">N/mm²</option></select></label>
+<label id="pressureBox"><span id="manualUnit">Pressure (kPa)</span><input id="pressure_kpa" type="number" step="any"></label>
+<label>Location<select id="zone"><option value="bottom">Bottom</option><option value="side">Side</option></select></label>
+</div>
+<button id="editVessel" type="button" aria-haspopup="dialog"><svg viewBox="0 0 26 22"><path d="M2 12h14l8-3-5 8H5zM6 11l1-5h8l2 5M11 5V2m-8 18h18"/></svg>
+<span>Pressure &amp; vessel<small id="vtext"></small></span><svg><use href="#arrow"/></svg></button>
+<div id="empirical" aria-live="polite"></div>
+<div class="noticeSmall" id="smallScope" hidden></div>
+</div>
+<div class="block">
+<div class="boxlabel"><h3>Solver</h3><button class="ask" data-info="models" title="Material models" aria-label="Material model help">?</button></div>
+<label>Response model<select id="model"><option value="NL">Nonlinear elastic · NL</option><option value="QLV">Viscoelastic · QLV</option><option value="LIN">Linear elastic · LIN</option><option value="both">Compare NL and QLV</option></select></label>
+<button id="editFEM" type="button" aria-haspopup="dialog"><svg><use href="#sliders"/></svg><span>Material &amp; mesh <em id="materialFlag"></em><small id="materialSummary"></small></span><svg><use href="#arrow"/></svg></button>
+<label class="gap">Mesh density<input id="level" type="hidden" value="3"></label>
+<div class="meshpick" role="group" aria-label="Choose a mesh density">
+<button data-level="2"><i></i>Coarse<small>M2</small></button>
+<button data-level="3" class="on"><i></i>Medium<small>M3</small></button>
+<button data-level="4"><i></i>Fine<small>M4</small></button>
+<button data-level="7"><i></i>Custom<small>M7</small></button>
+</div>
+<label class="check gap"><input id="mesh_study" type="checkbox">Mesh study · M2 / M3 / M4</label>
+<p class="hint" id="count"></p>
+</div></fieldset>
+<div class="foot"><button id="run" class="action primary" disabled><svg><use href="#play"/></svg>Run FEM analysis</button>
+<button id="cancel" class="action" hidden>Cancel solve</button>
+<div id="progress" role="status" hidden></div></div></section>
+<p class="asideNote">Research model · PE100, 23 °C reference<br>Uniform equivalent load. No transient impact response, welds or stiffener flexibility.</p>
+</aside>
+<article>
+<div id="error" role="alert" hidden></div>
+<div id="folded" hidden><button id="showPane"><svg aria-hidden="true"><use href="#screen"/></svg><span>Reopen results</span><svg aria-hidden="true"><use href="#restore"/></svg></button>
+ <small id="foldNote"></small></div>
+ <section class="card result">
+<div class="paneBar">
+ <span id="paneName"><svg aria-hidden="true"><use href="#screen"/></svg> <span id="paneTitle">Panel FEM results</span></span>
+ <div role="group" aria-label="Results display">
+ <button data-pane="normal" aria-label="Standard view" title="Standard view"><svg aria-hidden="true"><use href="#restore"/></svg></button>
+ <button data-pane="split" aria-label="Half-width results" title="Half-width results"><svg aria-hidden="true"><use href="#split"/></svg></button>
+ <button data-pane="tab" aria-label="Minimize results to a tab" title="Minimize to a tab"><svg aria-hidden="true"><use href="#mini"/></svg></button>
+ <button data-pane="full" aria-label="Full-screen results" title="Full-screen results"><svg aria-hidden="true"><use href="#full"/></svg></button>
+ <button data-pane="closed" aria-label="Close results" title="Close results without deleting files"><svg aria-hidden="true"><use href="#close"/></svg></button>
+ </div></div><div id="femResult"><div class="headrow"><div><div class="overline" id="mode">Finite element analysis</div><h1 id="case">Panel response</h1></div>
+<select id="dataset" hidden aria-label="Load case, model and mesh"></select></div>
+<div class="toolrow">
+<div class="pills" id="families"><button data-v="grid"><svg><use href="#mesh"/></svg>Mesh</button><button data-v="disp" class="on">Displacement</button><button data-v="stress">Stress</button><button data-v="strain">Strain</button></div>
+<select id="field" aria-label="Result component"></select></div>
+<div class="viewport" id="viewport"><canvas id="canvas" aria-label="Interactive panel surface. Drag to rotate and use the wheel to zoom."></canvas>
+<div class="floating"><div class="pills"><button class="on" data-camera="iso">3D</button><button data-camera="plan">Plan</button><button data-camera="profile" id="profile">Section</button></div>
+<button title="Reset view" aria-label="Reset view" id="resetView"><svg><use href="#cross"/></svg></button>
+<button title="Save this view as PNG" aria-label="Save PNG" id="capture"><svg><use href="#camera"/></svg></button>
+<select id="figureSize" title="Save this view as a print-size figure" aria-label="Save a figure for publication"><option value="" selected>Figure…</option><option value="89">1 column · 89 mm · 600 dpi</option><option value="140">1.5 columns · 140 mm · 600 dpi</option><option value="183">2 columns · 183 mm · 600 dpi</option></select></div>
+<div id="probe" hidden></div><div id="viewhint">Drag to rotate · Scroll to zoom</div>
+</div>
+<div class="under"><label class="check"><input type="checkbox" id="overlay" checked>Mesh overlay</label>
+<div class="scalecontrol"><span>Deflection</span>
+<div class="pills" id="scalecontrols" role="group" aria-label="Deflection display scale">
+<button data-scale="auto" class="on">Auto scale</button><button data-scale="1">True ×1</button><button data-scale="0">Off</button></div>
+<select id="amp" aria-label="Deflection multiplier"><option value="auto" hidden>More…</option><option value="1" hidden>More…</option><option value="0" hidden>More…</option><option value="2">×2</option><option value="5">×5</option><option value="10">×10</option><option value="20">×20</option><option value="50">×50</option></select>
+</div><span id="scaleinfo"></span></div>
+<div class="metrics" id="metrics" hidden></div>
+<div id="materialResult"></div><div id="limitCheck" hidden></div><div id="caseCheck" hidden></div><div id="fieldnote"></div></div>
+<div id="classResult" hidden><div class="headrow"><div><div class="overline" id="class_mode">Class Rules · Local sizing</div><h1 id="class_case">Panel sizing</h1></div>
+<select id="method" aria-label="Method for the coloured plate"><option value="0">RINA</option><option value="1">Bureau Veritas</option><option value="2">IRS</option></select></div>
+<div class="toolrow"><div class="pills" id="measure"><button data-kind="thickness_mm" class="on">Required thickness</button><button data-kind="pressure_kpa">Pressure</button><button data-kind="margin_mm">Thickness margin</button></div>
+<button id="class_capture" class="text"><svg><use href="#camera"/></svg>Save PNG</button></div>
+<div class="ruleplot"><div class="drawing"><canvas id="plate" aria-label="Dimensioned plate with one uniform colour for the selected rule value"></canvas>
+<div class="floating"><div class="pills"><button class="on" data-class-camera="iso">3D</button><button data-class-camera="plan">Plan</button></div></div></div>
+<div class="barchart"><h3 id="chartUnits"></h3><div id="chart"></div><p class="hint" id="annotation"></p></div></div>
+<div class="chartfoot" id="caption"></div>
+<div class="metrics" id="class_metrics"></div>
+<div id="class_fieldnote">The RINA deflection formula uses the entered thickness and fixed edges. The plate colour represents one value across the entire panel.</div><div class="classBasis">Class reference properties · E = 950 MPa · Yield = 22 MPa. FEM overrides apply to the solver only.</div></div>
+</section>
+<section class="card meshstats">
+<div class="heading"><h2><svg><use href="#mesh"/></svg>Mesh properties <button class="ask" data-info="mesh" aria-label="Mesh and convergence help">?</button></h2><span id="meshid"></span></div>
+<div id="meshquick"></div>
+<details id="meshd"><summary><svg><use href="#arrow"/></svg>Compare all densities and solver counts</summary>
+<div class="scroll"><table>
+<thead><tr><th>Density</th><th>Grid X × Y × Z</th><th>Elements</th><th>Nodes</th><th>Size X × Y × Z (mm)</th><th>Edge ratio</th></tr></thead>
+<tbody id="meshbody"></tbody></table></div>
+<div class="scroll"><table>
+<thead><tr><th>Solved quarter</th><th>Elements</th><th>Nodes</th><th>Free DOF</th><th>Constrained DOF</th></tr></thead><tbody id="quarterbody"></tbody>
+</table></div>
+<p class="hint">C3D20R · 20-node quadratic brick · 2 × 2 × 2 Gauss points · Reduced integration. Full panel counts include mirrored nodes once. The solver uses two symmetry planes. Sizes refer to the undeformed grid.</p>
+</details><div id="gridwarning" hidden></div></section>
+<section class="card compare">
+<div class="heading"><h2><svg><use href="#bars"/></svg>Rule comparison</h2><button class="openRules" id="toggleResults">Class Rules <svg><use href="#arrow"/></svg></button><span class="tag" id="loadtag"></span></div>
+<div class="scroll"><table><thead><tr><th>Method</th><th id="rulePressure">p (kPa)</th><th>Required t (mm)</th><th>Δt (mm)</th><th>Governing</th><th></th></tr></thead><tbody id="rules"></tbody></table></div>
+<div id="isoComparison" hidden></div><div id="ruleinfo"></div>
+<div id="warnings"></div>
+<details id="ruleDetails"><summary><svg><use href="#arrow"/></svg>Calculation details</summary><div id="notes"></div></details>
+</section>
+<section class="card compare" id="components">
+<div class="heading"><h2>Thickness calculation</h2><span class="tag">Unrounded values used in calculations</span></div>
+<div class="breakdown" id="factors"></div></section>
+<section class="card compare" id="convergence" hidden><div class="heading"><h2>Mesh convergence</h2></div><div class="scroll"><table><thead><tr><th>Load / model</th><th>w₂ (mm)</th><th>w₃ (mm)</th><th>w₄ (mm)</th><th>Δw</th><th>Δσbx</th><th>Δσby</th><th>w, σbx, σby</th><th>Δvon Mises</th><th>Δr</th></tr></thead><tbody id="meshrows"></tbody></table></div><p class="hint">M3 relative to M4. Targets cover centre deflection (2%) and both bending stresses (5%) only. Review peak von Mises stress and effective strain r separately. A dash indicates missing or near-zero reference data.</p></section>
+<footer><strong>HDPE Scantling · 2026</strong><br>Local panel analysis of 6–24 m sheet-built HDPE monohulls. Rotationally moulded craft and whole-hull analysis are excluded.<br>Numerical research only. Pipe coupon comparisons do not establish validation of a uniformly loaded PE100 panel. The rule calculations cover selected local checks and do not certify scantlings.</footer>
+</article>
+</main><dialog id="vessel" aria-labelledby="pressureTitle">
+<div class="pressHead">
+<div><h2 id="pressureTitle">Pressure &amp; vessel</h2><p id="panelCaption"></p></div>
+<div><button type="button" class="quiet" data-info="pressure"><span class="qm">?</span> Help</button>
+<button type="button" aria-label="Cancel pressure edits" id="closePressure"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div></div>
+<div class="pressContent">
+<div class="editorInputs">
+<section>
+<h3>Load case</h3>
+<div id="loadTypes" role="group" aria-label="Source">
+<button data-source="manual">Manual</button><button data-source="rina">RINA</button><button data-source="bv">Bureau Veritas</button>
+<button data-source="iso">ISO · CE</button>
+<button data-source="tl">Türk Loydu</button><button data-source="lr">Lloyd’s Register</button><button data-source="both">RINA + BV</button><button data-source="all">RINA + BV + ISO</button></div>
+<div class="edZone"><div class="pills" id="locationPills"><button data-zone="bottom">Bottom</button><button data-zone="side">Side</button></div>
+<label>Pressure unit<select id="editUnit"><option value="kPa">kPa</option><option value="Pa">Pa</option><option value="MPa">MPa</option><option value="bar">bar</option><option value="mbar">mbar</option><option value="psi">psi</option><option value="kgf/cm2">kgf/cm²</option><option value="N/mm2">N/mm²</option></select></label><button class="ask" data-info="pressure" aria-label="Pressure unit help">?</button>
+<label id="manualDraft"><span id="draftUnit">Pressure (kPa)</span><input id="editPressure" type="number" step="any"></label>
+<span class="micro" id="pressureMeaning"></span></div>
+</section>
+<section>
+<div class="boxlabel"><h3>Monohull &amp; station</h3><button id="scaleHull" type="button" title="Replace dimensions and ISO mass with an illustrative scaled example">Scale 9 m example</button></div>
+<div class="nums">
+<label>Hull length LH (6–24 m)<input id="vessel_m" list="lengths" type="number" min="6" max="24" step="any"></label>
+<label>Waterline LWL (m)<input id="lwl_m" type="number" step="any" placeholder="Use LH"></label>
+<label>Service speed (kn)<input id="speed_kn" type="number" list="speeds" step="any"></label>
+<label>Station x/LWL<input id="station_ratio" type="number" step="any" min="0" max="1"></label>
+<label data-domain="classes">Draft T (m)<input id="draft_m" type="number" step="any"></label>
+<label data-domain="classes">Block coeff. C<sub>B</sub><input id="block_coefficient" type="number" step="any" min="0" max="1"></label>
+</div>
+<button type="button" class="text" id="useMidship" hidden>Set station to midships (0.5)</button>
+<p class="micro" id="scaleNote">Blank LWL follows LH. Measured from aft, x/LWL = 0.5 is midships.</p>
+<datalist id="lengths"><option>6</option><option>9</option><option>12</option><option>15</option><option>18</option><option>21</option><option>24</option></datalist>
+<datalist id="speeds"><option>10</option><option>15</option><option>20</option><option>25</option><option>30</option><option>35</option><option>40</option><option>45</option></datalist>
+</section>
+<section data-domain="classes">
+<div class="boxlabel"><h3 id="classHeading">Class inputs</h3><button class="ask" id="classHelp" data-info="vessel" aria-label="Class input help">?</button></div>
+<div class="nums">
+<label>Section z₀ (m)<input id="z0_m" type="number" step="any"></label>
+<label>Bottom z (m)<input id="z_bottom_m" type="number" step="any"></label>
+<label>Side z (m)<input id="z_side_m" type="number" step="any"></label>
+<label>BV local BWL (m)<input id="bwl_m" type="number" step="any"></label>
+<label>RINA service<select id="rina_service"><option value="workboat">Workboat</option><option value="aquaculture">Aquaculture</option><option value="ctv">Crew transfer vessel (CTV)</option><option value="dsv">Dive support vessel (DSV)</option><option value="multicat">MULTICAT</option><option value="patrol">Patrol and guard vessel</option><option value="pilot">Pilot boat</option><option value="sgsv">Seismic and geotechnical survey vessel (SGSV)</option><option value="small_tug">Small tug</option><option value="taxi">Taxi</option><option value="wsv">Windfarm service vessel (WSV)</option><option value="rescue">Rescue operation (special review)</option></select></label>
+<label>RINA notation<select id="rina_notation"><option value="unrestricted">Unrestricted</option><option value="nav150">NAV 150</option><option value="nav60">NAV 60</option><option value="nav30">NAV 30</option><option value="nav3">NAV 3</option></select></label>
+<label>RINA category<select id="rina_category"><option value="A">A</option><option value="B">B</option><option value="C">C</option><option value="D">D</option></select></label>
+<label>RINA exposure<select id="rina_navigation"><option value="smooth">Smooth sea</option><option value="moderate">Moderate environment</option><option value="restricted">Restricted open sea</option><option value="open">Open sea</option></select></label>
+<label>RINA aCG (g)<input id="rina_acg_g" type="number" step="any" placeholder="Automatic"></label>
+<label>BV vessel type<select id="bv_service"><option value="general">General non-cargo vessel</option><option value="launch">Launch</option><option value="seagoing_launch">Seagoing launch</option><option value="passenger">Passenger ship</option><option value="ro_ro_passenger">Ro-ro passenger ship</option><option value="dredger">Dredging vessel</option><option value="fishing">Fishing vessel</option><option value="patrol">Offshore patrol vessel</option><option value="tug">Tug</option><option value="anchor_handling">Anchor handling vessel</option><option value="supply">Supply vessel</option><option value="fire_fighting">Fire-fighting ship</option><option value="oil_recovery">Oil recovery ship</option><option value="cable_laying">Cable-laying ship</option><option value="diving_support">Diving support vessel</option><option value="lifting">Lifting unit</option><option value="standby_rescue">Standby rescue vessel</option><option value="accommodation">Accommodation unit</option><option value="pipe_laying">Pipe-laying unit</option></select></label>
+<label>BV navigation<select id="bv_navigation"><option value="unrestricted">Unrestricted</option><option value="summer">Summer</option><option value="tropical">Tropical</option><option value="coastal">Coastal</option><option value="sheltered">Sheltered</option></select></label>
+</div>
+<div id="tlFields" class="nums">
+<label>TL navigation<select id="tl_navigation"><option value="un">UN · Unrestricted</option><option value="ln_b">LN-B · Category B</option><option value="ln_c">LN-C · Category C</option></select></label><label>TL service<select id="tl_service"><option value="workboat">Workboat · study</option><option value="motor_yacht">Motor yacht</option></select></label>
+<label>Deck height H (m)<input type="number" step="any" id="tl_depth_m" placeholder="Estimate"></label></div>
+<div id="lrFields" class="nums"><label>LR service<select id="lr_service"><option value="cargo_a">Cargo (A)</option><option value="cargo_b">Cargo (B)</option><option value="crew_boat">Crew boat</option><option value="passenger">Passenger</option><option value="passenger_a">Passenger (A)</option><option value="passenger_b">Passenger (B)</option><option value="patrol">Patrol</option><option value="pilot">Pilot</option><option value="yacht">Yacht</option><option value="workboat">Workboat</option></select></label><label>LR group<select id="lr_navigation"><option value="g1">G1</option><option value="g2">G2</option><option value="g2a">G2A</option><option value="g3">G3</option><option value="g4">G4</option><option value="g5">G5</option><option value="g6">G6</option><option value="zone1">Zone 1</option><option value="zone2">Zone 2</option><option value="zone3">Zone 3</option></select></label><label>LR hull notation<select id="lr_hull"><option value="hsc">HSC only</option><option value="ldc">LDC only</option><option value="both">HSC and LDC</option><option value="neither">Neither</option></select></label></div>
+<p id="classNote" class="micro">Use the same baseline for T, section bottom and panel lower edges. Pilot-service aCG is the minimum in this model.</p>
+</section>
+<section data-domain="iso">
+<div class="boxlabel"><h3>ISO 12215-5 · Motor monohull</h3><button class="ask" data-info="iso" aria-label="ISO input help">?</button></div>
+<div class="nums">
+<label>CE design category<select id="iso_category"><option>A</option><option>B</option><option>C</option><option>D</option></select></label>
+<label>Duty<select id="iso_duty"><option value="standard">Recreational</option><option value="charter">Bareboat rental / charter</option><option value="light">Light-duty workboat</option><option value="heavy">Heavy-duty workboat</option></select></label>
+<label>Loaded mass (kg)<input id="iso_mass_kg" type="number" step="any"></label>
+<label>Chine beam (m)<input id="iso_chine_m" type="number" step="any"></label>
+<label>Deadrise (°)<input id="iso_beta_deg" type="number" step="any"></label>
+<label>Canoe depth TC (m)<input id="iso_tc_m" type="number" step="any"></label>
+<label>ISO max speed (kn)<input id="iso_speed_kn" type="number" step="any" placeholder="Use speed"></label>
+<label data-domain="isoSide">Panel ZQ (m)<input id="iso_zq_m" type="number" step="any"></label>
+<label data-domain="isoSide">Chine ZC (m)<input id="iso_zc_m" type="number" step="any"></label>
+</div>
+<p class="micro">Max speed at full load in calm water. Measure chine beam and deadrise at 0.4 LWL. Measure ZQ and ZC from the loaded waterline. A negative ZC places the chine below it.</p>
+</section>
+</div>
+<div class="pressReview">
+<div class="boxlabel"><h3>Panel location</h3><span id="stationValue"></span></div>
+<div class="vesselShape">
+<svg viewBox="0 0 410 128" role="img" aria-label="Illustrative profile with station measured forward from the aft end">
+<path fill="#fff" stroke="#262626" stroke-width="1.6" d="M34 54H242Q293 54 383 31L366 65Q348 94 298 97H49Z"/>
+<path d="M82 54V38h45l17-19h76l24 35M153 20l-7 32M198 20l7 32M126 38l-8 16M178 19V8h20" stroke="#393939" stroke-width="1.3"/>
+<path d="M155 26h36v14h-41zM203 26h14l10 14h-20z" fill="#404040" stroke="none"/>
+<path d="M9 78H403" stroke-width="1" stroke="#666" stroke-dasharray="6 4"/>
+<g fill="#4a4a4a" stroke="none" font-size="10.5"><text x="10" y="71">WL</text><text x="42" y="120" text-anchor="middle">Aft</text><text x="356" y="120" text-anchor="middle">Forward</text></g>
+<path d="M42 85v22m314-22v22M42 104h314" stroke="#979797" stroke-width="1"/>
+<g id="stationMark"><path d="M0 10V106" stroke="#111" stroke-width="1.2" stroke-dasharray="3 3"/><circle id="stationDot" cx="0" cy="93" r="5" stroke="white" fill="#141414" stroke-width="1.2"/></g>
+</svg>
+<input type="range" min="0" max="1" step="0.001" id="stationSlider" aria-label="Station from aft end">
+</div>
+<p class="micro">Illustrative profile. Use the slider to move the station.</p>
+<div class="lineHeading"><h3>Applied loads</h3><span id="loadsUnit">kPa</span></div>
+<div id="liveLoads" aria-live="polite"></div>
+<p id="sourceMeaning" class="micro"></p>
+<div id="draftError" role="alert" hidden></div>
+<details id="coeffDetails"><summary>Pressure factors</summary><div id="coeffs"></div></details>
+<div id="draftWarnings"></div>
+</div>
+</div>
+<div class="pressFooter"><p><strong>Research use only.</strong> Results may contain errors. <strong>Do not use for production or construction.</strong></p>
+<div><button id="cancelPressure">Cancel</button><button id="applyPressure" class="action primary" disabled>Apply settings</button></div></div>
+</dialog>
+
+<dialog class="deskModal" id="projectDialog" aria-labelledby="dialogTitle">
+ <div class="dhead"><div><h2 id="dialogTitle">Open project</h2><p id="projectIntro"></p></div>
+ <button type="button" class="icon" id="dismissProject" aria-label="Close project dialog"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+ <div class="dmain">
+ <div id="library">
+ <div class="searchLine"><label><svg aria-hidden="true"><use href="#search"/></svg><input type="search" id="projectSearch" placeholder="Search projects or notes" aria-label="Search projects"></label>
+ <button id="importButton"><svg aria-hidden="true"><use href="#upload"/></svg> Import file</button><input id="importFile" type="file" accept=".json,.hdpe" hidden></div>
+ <div id="projectList" aria-live="polite"></div></div>
+ <div id="projectEdit" hidden>
+ <div class="projectFields"><label>Project name<input id="projectName" maxlength="96" placeholder="e.g. PE100 workboat · Bottom panel" autocomplete="off"></label>
+ <label>Project date<input id="projectDate" type="date" required></label></div>
+ <label>Research notes<textarea id="projectNotes" maxlength="1500" placeholder="Record the load condition, assumptions and purpose of the case."></textarea></label>
+ <div id="caseSummary"></div></div>
+ <p class="deskError" id="projectError" role="alert" hidden></p>
+ </div>
+ <div class="dfoot"><button id="downloadInputs" hidden><svg aria-hidden="true"><use href="#save"/></svg> Download inputs</button><span id="openHint"></span><button id="cancelProject">Cancel</button><button class="primary" id="commitProject" hidden>Save project</button></div>
+</dialog>
+<dialog class="deskModal" id="windowDialog" aria-labelledby="windowHead">
+ <div class="dhead"><div><h2 id="windowHead">Window</h2><p id="windowStatus"></p></div><button id="dismissWindow" aria-label="Close window menu" class="icon"><svg aria-hidden="true"><use href="#close"/></svg></button></div>
+ <div class="dmain">
+ <h3>Results view</h3>
+ <div class="tileMenu" id="resultOptions">
+ <button data-layout="normal"><svg aria-hidden="true"><use href="#restore"/></svg> Standard</button><button data-layout="split"><svg aria-hidden="true"><use href="#split"/></svg> Half width</button><button data-layout="full"><svg aria-hidden="true"><use href="#full"/></svg> Full screen</button>
+ <button data-layout="tab"><svg aria-hidden="true"><use href="#mini"/></svg> To tab</button><button data-layout="closed"><svg aria-hidden="true"><use href="#close"/></svg> Close results</button>
+ </div>
+ <h3 id="appSection">Application window</h3>
+ <div class="tileMenu" id="nativeMenu">
+ <button data-window="left"><svg aria-hidden="true"><use href="#left"/></svg> Left half</button><button data-window="right"><svg aria-hidden="true"><use href="#right"/></svg> Right half</button><button data-window="maximize"><svg aria-hidden="true"><use href="#window"/></svg> Maximize</button>
+ <button data-window="minimize"><svg aria-hidden="true"><use href="#mini"/></svg> Minimize</button><button data-window="restore"><svg aria-hidden="true"><use href="#restore"/></svg> Restore</button></div>
+ <p class="fineprint" id="nativeInfo"></p>
+ <p class="deskError" id="windowError" hidden></p>
+ </div><div class="dfoot"><button data-window="tab" id="toBrowser"><svg aria-hidden="true"><use href="#tab"/></svg> Browser tab</button><button data-window="quit"><svg aria-hidden="true"><use href="#exit"/></svg> Quit HDPE Scantling</button></div>
+</dialog>
+<dialog id="guard" class="deskModal" aria-labelledby="guardTitle">
+ <div class="dmain"><h2 id="guardTitle"></h2><p id="guardInfo"></p></div>
+ <div class="dfoot"><button id="guardCancel">Cancel</button><button id="guardAccept" class="primary">Continue</button></div>
+</dialog>
+<div id="toast" role="status" hidden></div>
+<section id="goodbye" hidden><h1>HDPE Scantling is closed</h1><p>You can close this tab. Start the application again to reopen saved projects.</p></section>
+<dialog id="aboutDialog" aria-labelledby="aboutTitle" class="deskModal">
+ <div class="dhead"><div class="brand"><h2 id="aboutTitle">HDPE Scantling</h2></div>
+ <button class="icon" id="closeAbout" aria-label="Close About"><svg><use href="#close"/></svg></button></div>
+ <div class="dmain">
+ <h3>Research software · Version 1.0</h3>
+ <p>HDPE Scantling estimates local plating requirements and solves the response of an individual rectangular panel under uniform pressure.</p>
+ <dl id="credit"><dt>Author</dt><dd>Ayberk Sözen</dd><dt>Affiliation</dt><dd>University of Coimbra, ISISE, ARISE, Department of Civil Engineering, Coimbra, Portugal</dd><dt>ORCID</dt><dd><span class="pick">orcid.org/0000-0002-9657-5567</span></dd><dt>Licence</dt><dd>MIT · see LICENSE</dd><dt>Year</dt><dd>2026</dd></dl>
+ <h3>How to cite</h3>
+ <div id="citeBox"><p id="citeText">Sözen, A. (2026). HDPE Scantling (Version 1.0) [Computer software].</p><button id="copyCite" type="button">Copy citation</button></div>
+ <p class="citeNote">Cite the accompanying article as well once it is published. CITATION.cff in the package holds the same record.</p>
+ <h3>Application limits</h3>
+ <p>For 6–24 m boats built from HDPE sheets. The reference material is PE100. Rotationally moulded boats and whole-hull structural analysis are outside the scope.</p>
+ <p>Idealised fixed edges do not model weld flexibility, stiffeners, global hull loads or transient impacts. Class formulas are selected local checks. ISO pressure is a research reference only.</p>
+ <p>Affiliation is provided for author identification. No institutional or class approval is implied.</p>
+ </div>
+ <div class="dfoot"><p class="fineprint"><strong>Research use only.</strong> Results may contain errors. <strong>Do not use for production or construction.</strong></p><button class="primary" data-info="limits">View scope</button></div>
+</dialog>
+<dialog id="verifyDialog" class="deskModal" aria-labelledby="verifyTitle">
+ <div class="dhead"><div><h2 id="verifyTitle">Verification</h2><p>Solver results against closed-form solutions, published tables and other solvers.</p></div>
+ <button class="icon" id="closeVerify" aria-label="Close Verification"><svg><use href="#close"/></svg></button></div>
+ <div class="dmain">
+ <div id="verifySource" role="group" aria-label="Record shown"><button type="button" data-record="stored" aria-pressed="true">Shipped with this release</button><button type="button" data-record="local" aria-pressed="false" disabled>This computer</button></div>
+ <div id="verifySummary"></div>
+ <div id="verifyBody"></div>
+ </div>
+ <div class="dfoot"><div id="verifyProgress" role="status" hidden></div><button type="button" class="inlineGuide" data-info="validation"><span class="qm">?</span> About these checks</button><button type="button" id="verifyCsv">Save table (CSV)</button><select id="verifyMode" aria-label="Set of checks to recompute"><option value="quick">Quick set</option><option value="full">Full set</option></select><button type="button" id="verifyCancel" hidden>Cancel</button><button type="button" id="verifyRun" class="primary">Recompute on this computer</button></div>
+</dialog>
+<dialog id="casesDialog" class="deskModal" aria-labelledby="casesTitle">
+ <div class="dhead"><div><h2 id="casesTitle">Study cases</h2><p>Load a case of the accompanying study and solve it on this computer.</p></div>
+ <button class="icon" id="closeCases" aria-label="Close study cases"><svg><use href="#close"/></svg></button></div>
+ <div class="dmain"><p id="caseIntro"></p>
+ <table id="caseList"><thead><tr><th class="left">Case</th><th>Panel (mm)</th><th>Pressure (kPa)</th><th>Study deflection (mm)</th><th></th></tr></thead><tbody id="caseRows"></tbody></table>
+ </div>
+ <div class="dfoot"><p id="caseHint">Loading a case replaces the current inputs. Nothing is solved until you run the analysis.</p><button type="button" id="dismissCases">Close</button></div>
+</dialog>
+<dialog id="settingsDialog" class="deskModal" aria-labelledby="settingsTitle">
+ <div class="dhead"><div><h2 id="settingsTitle">FEM settings</h2><p id="settingsSubtitle"></p></div>
+ <button class="icon" id="closeSettings" aria-label="Cancel FEM settings"><svg><use href="#close"/></svg></button></div>
+ <div class="dmain">
+ <section>
+ <div class="boxlabel"><h3>Material · PE100</h3><button data-info="materials" id="materialHelp" class="inlineGuide"><span class="qm">?</span> Material defaults</button></div>
+ <div class="matGrid">
+ <label>Young’s modulus E (MPa)<input type="number" step="any" id="fem_E_mpa"><small>950 MPa · LIN and NL</small></label>
+ <label>Poisson’s ratio ν<input type="number" min="0" max="0.49" step="any" id="fem_nu"><small>0.45 · All models</small></label>
+ <label>Reference yield stress (MPa)<input type="number" step="any" id="fem_yield_mpa"><small>22 MPa · Stress comparison only</small></label>
+ <label>QLV amplitude multiplier<input type="number" step="any" id="fem_qlv_scale"><small>1.0 · QLV only</small></label>
+ <label>Panel temperature (°C)<input type="number" min="0" max="80" step="any" id="fem_temp_c"><small>23 °C · 0–80 °C · All models</small></label>
+ <label>Edge support<select id="fem_support"><option value="clamped">Clamped</option><option value="simple">Simply supported</option></select><small>Clamped · Main study condition</small></label>
+ </div>
+ <p class="fineprint" id="materialHint"></p>
+ <p class="fixedNote">Class calculations retain their own reference properties (E = 950 MPa, yield = 22 MPa). Changing the FEM yield reference does not introduce plasticity.</p>
+ </section>
+ <section>
+ <div class="boxlabel"><h3>Mesh resolution</h3><button class="inlineGuide" data-info="mesh"><span class="qm">?</span> Mesh guide</button></div>
+ <div id="gridOptions" role="group" aria-label="Mesh resolution">
+ <button data-grid="2">Coarse <small>M2</small></button><button data-grid="3">Medium <small>M3</small></button><button data-grid="4">Fine <small>M4</small></button><button data-grid="7">Custom <small>M7</small></button></div>
+ <div class="matGrid customGrid" id="customCounts">
+ <label>Length X<input type="number" id="mesh_nx" min="8" max="96" step="2"><small>8–96 elements</small></label>
+ <label>Width Y<input type="number" id="mesh_ny" min="8" max="48" step="2"><small>8–48 elements</small></label>
+ <label>Thickness Z<input type="number" id="mesh_nz" min="2" max="8" step="2"><small>2–8 elements</small></label>
+ </div>
+ <p class="fineprint" id="meshHint">Use even counts for the full panel, up to 9,216 elements. Quarter symmetry is applied automatically.</p>
+ <label class="check" id="studyLabel"><input id="studyToggle" type="checkbox"> Run the preset convergence study (M2, M3 and M4)</label>
+ <div id="draftMesh" aria-live="polite"></div>
+ <p id="settingsError" class="deskError" role="alert" hidden></p>
+ </section>
+ </div>
+ <div class="dfoot"><button id="resetFEM">Reset defaults</button><button id="cancelSettings">Cancel</button><button class="primary" id="applySettings" disabled>Apply settings</button></div>
+</dialog>
+</body></html>
