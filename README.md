@@ -1,6 +1,6 @@
 # HDPE Scantling and HDPE Studies 1.0
 
-Source code for the article "Structural design of HDPE small craft: evidence, class rules and hull-panel analysis" (Ayberk Sözen, University of Coimbra, ISISE, ARISE, Department of Civil Engineering, Coimbra, Portugal).
+Source code for the article "Structural assessment of high-density polyethylene hull panels for small craft" (Ayberk Sözen, University of Coimbra, ISISE, ARISE, Department of Civil Engineering, Coimbra, Portugal).
 
 | Folder | Content |
 |---|---|
