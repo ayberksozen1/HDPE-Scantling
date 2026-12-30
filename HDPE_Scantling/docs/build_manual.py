@@ -123,8 +123,8 @@ def story():
     add(Paragraph(f'HDPE Scantling and HDPE Studies, version {version.VERSION}. {version.AUTHOR}, '
                   f'{version.AFFILIATION}. {version.LICENSE} licence.', small))
     add(Spacer(1, 4))
-    add(Paragraph('This guide covers the two programs that accompany the article “Structural design of HDPE small '
-                  'craft: evidence, class rules and hull-panel analysis”.', body))
+    add(Paragraph('This guide covers the two programs that accompany the article “Structural assessment of '
+                  'high-density polyethylene hull panels for small craft”.', body))
     s.extend(grid(['Program', 'Use it to', 'Sections'], [
         ['<b>HDPE Scantling</b>', 'Work on one rectangular hull panel: rule pressures, rule thicknesses and the '
                                   'finite element response at the thickness you enter', '1 to 6'],
